@@ -1,0 +1,14 @@
+Vernici Colle Oppio Srl
+Via dei Campi 7 - 00000 Borgo Finto (RM)   P.IVA 00000000000
+
+ORDINE N. OA-2026/121   DEL 09/12/2026
+Spett.le Officine Bellandi Srl, Via della Prova 12, 00000 Borgo Finto (RM)
+
+CODICE        DESCRIZIONE                         UM     QTA      PREZZO       IMPORTO
+SM-BI25       Smalto bianco 2,5 L                 PZ      18       27,90        502,20
+PR-UNI5       Primer universale 5 L               PZ      10       41,00        410,00
+
+Totale imponibile                     912,20
+IVA 22%                               200,68
+TOTALE DOCUMENTO              EUR   1.112,88
+

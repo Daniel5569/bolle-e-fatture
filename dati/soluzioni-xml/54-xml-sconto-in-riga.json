@@ -1,0 +1,45 @@
+{
+ "segnalazioni": [
+  {
+   "tipo": "sconto_in_riga",
+   "livello": "controllare",
+   "euro": null
+  }
+ ],
+ "fattura": {
+  "fornitore": "Cuscinetti Meridiana Srl",
+  "partita_iva": "IT00000000000",
+  "numero": "2210",
+  "data": "17/12/2026",
+  "riferimento_ordine": "OA-2026/124",
+  "ddt": [
+   "1450"
+  ],
+  "imponibile": "336,00",
+  "aliquota_iva": "22",
+  "iva": "73,92",
+  "totale": "409,92",
+  "righe": [
+   {
+    "codice": "CU-6204-2RS",
+    "descrizione": "Cuscinetto a sfere 20x47x14",
+    "quantita": "50",
+    "unita": "PZ",
+    "prezzo_unitario": "4,00",
+    "sconti": "sconto 10%",
+    "importo": "180,00",
+    "aliquota_iva": "22"
+   },
+   {
+    "codice": "CU-6305-ZZ",
+    "descrizione": "Cuscinetto a sfere 25x62x17",
+    "quantita": "30",
+    "unita": "PZ",
+    "prezzo_unitario": "5,20",
+    "sconti": null,
+    "importo": "156,00",
+    "aliquota_iva": "22"
+   }
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "pratica": "25-codici-quasi-uguali",
+ "tipo": "fattura",
+ "impronta": "d7602b717cd6cdc4b909",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T17:00:25+01:00",
+ "risposta": "{\"fornitore\": \"RACCORDERIA MUGELLO SRL\", \"numero\": \"4410\", \"data\": \"18/12/2026\", \"riferimento_ordine\": \"C-2094\", \"righe\": [{\"codice\": \"RG-3412M\", \"descrizione\": \"Raccordo gomito 3/4 x 1/2 maschio\", \"quantita\": \"50\", \"prezzo_unitario\": \"2,10\", \"importo\": \"105,00\"}, {\"codice\": \"RG-3412F\", \"descrizione\": \"Raccordo gomito 3/4 x 1/2 femmina\", \"quantita\": \"60\", \"prezzo_unitario\": \"2,10\", \"importo\": \"126,00\"}, {\"codice\": \"RG-1212M\", \"descrizione\": \"Raccordo gomito 1/2 x 1/2 maschio\", \"quantita\": \"40\", \"prezzo_unitario\": \"1,75\", \"importo\": \"70,00\"}], \"imponibile\": \"301,00\", \"aliquota_iva\": \"22\", \"iva\": \"66,22\", \"totale\": \"367,22\"}",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 2.83,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1102,
+   "cache_read_input_tokens": 1395,
+   "output_tokens": 341,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1102,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 341,
+     "cache_read_input_tokens": 1395,
+     "cache_creation_input_tokens": 1102,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1102
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

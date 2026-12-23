@@ -1,0 +1,10 @@
+Guarnizioni Casentino Snc
+Fattura 702 del 18/12/2026
+Cliente Officine Bellandi Srl, ordine OD-519
+
+GP-DN50 guarnizione piana DN50 pz 150 x 0,62 = 93,00
+GP-DN80 guarnizione piana DN80 pz 90 x [macchia] = 79,20
+
+Imponibile 172,20
+IVA 22% 37,88
+Totale 210,08

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<FatturaElettronicaHeader>
+<DatiTrasmissione><IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>00000000000</IdCodice></IdTrasmittente><ProgressivoInvio>00001</ProgressivoInvio><FormatoTrasmissione>FPR12</FormatoTrasmissione><CodiceDestinatario>0000000</CodiceDestinatario></DatiTrasmissione>
+<CedentePrestatore><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>00000000000</IdCodice></IdFiscaleIVA><Anagrafica><Denominazione>Imballaggi Pontino Srl</Denominazione></Anagrafica><RegimeFiscale>RF01</RegimeFiscale></DatiAnagrafici><Sede><Indirizzo>Via dei Campi 7</Indirizzo><CAP>00000</CAP><Comune>Borgo Finto</Comune><Provincia>RM</Provincia><Nazione>IT</Nazione></Sede></CedentePrestatore>
+<CessionarioCommittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>00000000000</IdCodice></IdFiscaleIVA><Anagrafica><Denominazione>Officine Bellandi Srl</Denominazione></Anagrafica></DatiAnagrafici><Sede><Indirizzo>Via della Prova 12</Indirizzo><CAP>00000</CAP><Comune>Borgo Finto</Comune><Provincia>RM</Provincia><Nazione>IT</Nazione></Sede></CessionarioCommittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody>
+<DatiGenerali>
+<DatiGeneraliDocumento><TipoDocumento>TD24</TipoDocumento><Divisa>EUR</Divisa><Data>2026-12-15</Data><Numero>2026/2047</Numero><ImportoTotaleDocumento>537.78</ImportoTotaleDocumento></DatiGeneraliDocumento>
+<DatiOrdineAcquisto><IdDocumento>OA-2026/115</IdDocumento></DatiOrdineAcquisto>
+<DatiDDT><NumeroDDT>2026/3390</NumeroDDT><DataDDT>2026-12-10</DataDDT></DatiDDT>
+</DatiGenerali>
+<DatiBeniServizi>
+<DettaglioLinee><NumeroLinea>1</NumeroLinea><CodiceArticolo><CodiceTipo>EAN</CodiceTipo><CodiceValore>0000000000017</CodiceValore></CodiceArticolo><CodiceArticolo><CodiceTipo>Fornitore</CodiceTipo><CodiceValore>SC-403030</CodiceValore></CodiceArticolo><Descrizione>Scatola cartone 40x30x30</Descrizione><Quantita>350.00</Quantita><UnitaMisura>PZ</UnitaMisura><PrezzoUnitario>0.92</PrezzoUnitario><PrezzoTotale>322.00</PrezzoTotale><AliquotaIVA>22.00</AliquotaIVA></DettaglioLinee>
+<DettaglioLinee><NumeroLinea>2</NumeroLinea><CodiceArticolo><CodiceTipo>EAN</CodiceTipo><CodiceValore>0000000000024</CodiceValore></CodiceArticolo><CodiceArticolo><CodiceTipo>Fornitore</CodiceTipo><CodiceValore>NA-50T</CodiceValore></CodiceArticolo><Descrizione>Nastro adesivo trasparente 50 mm</Descrizione><Quantita>72.00</Quantita><UnitaMisura>PZ</UnitaMisura><PrezzoUnitario>1.65</PrezzoUnitario><PrezzoTotale>118.80</PrezzoTotale><AliquotaIVA>22.00</AliquotaIVA></DettaglioLinee>
+<DatiRiepilogo><AliquotaIVA>22.00</AliquotaIVA><ImponibileImporto>440.80</ImponibileImporto><Imposta>96.98</Imposta><EsigibilitaIVA>I</EsigibilitaIVA></DatiRiepilogo>
+</DatiBeniServizi>
+</FatturaElettronicaBody>
+</p:FatturaElettronica>

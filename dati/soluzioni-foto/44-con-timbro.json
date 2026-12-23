@@ -1,0 +1,156 @@
+{
+ "errori": [
+  {
+   "tipo": "riga_in_piu",
+   "documento": "fattura",
+   "euro": "18.50"
+  }
+ ],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Cancelleria Torre Srl",
+   "numero": "UA-0916",
+   "data": "02/12/2026",
+   "riferimento_ordine": null,
+   "righe": [
+    {
+     "codice": "CRT-A4-80",
+     "descrizione": "Carta A4 80 g (risma)",
+     "quantita": "50",
+     "prezzo_unitario": "4,15",
+     "importo": null
+    },
+    {
+     "codice": "TNR-HX12",
+     "descrizione": "Toner nero HX12",
+     "quantita": "4",
+     "prezzo_unitario": "61,00",
+     "importo": null
+    },
+    {
+     "codice": "ETC-7037",
+     "descrizione": "Etichette 70x37 (100 fg)",
+     "quantita": "10",
+     "prezzo_unitario": "7,80",
+     "importo": null
+    }
+   ],
+   "imponibile": null,
+   "aliquota_iva": "22",
+   "iva": null,
+   "totale": null
+  },
+  "ddt": {
+   "fornitore": "Cancelleria Torre Srl",
+   "numero": "2264",
+   "data": "04/12/2026",
+   "riferimento_ordine": "UA-0916",
+   "righe": [
+    {
+     "codice": "CRT-A4-80",
+     "descrizione": "Carta A4 80 g (risma)",
+     "quantita": "50",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "TNR-HX12",
+     "descrizione": "Toner nero HX12",
+     "quantita": "4",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "ETC-7037",
+     "descrizione": "Etichette 70x37 (100 fg)",
+     "quantita": "10",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ],
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null
+  },
+  "fattura": {
+   "fornitore": "Cancelleria Torre Srl",
+   "numero": "V-7719",
+   "data": "07/12/2026",
+   "riferimento_ordine": "UA-0916",
+   "righe": [
+    {
+     "codice": "CRT-A4-80",
+     "descrizione": "Carta A4 80 g (risma)",
+     "quantita": "50",
+     "prezzo_unitario": "4,15",
+     "importo": "207,50"
+    },
+    {
+     "codice": "TNR-HX12",
+     "descrizione": "Toner nero HX12",
+     "quantita": "4",
+     "prezzo_unitario": "61,00",
+     "importo": "244,00"
+    },
+    {
+     "codice": "ETC-7037",
+     "descrizione": "Etichette 70x37 (100 fg)",
+     "quantita": "10",
+     "prezzo_unitario": "7,80",
+     "importo": "78,00"
+    },
+    {
+     "codice": "SPD-EXPR",
+     "descrizione": "Contributo consegna urgente",
+     "quantita": "1",
+     "prezzo_unitario": "18,50",
+     "importo": "18,50"
+    }
+   ],
+   "imponibile": "548,00",
+   "aliquota_iva": "22",
+   "iva": "120,56",
+   "totale": "668,56"
+  }
+ },
+ "danni": {
+  "ordine": [
+   [
+    "timbro",
+    "INVIATO\n02 DIC 2026",
+    800,
+    500,
+    14
+   ]
+  ],
+  "ddt": [
+   [
+    "timbro",
+    "MERCE RICEVUTA\nMAGAZZINO",
+    760,
+    560,
+    -10
+   ],
+   [
+    "rumore",
+    4
+   ]
+  ],
+  "fattura": [
+   [
+    "timbro",
+    "REGISTRATA\nPROT. 4417",
+    850,
+    790,
+    18
+   ],
+   [
+    "storta",
+    -3,
+    0.03,
+    6
+   ]
+  ]
+ }
+}

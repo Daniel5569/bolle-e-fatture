@@ -1,0 +1,14 @@
+{
+ "pratica": "41-foto-storte",
+ "tipo": "fattura",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:14:21+01:00",
+ "grezzo": "```json\n{\"fornitore\": \"Ferramenta Colle Alto Srl\", \"numero\": \"2026/1406\", \"data\": \"11/12/2026\", \"riferimento_ordine\": \"ACQ-2207\", \"righe\": [{\"codice\": \"VTE-0835\", \"descrizione\": \"Vite testa esagonale 8x35\", \"quantita\": \"400\", \"prezzo_unitario\": \"0,18\", \"importo\": \"72,00\"}, {\"codice\": \"DAD-M08\", \"descrizione\": \"Dado autobloccante M8\", \"quantita\": \"400\", \"prezzo_unitario\": \"0,07\", \"importo\": \"28,00\"}, {\"codice\": \"RND-08L\", \"descrizione\": \"Rondella larga 8 mm\", \"quantita\": \"800\", \"prezzo_unitario\": \"0,03\", \"importo\": \"24,00\"}, {\"codice\": \"PRF-4040\", \"descrizione\": \"Profilo alluminio 40x40 3 m\", \"quantita\": \"16\", \"prezzo_unitario\": \"29,80\", \"importo\": \"476,80\"}], \"imponibile\": \"600,80\", \"aliquota_iva\": \"22\", \"iva\": \"132,18\", \"totale\": \"732,98\"}\n```",
+ "trascrizione": "Ferramenta Colle Alto Srl\nVia dei Campi 7, 00000 Borgo Finto (RM)\nSpett.le\nOfficine Bellandi Srl\nFattura n. 2026/1406\nData: 11/12/2026\nVostro ordine n. ACQ-2207\nCodice | Descrizione | Q.tà | Prezzo | Importo\nVTE-0835 | Vite testa esagonale 8x35 | 400 | 0,18 | 72,00\nDAD-M08 | Dado autobloccante M8 | 400 | 0,07 | 28,00\nRND-08L | Rondella larga 8 mm | 800 | 0,03 | 24,00\nPRF-4040 | Profilo alluminio 40x40 3 m | 16 | 29,80 | 476,80\nImponibile | 600,80\nIVA 22% | 132,18\nTotale fattura | € 732,98",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 5.45,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

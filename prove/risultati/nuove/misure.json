@@ -1,0 +1,175 @@
+{
+ "data": "2026-12-22T16:50:58+01:00",
+ "modelli": [
+  "claude-haiku-5-5"
+ ],
+ "documenti": 18,
+ "campi_giusti": 297,
+ "campi_totali": 300,
+ "errori_trovati": 5,
+ "errori_attesi": 5,
+ "importi_errore_giusti": 5,
+ "falsi_allarmi": 4,
+ "valori_scritti_dal_modello": 243,
+ "valori_non_presenti_nel_testo": 0,
+ "valori_lontani_dal_loro_articolo": 0,
+ "campi_vuoti_riempiti_dal_modello": 1,
+ "secondi_medi_per_documento": 4.0,
+ "secondi_max_per_documento": 6.75,
+ "campi_sbagliati": [
+  {
+   "pratica": "22-decimali-e-chili",
+   "documento": "ordine",
+   "campo": "numero",
+   "letto": null,
+   "atteso": "448-26"
+  },
+  {
+   "pratica": "22-decimali-e-chili",
+   "documento": "ordine",
+   "campo": "riferimento_ordine",
+   "letto": "448-26",
+   "atteso": null
+  },
+  {
+   "pratica": "26-tutto-in-una-frase",
+   "documento": "ordine",
+   "campo": "numero",
+   "letto": null,
+   "atteso": "1206"
+  }
+ ],
+ "casi": [
+  {
+   "pratica": "21-due-errori-insieme",
+   "attesi": [
+    {
+     "tipo": "prezzo",
+     "documento": "fattura",
+     "euro": "12.00"
+    },
+    {
+     "tipo": "quantita",
+     "documento": "fattura",
+     "euro": "30.00"
+    }
+   ],
+   "segnalati": [
+    {
+     "tipo": "prezzo",
+     "titolo": "Prezzo diverso: BLZ-1260",
+     "euro": "12.00",
+     "livello": "errore"
+    },
+    {
+     "tipo": "quantita",
+     "titolo": "Quantità diversa: BRG-M16",
+     "euro": "30.00",
+     "livello": "errore"
+    }
+   ],
+   "falsi_allarmi": []
+  },
+  {
+   "pratica": "22-decimali-e-chili",
+   "attesi": [],
+   "segnalati": [
+    {
+     "tipo": "campo_mancante",
+     "titolo": "Manca: numero (ordine)",
+     "euro": null,
+     "livello": "controllare"
+    }
+   ],
+   "falsi_allarmi": [
+    "Manca: numero (ordine)"
+   ]
+  },
+  {
+   "pratica": "23-ordini-nel-documento",
+   "attesi": [
+    {
+     "tipo": "prezzo",
+     "documento": "fattura",
+     "euro": "40.00"
+    }
+   ],
+   "segnalati": [
+    {
+     "tipo": "prezzo",
+     "titolo": "Prezzo diverso: RAL7016-1",
+     "euro": "40.00",
+     "livello": "errore"
+    }
+   ],
+   "falsi_allarmi": []
+  },
+  {
+   "pratica": "24-manca-un-prezzo",
+   "attesi": [
+    {
+     "tipo": "campo_mancante",
+     "documento": "fattura",
+     "euro": null
+    }
+   ],
+   "segnalati": [
+    {
+     "tipo": "campo_mancante",
+     "titolo": "Manca: prezzo unitario (fattura)",
+     "euro": null,
+     "livello": "controllare"
+    }
+   ],
+   "falsi_allarmi": []
+  },
+  {
+   "pratica": "25-codici-quasi-uguali",
+   "attesi": [
+    {
+     "tipo": "quantita",
+     "documento": "fattura",
+     "euro": "21.00"
+    }
+   ],
+   "segnalati": [
+    {
+     "tipo": "quantita",
+     "titolo": "Quantità diversa: RG-3412F",
+     "euro": "21.00",
+     "livello": "errore"
+    }
+   ],
+   "falsi_allarmi": []
+  },
+  {
+   "pratica": "26-tutto-in-una-frase",
+   "attesi": [],
+   "segnalati": [
+    {
+     "tipo": "campo_mancante",
+     "titolo": "Manca: numero (ordine)",
+     "euro": null,
+     "livello": "controllare"
+    },
+    {
+     "tipo": "valore_non_verificato",
+     "titolo": "Da controllare: quantità (ordine)",
+     "euro": null,
+     "livello": "controllare"
+    },
+    {
+     "tipo": "valore_non_verificato",
+     "titolo": "Da controllare: quantità (ordine)",
+     "euro": null,
+     "livello": "controllare"
+    }
+   ],
+   "falsi_allarmi": [
+    "Manca: numero (ordine)",
+    "Da controllare: quantità (ordine)",
+    "Da controllare: quantità (ordine)"
+   ]
+  }
+ ]
+}

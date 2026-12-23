@@ -1,0 +1,50 @@
+{
+ "pratica": "35-testo-a-capo",
+ "tipo": "fattura",
+ "impronta": "4a58ba5a2a513d41be5a",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T17:02:53+01:00",
+ "risposta": "```json\n{\n  \"fornitore\": \"CUSCINETTI MERSE SRL\",\n  \"numero\": \"8816\",\n  \"data\": \"18/12/2026\",\n  \"riferimento_ordine\": \"PO-5540\",\n  \"righe\": [\n    {\n      \"codice\": \"6204-2RS\",\n      \"descrizione\": \"Cuscinetto a sfere 20x47x14\",\n      \"quantita\": \"60\",\n      \"prezzo_unitario\": \"4,35\",\n      \"importo\": \"261,00\"\n    },\n    {\n      \"codice\": \"UCP-205\",\n      \"descrizione\": \"Supporto ritto albero 25\",\n      \"quantita\": \"8\",\n      \"prezzo_unitario\": \"11,90\",\n      \"importo\": \"95,20\"\n    }\n  ],\n  \"imponibile\": \"356,20\",\n  \"aliquota_iva\": \"22\",\n  \"iva\": \"78,36\",\n  \"totale\": \"434,56\"\n}\n```",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 3.38,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1049,
+   "cache_read_input_tokens": 1395,
+   "output_tokens": 527,
+   "output_tokens_details": {
+    "thinking_tokens": 227
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1049,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 527,
+     "cache_read_input_tokens": 1395,
+     "cache_creation_input_tokens": 1049,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1049
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

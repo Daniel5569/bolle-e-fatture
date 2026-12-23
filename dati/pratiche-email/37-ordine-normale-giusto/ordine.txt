@@ -1,0 +1,7 @@
+OFFICINE BELLANDI SRL
+ORDINE DI ACQUISTO N. OA-2026/140 DEL 11/12/2026
+Fornitore: Lubrificanti Pesa Srl
+
+Codice      Descrizione               Q.tà   Prezzo
+OL-1040     Olio motore 10W40 5 L     16     21,40
+GR-LT2      Grasso al litio 1 kg      10     7,60

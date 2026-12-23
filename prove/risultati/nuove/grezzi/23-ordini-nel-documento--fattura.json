@@ -1,0 +1,50 @@
+{
+ "pratica": "23-ordini-nel-documento",
+ "tipo": "fattura",
+ "impronta": "dc18e10f57143990b486",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T16:50:01+01:00",
+ "risposta": "```json\n{\n  \"fornitore\": \"Colori Versilia Srl\",\n  \"numero\": \"1290\",\n  \"data\": \"18/12/2026\",\n  \"riferimento_ordine\": \"88/2026\",\n  \"righe\": [\n    {\n      \"codice\": \"RAL7016-1\",\n      \"descrizione\": \"Smalto spray RAL 7016 400 ml\",\n      \"quantita\": \"80\",\n      \"prezzo_unitario\": \"5,00\",\n      \"importo\": \"400,00\"\n    },\n    {\n      \"codice\": \"DIL-5\",\n      \"descrizione\": \"Diluente nitro 5 L\",\n      \"quantita\": \"6\",\n      \"prezzo_unitario\": \"17,20\",\n      \"importo\": \"103,20\"\n    }\n  ],\n  \"imponibile\": \"503,20\",\n  \"aliquota_iva\": \"22\",\n  \"iva\": \"110,70\",\n  \"totale\": \"613,90\"\n}\n```",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 4.26,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1117,
+   "cache_read_input_tokens": 1361,
+   "output_tokens": 642,
+   "output_tokens_details": {
+    "thinking_tokens": 347
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1117,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 642,
+     "cache_read_input_tokens": 1361,
+     "cache_creation_input_tokens": 1117,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1117
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

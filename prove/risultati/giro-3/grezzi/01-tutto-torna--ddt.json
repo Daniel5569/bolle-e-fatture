@@ -1,0 +1,50 @@
+{
+ "pratica": "01-tutto-torna",
+ "tipo": "ddt",
+ "impronta": "4de4213843493055cc3d",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T17:00:39+01:00",
+ "risposta": "{\"fornitore\": \"Ferramenta Monteverde Srl\", \"numero\": \"1187\", \"data\": \"09/12/2026\", \"riferimento_ordine\": \"OA-2026/101\", \"righe\": [{\"codice\": \"VT-0830\", \"descrizione\": \"Vite testa esagonale 8x30\", \"quantita\": \"500\", \"prezzo_unitario\": null, \"importo\": null}, {\"codice\": \"DD-0008\", \"descrizione\": \"Dado autobloccante M8\", \"quantita\": \"500\", \"prezzo_unitario\": null, \"importo\": null}, {\"codice\": \"RN-0816\", \"descrizione\": \"Rondella piana 8x16\", \"quantita\": \"1000\", \"prezzo_unitario\": null, \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": null, \"iva\": null, \"totale\": null}",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 3.9,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1165,
+   "cache_read_input_tokens": 1408,
+   "output_tokens": 607,
+   "output_tokens_details": {
+    "thinking_tokens": 333
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1165,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 607,
+     "cache_read_input_tokens": 1408,
+     "cache_creation_input_tokens": 1165,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1165
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "segnalazioni": [
+  {
+   "tipo": "ddt_diverso",
+   "livello": "errore",
+   "euro": null
+  }
+ ],
+ "fattura": {
+  "fornitore": "Imballaggi Pontino Srl",
+  "partita_iva": "IT00000000000",
+  "numero": "2026/2047",
+  "data": "15/12/2026",
+  "riferimento_ordine": "OA-2026/115",
+  "ddt": [
+   "2026/3390"
+  ],
+  "imponibile": "440,80",
+  "aliquota_iva": "22",
+  "iva": "96,98",
+  "totale": "537,78",
+  "righe": [
+   {
+    "codice": "SC-403030",
+    "descrizione": "Scatola cartone 40x30x30",
+    "quantita": "350",
+    "unita": "PZ",
+    "prezzo_unitario": "0,92",
+    "sconti": null,
+    "importo": "322,00",
+    "aliquota_iva": "22"
+   },
+   {
+    "codice": "NA-50T",
+    "descrizione": "Nastro adesivo trasparente 50 mm",
+    "quantita": "72",
+    "unita": "PZ",
+    "prezzo_unitario": "1,65",
+    "sconti": null,
+    "importo": "118,80",
+    "aliquota_iva": "22"
+   }
+  ]
+ }
+}

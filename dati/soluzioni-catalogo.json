@@ -1,0 +1,819 @@
+[
+ {
+  "foto": "pag-31.jpg",
+  "pagina": "31",
+  "impaginazione": "tabella",
+  "articoli": [
+   {
+    "codice": "11.0119",
+    "nome": "Pistone completo",
+    "misure": "Ø 52,40 mm",
+    "anno": "1981-82"
+   },
+   {
+    "codice": "11.0120",
+    "nome": "Pistone completo 1ª maggiorazione",
+    "misure": "Ø 52,60 mm",
+    "anno": "1984-87"
+   },
+   {
+    "codice": "11.0120/B",
+    "nome": "Pistone completo 2ª maggiorazione",
+    "misure": "Ø 52,80 mm",
+    "anno": "1984-86"
+   },
+   {
+    "codice": "11.0122",
+    "nome": "Serie fasce elastiche",
+    "misure": "Ø 52,40x1,5",
+    "anno": "1981"
+   },
+   {
+    "codice": "11.0122/B",
+    "nome": "Fascia raschiaolio",
+    "misure": "Ø 52,40x3,0",
+    "anno": "1981-83"
+   },
+   {
+    "codice": "11.0125",
+    "nome": "Spinotto pistone",
+    "misure": "15x44 mm",
+    "anno": "1984-87"
+   },
+   {
+    "codice": "11.0125/B",
+    "nome": "Fermo spinotto",
+    "misure": "Ø 16x1,2",
+    "anno": "1980-83"
+   },
+   {
+    "codice": "11.0126",
+    "nome": "Gabbia a rulli biella",
+    "misure": "15x19x20",
+    "anno": "1986"
+   },
+   {
+    "codice": "11.0136",
+    "nome": "Biella completa",
+    "misure": "L 104,5 mm",
+    "anno": "1985-87"
+   },
+   {
+    "codice": "11.0136/B",
+    "nome": "Asse di accoppiamento",
+    "misure": "20x52 mm",
+    "anno": null
+   },
+   {
+    "codice": "11.0138",
+    "nome": "Guarnizione testa",
+    "misure": "Ø 54x0,8",
+    "anno": "1986"
+   },
+   {
+    "codice": "11.0138/B",
+    "nome": "Guarnizione base cilindro",
+    "misure": "sp. 0,5 mm",
+    "anno": "1982"
+   }
+  ]
+ },
+ {
+  "foto": "pag-32.jpg",
+  "pagina": "32",
+  "impaginazione": "gruppi",
+  "articoli": [
+   {
+    "codice": "12.0282",
+    "nome": "Cuscinetto di banco destro",
+    "misure": "25x52x15",
+    "anno": "1982-84"
+   },
+   {
+    "codice": "12.0284",
+    "nome": "Cuscinetto di banco sinistro",
+    "misure": "25x62x17",
+    "anno": "1982-84"
+   },
+   {
+    "codice": "12.0286",
+    "nome": "Cuscinetto albero primario",
+    "misure": "17x40x12",
+    "anno": "1982-84"
+   },
+   {
+    "codice": "12.0289",
+    "nome": "Cuscinetto albero secondario",
+    "misure": "20x47x14",
+    "anno": "1982-84"
+   },
+   {
+    "codice": "12.0292",
+    "nome": "Paraolio volano",
+    "misure": "28x42x7",
+    "anno": "1981"
+   },
+   {
+    "codice": "12.0292/B",
+    "nome": "Paraolio frizione",
+    "misure": null,
+    "anno": "1981",
+    "coperto": "misure"
+   },
+   {
+    "codice": "12.0294",
+    "nome": "Paraolio pignone",
+    "misure": "30x40x7",
+    "anno": "1981"
+   },
+   {
+    "codice": "12.0304",
+    "nome": "Paraolio leva cambio",
+    "misure": "12x19x5",
+    "anno": "1981"
+   },
+   {
+    "codice": "12.0314",
+    "nome": "Paraolio messa in moto",
+    "misure": "16x24x7",
+    "anno": "1984"
+   },
+   {
+    "codice": "12.0316",
+    "nome": "Anello di tenuta",
+    "misure": "Ø 34x2,5",
+    "anno": "1984"
+   },
+   {
+    "codice": "12.0317",
+    "nome": "Rondella di rasamento",
+    "misure": "20,2x32x0,5",
+    "anno": "1984"
+   },
+   {
+    "codice": "12.0318",
+    "nome": "Distanziale pignone",
+    "misure": "20x28x11,5",
+    "anno": "1984"
+   }
+  ]
+ },
+ {
+  "foto": "pag-33.jpg",
+  "pagina": "33",
+  "impaginazione": "virgolette",
+  "articoli": [
+   {
+    "codice": "14.0183",
+    "nome": "Disco conduttore guarnito",
+    "misure": "Ø 118x3,2",
+    "anno": "1980"
+   },
+   {
+    "codice": "14.0186",
+    "nome": "Disco condotto",
+    "misure": "Ø 116x1,5",
+    "anno": "1980"
+   },
+   {
+    "codice": "14.0196",
+    "nome": "Serie dischi completa",
+    "misure": "6+5 dischi",
+    "anno": "1980"
+   },
+   {
+    "codice": "14.0206",
+    "nome": "Molla frizione",
+    "misure": "Ø 16x32,5",
+    "anno": "1980"
+   },
+   {
+    "codice": "14.0209",
+    "nome": "Molla frizione rinforzata",
+    "misure": "Ø 16x34,0",
+    "anno": "1987-90"
+   },
+   {
+    "codice": "14.0212",
+    "nome": "Campana frizione",
+    "misure": "61 denti",
+    "anno": "1987-90"
+   },
+   {
+    "codice": "14.0222",
+    "nome": "Mozzo frizione",
+    "misure": "16 scanalature",
+    "anno": "1987-90"
+   },
+   {
+    "codice": "14.0225",
+    "nome": "Asta di spinta",
+    "misure": "Ø 6x148",
+    "anno": "1987-90"
+   },
+   {
+    "codice": "14.0227",
+    "nome": "Sfera asta di spinta",
+    "misure": "Ø 5,5 mm",
+    "anno": "1986"
+   },
+   {
+    "codice": "14.0237",
+    "nome": "Piatto spingidisco",
+    "misure": "Ø 112 mm",
+    "anno": "1986"
+   },
+   {
+    "codice": "14.0238",
+    "nome": "Dado mozzo",
+    "misure": "M16x1",
+    "anno": "1986"
+   },
+   {
+    "codice": "14.0241",
+    "nome": "Cavo frizione",
+    "misure": "L 1080 mm",
+    "anno": "1986"
+   }
+  ]
+ },
+ {
+  "foto": "pag-34.jpg",
+  "pagina": "34",
+  "impaginazione": "schede",
+  "articoli": [
+   {
+    "codice": "21.0217",
+    "nome": "Pignone catena",
+    "misure": "13 denti",
+    "anno": "1982-85"
+   },
+   {
+    "codice": "21.0220",
+    "nome": "Pignone catena",
+    "misure": "14 denti",
+    "anno": "1981-84"
+   },
+   {
+    "codice": "21.0221",
+    "nome": "Pignone catena",
+    "misure": "15 denti",
+    "anno": "1986-89"
+   },
+   {
+    "codice": "21.0221/B",
+    "nome": "Corona posteriore",
+    "misure": "44 denti",
+    "anno": "1982"
+   },
+   {
+    "codice": "21.0231",
+    "nome": "Corona posteriore",
+    "misure": "46 denti",
+    "anno": "1982-84"
+   },
+   {
+    "codice": "21.0231/B",
+    "nome": "Corona posteriore",
+    "misure": "48 denti",
+    "anno": "1984-85"
+   },
+   {
+    "codice": "21.0233",
+    "nome": "Catena",
+    "misure": "428 118 maglie",
+    "anno": "1984"
+   },
+   {
+    "codice": "21.0243",
+    "nome": "Catena rinforzata",
+    "misure": "428 122 maglie",
+    "anno": "1987"
+   },
+   {
+    "codice": "21.0253",
+    "nome": "Giunto catena",
+    "misure": "428",
+    "anno": "1983-86"
+   },
+   {
+    "codice": "21.0263",
+    "nome": "Pattino forcellone",
+    "misure": "L 210 mm",
+    "anno": "1986-88"
+   },
+   {
+    "codice": "21.0265",
+    "nome": "Tendicatena destro",
+    "misure": "M8x62",
+    "anno": "1980"
+   },
+   {
+    "codice": "21.0275",
+    "nome": "Tendicatena sinistro",
+    "misure": "M8x62",
+    "anno": "1982"
+   },
+   {
+    "codice": "21.0277",
+    "nome": "Parastrappi",
+    "misure": "Ø 38x24",
+    "anno": "1981-82"
+   }
+  ]
+ },
+ {
+  "foto": "pag-35.jpg",
+  "pagina": "35",
+  "impaginazione": "tabella",
+  "articoli": [
+   {
+    "codice": "23.0475",
+    "nome": "Carburatore completo",
+    "misure": "Ø 24 mm",
+    "anno": "1984"
+   },
+   {
+    "codice": "23.0485",
+    "nome": "Carburatore completo",
+    "misure": "Ø 26 mm",
+    "anno": "1981"
+   },
+   {
+    "codice": "23.0487",
+    "nome": "Getto massimo",
+    "misure": "105",
+    "anno": "1981"
+   },
+   {
+    "codice": "23.0489",
+    "nome": "Getto massimo",
+    "misure": "108",
+    "anno": "1982"
+   },
+   {
+    "codice": "23.0492",
+    "nome": "Getto minimo",
+    "misure": "45",
+    "anno": "1985-88"
+   },
+   {
+    "codice": "23.0495",
+    "nome": "Spillo conico",
+    "misure": "Ø 2,5 E10",
+    "anno": "1984-87"
+   },
+   {
+    "codice": "23.0498",
+    "nome": "Valvola gas",
+    "misure": "taglio 40",
+    "anno": "1987"
+   },
+   {
+    "codice": "23.0500",
+    "nome": "Galleggiante",
+    "misure": null,
+    "anno": "1986-88",
+    "coperto": "misure"
+   },
+   {
+    "codice": "23.0500/B",
+    "nome": "Guarnizione vaschetta",
+    "misure": "sp. 1,0 mm",
+    "anno": "1986-87"
+   },
+   {
+    "codice": "23.0510",
+    "nome": "Collettore aspirazione",
+    "misure": "Ø 28x55",
+    "anno": "1985-86"
+   },
+   {
+    "codice": "23.0520",
+    "nome": "Fascetta collettore",
+    "misure": "32-50 mm",
+    "anno": "1984-87"
+   },
+   {
+    "codice": "23.0520/B",
+    "nome": "Filtro aria in spugna",
+    "misure": "180x90x25",
+    "anno": null
+   },
+   {
+    "codice": "23.0522",
+    "nome": "Lamella aspirazione",
+    "misure": "sp. 0,35 mm",
+    "anno": "1981-83"
+   }
+  ]
+ },
+ {
+  "foto": "pag-36.jpg",
+  "pagina": "36",
+  "impaginazione": "gruppi",
+  "articoli": [
+   {
+    "codice": "31.0516",
+    "nome": "Candela",
+    "misure": "14x1,25x19",
+    "anno": "1980-82"
+   },
+   {
+    "codice": "31.0526",
+    "nome": "Cappuccio candela",
+    "misure": "5 kohm",
+    "anno": "1980-82"
+   },
+   {
+    "codice": "31.0528",
+    "nome": "Bobina alta tensione",
+    "misure": "12V",
+    "anno": "1980-82"
+   },
+   {
+    "codice": "31.0530",
+    "nome": "Centralina accensione",
+    "misure": "6 poli",
+    "anno": "1980-82"
+   },
+   {
+    "codice": "31.0533",
+    "nome": "Regolatore di tensione",
+    "misure": "12V 150W",
+    "anno": "1983-86"
+   },
+   {
+    "codice": "31.0533/B",
+    "nome": "Lampada faro",
+    "misure": "12V 35/35W",
+    "anno": "1983-86"
+   },
+   {
+    "codice": "31.0536",
+    "nome": "Lampada posizione",
+    "misure": "12V 4W",
+    "anno": "1983-86"
+   },
+   {
+    "codice": "31.0539",
+    "nome": "Lampada stop",
+    "misure": "12V 21/5W",
+    "anno": "1983-86"
+   },
+   {
+    "codice": "31.0539/B",
+    "nome": "Intermittenza",
+    "misure": "12V 2x10W",
+    "anno": "1985-87"
+   },
+   {
+    "codice": "31.0539/C",
+    "nome": "Interruttore stop",
+    "misure": "M10x1",
+    "anno": "1985-87"
+   },
+   {
+    "codice": "31.0549",
+    "nome": "Batteria",
+    "misure": "12V 5Ah",
+    "anno": "1985-87"
+   },
+   {
+    "codice": "31.0559",
+    "nome": "Fusibile",
+    "misure": "15A",
+    "anno": "1985-87"
+   }
+  ]
+ },
+ {
+  "foto": "pag-37.jpg",
+  "pagina": "37",
+  "impaginazione": "virgolette",
+  "articoli": [
+   {
+    "codice": "41.0368",
+    "nome": "Disco freno anteriore",
+    "misure": "Ø 240x4,0",
+    "anno": "1986-88"
+   },
+   {
+    "codice": "41.0368/B",
+    "nome": "Disco freno posteriore",
+    "misure": "Ø 220x4,0",
+    "anno": "1986-88"
+   },
+   {
+    "codice": "41.0371",
+    "nome": "Pastiglie anteriori",
+    "misure": "61x42x9,5",
+    "anno": "1986-88"
+   },
+   {
+    "codice": "41.0372",
+    "nome": "Pastiglie posteriori",
+    "misure": "52x40x8,0",
+    "anno": "1986-88"
+   },
+   {
+    "codice": "41.0375",
+    "nome": "Ganasce freno",
+    "misure": "Ø 130x28",
+    "anno": "1980"
+   },
+   {
+    "codice": "41.0385",
+    "nome": "Molla ganasce",
+    "misure": "L 47 mm",
+    "anno": "1980"
+   },
+   {
+    "codice": "41.0388",
+    "nome": "Pompa freno anteriore",
+    "misure": "Ø 12,7 mm",
+    "anno": "1980"
+   },
+   {
+    "codice": "41.0388/B",
+    "nome": "Tubo freno anteriore",
+    "misure": "L 890 mm",
+    "anno": "1980"
+   },
+   {
+    "codice": "41.0390",
+    "nome": "Tubo freno posteriore",
+    "misure": "L 470 mm",
+    "anno": "1980-83"
+   },
+   {
+    "codice": "41.0391",
+    "nome": "Pistoncino pinza",
+    "misure": "Ø 30x26",
+    "anno": "1980-83"
+   },
+   {
+    "codice": "41.0393",
+    "nome": "Serie guarnizioni pinza",
+    "misure": "Ø 30 mm",
+    "anno": "1980-83"
+   },
+   {
+    "codice": "41.0403",
+    "nome": "Vite di spurgo",
+    "misure": "M8x1,25",
+    "anno": "1980-83"
+   },
+   {
+    "codice": "41.0404",
+    "nome": "Cavo freno anteriore",
+    "misure": "L 1145 mm",
+    "anno": "1980-83"
+   }
+  ]
+ },
+ {
+  "foto": "pag-38.jpg",
+  "pagina": "38",
+  "impaginazione": "schede",
+  "articoli": [
+   {
+    "codice": "44.0587",
+    "nome": "Stelo forcella",
+    "misure": "Ø 35x580",
+    "anno": "1987"
+   },
+   {
+    "codice": "44.0588",
+    "nome": "Paraolio forcella",
+    "misure": "35x47x10",
+    "anno": "1981"
+   },
+   {
+    "codice": "44.0591",
+    "nome": "Raschiapolvere forcella",
+    "misure": "35x48x13",
+    "anno": "1987-88"
+   },
+   {
+    "codice": "44.0594",
+    "nome": "Molla forcella",
+    "misure": "L 412 mm",
+    "anno": "1982"
+   },
+   {
+    "codice": "44.0594/B",
+    "nome": "Ammortizzatore",
+    "misure": "int. 330 mm",
+    "anno": "1985"
+   },
+   {
+    "codice": "44.0597",
+    "nome": "Ammortizzatore a gas",
+    "misure": "int. 340 mm",
+    "anno": "1985-87"
+   },
+   {
+    "codice": "44.0598",
+    "nome": "Boccola forcellone",
+    "misure": "18x24x30",
+    "anno": "1987"
+   },
+   {
+    "codice": "44.0608",
+    "nome": "Perno forcellone",
+    "misure": "M14x245",
+    "anno": "1983"
+   },
+   {
+    "codice": "44.0611",
+    "nome": "Serie sterzo",
+    "misure": "30x48x12",
+    "anno": "1986"
+   },
+   {
+    "codice": "44.0621",
+    "nome": "Manubrio",
+    "misure": "Ø 22x760",
+    "anno": "1982-84"
+   },
+   {
+    "codice": "44.0621/B",
+    "nome": "Manopola destra",
+    "misure": "Ø 24x118",
+    "anno": "1981-84"
+   },
+   {
+    "codice": "44.0622",
+    "nome": "Manopola sinistra",
+    "misure": "Ø 22x118",
+    "anno": "1984-86"
+   }
+  ]
+ },
+ {
+  "foto": "pag-39.jpg",
+  "pagina": "39",
+  "impaginazione": "tabella",
+  "articoli": [
+   {
+    "codice": "46.0663",
+    "nome": "Cerchio anteriore",
+    "misure": "1,60x21",
+    "anno": "1981-82"
+   },
+   {
+    "codice": "46.0666",
+    "nome": "Cerchio posteriore",
+    "misure": "2,15x18",
+    "anno": "1984-85"
+   },
+   {
+    "codice": "46.0669",
+    "nome": "Raggio anteriore",
+    "misure": "3,5x232",
+    "anno": "1986-89"
+   },
+   {
+    "codice": "46.0671",
+    "nome": "Raggio posteriore",
+    "misure": "4x198",
+    "anno": null,
+    "coperto": "anno"
+   },
+   {
+    "codice": "46.0681",
+    "nome": "Nippolo raggio",
+    "misure": "M4x12",
+    "anno": "1986-88"
+   },
+   {
+    "codice": "46.0683",
+    "nome": "Camera d'aria anteriore",
+    "misure": "2,75-21",
+    "anno": "1980"
+   },
+   {
+    "codice": "46.0684",
+    "nome": "Camera d'aria posteriore",
+    "misure": "4,10-18",
+    "anno": "1980-81"
+   },
+   {
+    "codice": "46.0694",
+    "nome": "Cuscinetto ruota anteriore",
+    "misure": "12x37x12",
+    "anno": "1980-82"
+   },
+   {
+    "codice": "46.0695",
+    "nome": "Cuscinetto ruota posteriore",
+    "misure": "15x42x13",
+    "anno": "1982-85"
+   },
+   {
+    "codice": "46.0697",
+    "nome": "Paraolio ruota",
+    "misure": "22x37x7",
+    "anno": "1983-84"
+   },
+   {
+    "codice": "46.0699",
+    "nome": "Perno ruota anteriore",
+    "misure": "M12x212",
+    "anno": "1982-83"
+   },
+   {
+    "codice": "46.0709",
+    "nome": "Perno ruota posteriore",
+    "misure": "M14x258",
+    "anno": "1982"
+   },
+   {
+    "codice": "46.0711",
+    "nome": "Rinvio contachilometri",
+    "misure": "18 denti",
+    "anno": null
+   }
+  ]
+ },
+ {
+  "foto": "pag-40.jpg",
+  "pagina": "40",
+  "impaginazione": "gruppi",
+  "articoli": [
+   {
+    "codice": "52.0684",
+    "nome": "Serbatoio",
+    "misure": "9,5 litri",
+    "anno": "1981"
+   },
+   {
+    "codice": "52.0687",
+    "nome": "Tappo serbatoio",
+    "misure": "Ø 60 mm",
+    "anno": "1981"
+   },
+   {
+    "codice": "52.0690",
+    "nome": "Rubinetto benzina",
+    "misure": "M14x1",
+    "anno": "1981"
+   },
+   {
+    "codice": "52.0690/B",
+    "nome": "Sella biposto",
+    "misure": "L 640 mm",
+    "anno": "1981"
+   },
+   {
+    "codice": "52.0693",
+    "nome": "Parafango anteriore",
+    "misure": "L 720 mm",
+    "anno": "1984"
+   },
+   {
+    "codice": "52.0696",
+    "nome": "Fianchetto destro",
+    "misure": "310x240",
+    "anno": "1984"
+   },
+   {
+    "codice": "52.0699",
+    "nome": "Fianchetto sinistro",
+    "misure": "310x240",
+    "anno": "1984"
+   },
+   {
+    "codice": "52.0699/B",
+    "nome": "Specchio retrovisore",
+    "misure": "M8x1,25",
+    "anno": "1984"
+   },
+   {
+    "codice": "52.0700",
+    "nome": "Vite fissaggio fianchetto",
+    "misure": "M6x16",
+    "anno": "1986-88"
+   },
+   {
+    "codice": "52.0700/B",
+    "nome": "Gommino antivibrante",
+    "misure": "Ø 18x10",
+    "anno": "1986-88"
+   },
+   {
+    "codice": "52.0700/C",
+    "nome": "Serie viti carter",
+    "misure": "M6 14 pezzi",
+    "anno": "1986-88"
+   },
+   {
+    "codice": "52.0700/D",
+    "nome": "Decalcomania serbatoio",
+    "misure": "280x65",
+    "anno": "1986-88"
+   }
+  ]
+ }
+]

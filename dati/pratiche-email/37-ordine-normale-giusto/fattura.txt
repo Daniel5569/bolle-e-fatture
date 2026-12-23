@@ -1,0 +1,11 @@
+Lubrificanti Pesa Srl
+FATTURA 1377 del 16/12/2026
+Cliente: Officine Bellandi Srl
+Rif. ordine OA-2026/140
+
+OL-1040     Olio motore 10W40 5 L     16   21,40   342,40
+GR-LT2      Grasso al litio 1 kg      10    7,60    76,00
+
+Imponibile 418,40
+IVA 22% 92,05
+Totale 510,45

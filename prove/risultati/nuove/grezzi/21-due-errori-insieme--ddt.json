@@ -1,0 +1,50 @@
+{
+ "pratica": "21-due-errori-insieme",
+ "tipo": "ddt",
+ "impronta": "eff9d08f867f04e5799b",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T16:49:53+01:00",
+ "risposta": "```json\n{\n  \"fornitore\": \"Bulloneria Serchio Srl\",\n  \"numero\": \"6012\",\n  \"data\": \"17.12.2026\",\n  \"riferimento_ordine\": \"2026/OF/0771\",\n  \"righe\": [\n    {\n      \"codice\": \"BLZ-1260\",\n      \"descrizione\": \"Bullone zincato 12x60\",\n      \"quantita\": \"240\",\n      \"prezzo_unitario\": null,\n      \"importo\": null\n    },\n    {\n      \"codice\": \"BRG-M16\",\n      \"descrizione\": \"Barra filettata M16 1 m\",\n      \"quantita\": \"24\",\n      \"prezzo_unitario\": null,\n      \"importo\": null\n    }\n  ],\n  \"imponibile\": null,\n  \"aliquota_iva\": null,\n  \"iva\": null,\n  \"totale\": null\n}\n```",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 4.97,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 2435,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 688,
+   "output_tokens_details": {
+    "thinking_tokens": 415
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2435,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 688,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 2435,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2435
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

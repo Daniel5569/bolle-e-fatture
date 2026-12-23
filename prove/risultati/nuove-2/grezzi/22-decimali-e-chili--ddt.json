@@ -1,0 +1,50 @@
+{
+ "pratica": "22-decimali-e-chili",
+ "tipo": "ddt",
+ "impronta": "d95ca42587e7805eb4b3",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T16:59:58+01:00",
+ "risposta": "{\"fornitore\": \"METALLI GARFAGNANA SPA\", \"numero\": \"12-0098\", \"data\": \"15 dicembre 2026\", \"riferimento_ordine\": \"448-26\", \"righe\": [{\"codice\": \"LAM-S235-3\", \"descrizione\": \"lamiera S235 sp. 3 mm\", \"quantita\": \"1.250,5\", \"prezzo_unitario\": null, \"importo\": null}, {\"codice\": \"TON-C45-40\", \"descrizione\": \"tondo C45 diam. 40\", \"quantita\": \"312,0\", \"prezzo_unitario\": null, \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": null, \"iva\": null, \"totale\": null}",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 3.35,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1086,
+   "cache_read_input_tokens": 1408,
+   "output_tokens": 458,
+   "output_tokens_details": {
+    "thinking_tokens": 226
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1086,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 458,
+     "cache_read_input_tokens": 1408,
+     "cache_creation_input_tokens": 1086,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1086
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

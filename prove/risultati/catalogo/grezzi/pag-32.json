@@ -1,0 +1,12 @@
+{
+ "foto": "pag-32.jpg",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:18:39+01:00",
+ "trascrizione": "BREZZALTA 125 CRINALE | CATALOGO RICAMBI ED. 1988\nMotore: cuscinetti e paraolio\nN. codice | Denominazione | Misure\nModelli 1982-84\n12.0282 | Cuscinetto di banco destro | 25x52x15\n12.0284 | Cuscinetto di banco sinistro | 25x62x17\n12.0286 | Cuscinetto albero primario | 17x40x12\n12.0289 | Cuscinetto albero secondario | 20x47x14\nModelli 1981\n12.0292 | Paraolio volano | 28x42x7\n12.0292/B | Paraolio frizione | [?]\n12.0294 | Paraolio pignone | 30x40x7\n12.0304 | Paraolio leva cambio | 12x19x5\nModelli 1984\n12.0314 | Paraolio messa in moto | 16x24x7\n12.0316 | Anello di tenuta | Ø 34x2,5\n12.0317 | Rondella di rasamento | 20,2x32x0,5\n12.0318 | Distanziale pignone | 20x28x11,5\n— 32 —",
+ "grezzo": "{\"pagina\": \"32\", \"articoli\": [{\"codice\": \"12.0282\", \"nome\": \"Cuscinetto di banco destro\", \"misure\": \"25x52x15\", \"anno\": \"1982-84\"}, {\"codice\": \"12.0284\", \"nome\": \"Cuscinetto di banco sinistro\", \"misure\": \"25x62x17\", \"anno\": \"1982-84\"}, {\"codice\": \"12.0286\", \"nome\": \"Cuscinetto albero primario\", \"misure\": \"17x40x12\", \"anno\": \"1982-84\"}, {\"codice\": \"12.0289\", \"nome\": \"Cuscinetto albero secondario\", \"misure\": \"20x47x14\", \"anno\": \"1982-84\"}, {\"codice\": \"12.0292\", \"nome\": \"Paraolio volano\", \"misure\": \"28x42x7\", \"anno\": \"1981\"}, {\"codice\": \"12.0292/B\", \"nome\": \"Paraolio frizione\", \"misure\": null, \"anno\": \"1981\"}, {\"codice\": \"12.0294\", \"nome\": \"Paraolio pignone\", \"misure\": \"30x40x7\", \"anno\": \"1981\"}, {\"codice\": \"12.0304\", \"nome\": \"Paraolio leva cambio\", \"misure\": \"12x19x5\", \"anno\": \"1981\"}, {\"codice\": \"12.0314\", \"nome\": \"Paraolio messa in moto\", \"misure\": \"16x24x7\", \"anno\": \"1984\"}, {\"codice\": \"12.0316\", \"nome\": \"Anello di tenuta\", \"misure\": \"Ø 34x2,5\", \"anno\": \"1984\"}, {\"codice\": \"12.0317\", \"nome\": \"Rondella di rasamento\", \"misure\": \"20,2x32x0,5\", \"anno\": \"1984\"}, {\"codice\": \"12.0318\", \"nome\": \"Distanziale pignone\", \"misure\": \"20x28x11,5\", \"anno\": \"1984\"}]}",
+ "errore": null,
+ "secondi": 7.88,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

@@ -1,0 +1,16 @@
+Ferramenta Monteverde Srl
+Via dei Campi 7 - 00000 Borgo Finto (RM)   P.IVA 00000000000
+
+ORDINE N. OA-2026/101   DEL 02/12/2026
+Spett.le Officine Bellandi Srl, Via della Prova 12, 00000 Borgo Finto (RM)
+
+CODICE        DESCRIZIONE                         UM     QTA      PREZZO       IMPORTO
+VT-0830       Vite testa esagonale 8x30           PZ     500        0,18         90,00
+DD-0008       Dado autobloccante M8               PZ     500        0,09         45,00
+RN-0816       Rondella piana 8x16                 PZ    1000        0,03         30,00
+
+Totale imponibile                     165,00
+IVA 22%                                36,30
+TOTALE DOCUMENTO              EUR     201,30
+
+Consegna entro il 11/12/2026.

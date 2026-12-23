@@ -1,0 +1,29 @@
+{
+ "pratica": "31-ordine-dal-telefono",
+ "tipo": "ordine",
+ "impronta": "15714d8a8e83bdd05eed",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:50:03+01:00",
+ "risposta": "{\"fornitore\": \"Utensileria Bisenzio Srl\", \"numero\": \"2217\", \"data\": \"10/12/2026\", \"riferimento_ordine\": null, \"righe\": [{\"codice\": \"PNT-HSS-8\", \"descrizione\": \"punte\", \"quantita\": \"dodici\", \"prezzo_unitario\": \"3,20\", \"importo\": \"38,40\"}, {\"codice\": \"DSC-125\", \"descrizione\": \"dischi da taglio\", \"quantita\": \"venticinque\", \"prezzo_unitario\": \"1,10\", \"importo\": \"27,50\"}], \"imponibile\": \"65,90\", \"aliquota_iva\": \"22\", \"iva\": \"14,49\", \"totale\": \"80,39\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 17.66,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 17.659615500000655,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1171,
+   "output_tokens": 209
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Utensileria Bisenzio Srl\", \"numero\": \"2217\", \"data\": \"10/12/2026\", \"riferimento_ordine\": null, \"righe\": [{\"codice\": \"PNT-HSS-8\", \"descrizione\": \"punte\", \"quantita\": \"dodici\", \"prezzo_unitario\": \"3,20\", \"importo\": \"38,40\"}, {\"codice\": \"DSC-125\", \"descrizione\": \"dischi da taglio\", \"quantita\": \"venticinque\", \"prezzo_unitario\": \"1,10\", \"importo\": \"27,50\"}], \"imponibile\": \"65,90\", \"aliquota_iva\": \"22\", \"iva\": \"14,49\", \"totale\": \"80,39\"}"
+  ]
+ }
+}

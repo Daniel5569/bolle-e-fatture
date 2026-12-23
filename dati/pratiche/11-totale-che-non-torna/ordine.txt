@@ -1,0 +1,15 @@
+Da: acquisti@bellandi.example
+A: vendite@fornitore.example
+Data: 11 dicembre 2026
+Oggetto: Ordine OA-2026/130
+
+Buongiorno Gomma e Plastica Ticino Srl,
+vi confermiamo l'ordine:
+
+- 300 pezzi di Anello OR 32x1,8 NBR (cod. OR-3218) a 0,22 euro l'uno
+- 9 pezzi di Tubo PVC 20 mm rotolo 50 m (cod. TP-PVC20) a 33,00 euro l'uno
+
+Consegna al magazzino 2, portone verde.
+Grazie,
+Ufficio acquisti
+Officine Bellandi Srl

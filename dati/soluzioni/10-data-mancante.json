@@ -1,0 +1,89 @@
+{
+ "errori": [
+  {
+   "tipo": "campo_mancante",
+   "documento": "fattura",
+   "euro": null
+  }
+ ],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Tessuti da Lavoro Ombrone Srl",
+   "numero": "OA-2026/127",
+   "data": "10/12/2026",
+   "riferimento_ordine": null,
+   "righe": [
+    {
+     "codice": "GU-NIT9",
+     "descrizione": "Guanto nitrile taglia 9",
+     "quantita": "200",
+     "prezzo_unitario": "1,15",
+     "importo": "230,00"
+    },
+    {
+     "codice": "TU-BLU-L",
+     "descrizione": "Tuta blu cotone taglia L",
+     "quantita": "12",
+     "prezzo_unitario": "24,60",
+     "importo": "295,20"
+    }
+   ],
+   "imponibile": "525,20",
+   "aliquota_iva": "22",
+   "iva": "115,54",
+   "totale": "640,74"
+  },
+  "ddt": {
+   "fornitore": "Tessuti da Lavoro Ombrone Srl",
+   "numero": "87/2026",
+   "data": "15/12/2026",
+   "riferimento_ordine": "OA-2026/127",
+   "righe": [
+    {
+     "codice": "GU-NIT9",
+     "descrizione": "Guanto nitrile taglia 9",
+     "quantita": "200",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "TU-BLU-L",
+     "descrizione": "Tuta blu cotone taglia L",
+     "quantita": "12",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ],
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null
+  },
+  "fattura": {
+   "fornitore": "Tessuti da Lavoro Ombrone Srl",
+   "numero": "430",
+   "data": null,
+   "riferimento_ordine": "OA-2026/127",
+   "righe": [
+    {
+     "codice": "GU-NIT9",
+     "descrizione": "Guanto nitrile taglia 9",
+     "quantita": "200",
+     "prezzo_unitario": "1,15",
+     "importo": "230,00"
+    },
+    {
+     "codice": "TU-BLU-L",
+     "descrizione": "Tuta blu cotone taglia L",
+     "quantita": "12",
+     "prezzo_unitario": "24,60",
+     "importo": "295,20"
+    }
+   ],
+   "imponibile": "525,20",
+   "aliquota_iva": "22",
+   "iva": "115,54",
+   "totale": "640,74"
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "pratica": "04-importi-grandi",
+ "tipo": "ddt",
+ "impronta": "5c52c628576cee5ea80d",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T16:50:04+01:00",
+ "risposta": "{\"fornitore\": \"Legnami Alta Valle Spa\", \"numero\": \"3021\", \"data\": \"12/12/2026\", \"riferimento_ordine\": \"2026-0115\", \"righe\": [{\"codice\": \"PN-MULT18\", \"descrizione\": \"Pannello multistrato 18 mm\", \"quantita\": \"75\", \"prezzo_unitario\": null, \"importo\": null}, {\"codice\": \"TR-ABE100\", \"descrizione\": \"Trave abete 100x100x4000\", \"quantita\": \"110\", \"prezzo_unitario\": null, \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": null, \"iva\": null, \"totale\": null}",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 3.67,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1153,
+   "cache_read_input_tokens": 1374,
+   "output_tokens": 446,
+   "output_tokens_details": {
+    "thinking_tokens": 227
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1153,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 446,
+     "cache_read_input_tokens": 1374,
+     "cache_creation_input_tokens": 1153,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1153
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

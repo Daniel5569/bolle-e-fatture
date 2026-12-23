@@ -1,0 +1,50 @@
+{
+ "pratica": "10-data-mancante",
+ "tipo": "ddt",
+ "impronta": "e0bb73e8f201db897731",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T16:47:59+01:00",
+ "risposta": "{\"fornitore\": \"Tessuti da Lavoro Ombrone Srl\", \"numero\": \"87/2026\", \"data\": \"15/12/2026\", \"riferimento_ordine\": \"OA-2026/127\", \"righe\": [{\"codice\": \"GU-NIT9\", \"descrizione\": \"Guanto nitrile taglia 9\", \"quantita\": \"200\", \"prezzo_unitario\": null, \"importo\": null}, {\"codice\": \"TU-BLU-L\", \"descrizione\": \"Tuta blu cotone taglia L\", \"quantita\": \"12\", \"prezzo_unitario\": null, \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": null, \"iva\": null, \"totale\": null}",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 3.32,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1132,
+   "cache_read_input_tokens": 1344,
+   "output_tokens": 482,
+   "output_tokens_details": {
+    "thinking_tokens": 251
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1132,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 482,
+     "cache_read_input_tokens": 1344,
+     "cache_creation_input_tokens": 1132,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1132
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "pratica": "36-elenco-misto",
+ "tipo": "ddt",
+ "impronta": "4c7a7de060f38979a0b9",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:54:03+01:00",
+ "risposta": "{\"fornitore\": \"Imballaggi Elsa Srl\", \"numero\": \"771\", \"data\": \"18/12/2026\", \"riferimento_ordine\": \"0042/B\", \"righe\": [{\"codice\": \"SCT-40\", \"descrizione\": \"Scatola 40x30x30\", \"quantita\": \"150\", \"prezzo_unitario\": \"3\", \"importo\": \"450\"}, {\"codice\": \"PLB-50\", \"descrizione\": \"Pluriball rotolo 50 m\", \"quantita\": \"3\", \"prezzo_unitario\": \"24\", \"importo\": \"72\"}, {\"codice\": \"NST-66\", \"descrizione\": \"Nastro avana 66 m\", \"quantita\": \"24\", \"prezzo_unitario\": \"3\", \"importo\": \"72\"}], \"imponibile\": \"594\", \"aliquota_iva\": \"22\", \"iva\": \"129\", \"totale\": \"723\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 19.39,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 19.389275699999416,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1081,
+   "output_tokens": 254
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Imballaggi Elsa Srl\", \"numero\": \"771\", \"data\": \"18/12/2026\", \"riferimento_ordine\": \"0042/B\", \"righe\": [{\"codice\": \"SCT-40\", \"descrizione\": \"Scatola 40x30x30\", \"quantita\": \"150\", \"prezzo_unitario\": \"3\", \"importo\": \"450\"}, {\"codice\": \"PLB-50\", \"descrizione\": \"Pluriball rotolo 50 m\", \"quantita\": \"3\", \"prezzo_unitario\": \"24\", \"importo\": \"72\"}, {\"codice\": \"NST-66\", \"descrizione\": \"Nastro avana 66 m\", \"quantita\": \"24\", \"prezzo_unitario\": \"3\", \"importo\": \"72\"}], \"imponibile\": \"594\", \"aliquota_iva\": \"22\", \"iva\": \"129\", \"totale\": \"723\"}"
+  ]
+ }
+}

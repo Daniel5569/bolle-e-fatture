@@ -1,0 +1,14 @@
+{
+ "pratica": "43-sfocate",
+ "tipo": "ddt",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:14:26+01:00",
+ "grezzo": "```json\n{\"fornitore\": \"Elettroforniture Pieve Srl\", \"numero\": \"DT-5530\", \"data\": \"11/12/2026\", \"riferimento_ordine\": \"OF/1193\", \"righe\": [{\"codice\": \"LMP-E27-9\", \"descrizione\": \"Lampadina LED E27 9 W\", \"quantita\": \"60\", \"prezzo_unitario\": null, \"importo\": null}, {\"codice\": \"PLF-60N\", \"descrizione\": \"Plafoniera 60 cm neutra\", \"quantita\": \"12\", \"prezzo_unitario\": null, \"importo\": null}, {\"codice\": \"CVO-3G15\", \"descrizione\": \"Cavo 3G1,5 matassa 100 m\", \"quantita\": \"5\", \"prezzo_unitario\": null, \"importo\": null}, {\"codice\": \"BCT-503\", \"descrizione\": \"Scatola incasso 503\", \"quantita\": \"120\", \"prezzo_unitario\": null, \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": null, \"iva\": null, \"totale\": null}\n```",
+ "trascrizione": "Elettroforniture Pieve Srl\nVia dei Campi 7, 00000 Borgo Finto (RM)\nSpett.le\nOfficine Bellandi Srl\nDocumento di trasporto n. DT-5530\nData: 11/12/2026\nVostro ordine n. OF/1193\nCodice | Descrizione | Q.tà\nLMP-E27-9 | Lampadina LED E27 9 W | 60\nPLF-60N | Flafoniera 60 cm neutra | 12\nCVO-3G15 | Cavo 3G1,5 matassa 100 m | 5\nSCT-503 | Scatola incasso 503 | 120",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 6.1,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

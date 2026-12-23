@@ -1,0 +1,14 @@
+{
+ "pratica": "44-con-timbro",
+ "tipo": "fattura",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:14:32+01:00",
+ "grezzo": "{\"fornitore\": \"Cancelleria Torre Srl\", \"numero\": \"V-7719\", \"data\": \"07/12/2026\", \"riferimento_ordine\": \"UA-0916\", \"righe\": [{\"codice\": \"CRT-A4-80\", \"descrizione\": \"Carta A4 80 g (risma)\", \"quantita\": \"50\", \"prezzo_unitario\": \"4,15\", \"importo\": \"207,50\"}, {\"codice\": \"TNR-HX12\", \"descrizione\": \"Toner nero HX12\", \"quantita\": \"4\", \"prezzo_unitario\": \"61,00\", \"importo\": \"244,00\"}, {\"codice\": \"ETC-7037\", \"descrizione\": \"Etichette 70x37 (100 fg)\", \"quantita\": \"10\", \"prezzo_unitario\": \"7,80\", \"importo\": \"78,00\"}, {\"codice\": \"SPD-EXPR\", \"descrizione\": \"Contributo consegna urgente\", \"quantita\": \"1\", \"prezzo_unitario\": \"18,50\", \"importo\": \"18,50\"}], \"imponibile\": \"548,00\", \"aliquota_iva\": \"22\", \"iva\": \"120,56\", \"totale\": \"668,56\"}",
+ "trascrizione": "Cancelleria Torre Srl\nVia dei Campi 7, 00000 Borgo Finto (RM)\n\nSpett.le\nOfficine Bellandi Srl\n\nFattura n. V-7719\nData: 07/12/2026\nVostro ordine n. UA-0916\n\nCodice | Descrizione | Q.tà | Prezzo | Importo\nCRT-A4-80 | Carta A4 80 g (risma) | 50 | 4,15 | 207,50\nTNR-HX12 | Toner nero HX12 | 4 | 61,00 | 244,00\nETC-7037 | Etichette 70x37 (100 fg) | 10 | 7,80 | 78,00\nSPD-EXPR | Contributo consegna urgente | 1 | 18,50 | 18,50\n\nImponibile | 548,00\nIVA 22% | 120,56\nTotale fattura | € 668,56\n\n[timbro: REGISTRATA PROT. 4417]",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 3.09,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

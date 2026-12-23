@@ -1,0 +1,50 @@
+{
+ "pratica": "26-tutto-in-una-frase",
+ "tipo": "ordine",
+ "impronta": "389f06d6ca378be1957a",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T16:50:15+01:00",
+ "risposta": "```json\n{\"fornitore\": \"Pneumatica Valdarno Srl\", \"numero\": null, \"data\": \"17/12/2026\", \"riferimento_ordine\": null, \"righe\": [{\"codice\": \"CIL-32-100\", \"descrizione\": null, \"quantita\": \"quindici\", \"prezzo_unitario\": \"42\", \"importo\": null}, {\"codice\": \"GF-14\", \"descrizione\": null, \"quantita\": \"due\", \"prezzo_unitario\": \"68,50\", \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": null, \"iva\": null, \"totale\": null}\n```",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 4.32,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1066,
+   "cache_read_input_tokens": 1366,
+   "output_tokens": 603,
+   "output_tokens_details": {
+    "thinking_tokens": 407
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1066,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 603,
+     "cache_read_input_tokens": 1366,
+     "cache_creation_input_tokens": 1066,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1066
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

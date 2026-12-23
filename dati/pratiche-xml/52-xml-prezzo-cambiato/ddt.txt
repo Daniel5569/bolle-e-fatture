@@ -1,0 +1,11 @@
+Elettroforniture Lario Srl
+Via dei Campi 7 - 00000 Borgo Finto (RM)   P.IVA 00000000000
+
+DOCUMENTO DI TRASPORTO N. 778   DEL 10/12/2026
+Spett.le Officine Bellandi Srl, Via della Prova 12, 00000 Borgo Finto (RM)
+Rif. vostro ordine OA-2026/112
+
+CODICE        DESCRIZIONE                         UM     QTA
+IN-MT16       Interruttore magnetotermico 16 A    PZ      30
+CV-3G25       Cavo 3G2,5 matassa 100 m            PZ       8
+

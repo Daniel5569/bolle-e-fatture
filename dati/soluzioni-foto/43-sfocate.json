@@ -1,0 +1,155 @@
+{
+ "errori": [],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Elettroforniture Pieve Srl",
+   "numero": "OF/1183",
+   "data": "03/12/2026",
+   "riferimento_ordine": null,
+   "righe": [
+    {
+     "codice": "LMP-E27-9",
+     "descrizione": "Lampadina LED E27 9 W",
+     "quantita": "60",
+     "prezzo_unitario": "1,95",
+     "importo": null
+    },
+    {
+     "codice": "PLF-60N",
+     "descrizione": "Plafoniera 60 cm neutra",
+     "quantita": "12",
+     "prezzo_unitario": "23,40",
+     "importo": null
+    },
+    {
+     "codice": "CVO-3G15",
+     "descrizione": "Cavo 3G1,5 matassa 100 m",
+     "quantita": "5",
+     "prezzo_unitario": "48,75",
+     "importo": null
+    },
+    {
+     "codice": "SCT-503",
+     "descrizione": "Scatola incasso 503",
+     "quantita": "120",
+     "prezzo_unitario": "0,38",
+     "importo": null
+    }
+   ],
+   "imponibile": null,
+   "aliquota_iva": "22",
+   "iva": null,
+   "totale": null
+  },
+  "ddt": {
+   "fornitore": "Elettroforniture Pieve Srl",
+   "numero": "DT-5530",
+   "data": "11/12/2026",
+   "riferimento_ordine": "OF/1183",
+   "righe": [
+    {
+     "codice": "LMP-E27-9",
+     "descrizione": "Lampadina LED E27 9 W",
+     "quantita": "60",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "PLF-60N",
+     "descrizione": "Plafoniera 60 cm neutra",
+     "quantita": "12",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "CVO-3G15",
+     "descrizione": "Cavo 3G1,5 matassa 100 m",
+     "quantita": "5",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "SCT-503",
+     "descrizione": "Scatola incasso 503",
+     "quantita": "120",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ],
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null
+  },
+  "fattura": {
+   "fornitore": "Elettroforniture Pieve Srl",
+   "numero": "FT-2968",
+   "data": "14/12/2026",
+   "riferimento_ordine": "OF/1183",
+   "righe": [
+    {
+     "codice": "LMP-E27-9",
+     "descrizione": "Lampadina LED E27 9 W",
+     "quantita": "60",
+     "prezzo_unitario": "1,95",
+     "importo": "117,00"
+    },
+    {
+     "codice": "PLF-60N",
+     "descrizione": "Plafoniera 60 cm neutra",
+     "quantita": "12",
+     "prezzo_unitario": "23,40",
+     "importo": "280,80"
+    },
+    {
+     "codice": "CVO-3G15",
+     "descrizione": "Cavo 3G1,5 matassa 100 m",
+     "quantita": "5",
+     "prezzo_unitario": "48,75",
+     "importo": "243,75"
+    },
+    {
+     "codice": "SCT-503",
+     "descrizione": "Scatola incasso 503",
+     "quantita": "120",
+     "prezzo_unitario": "0,38",
+     "importo": "45,60"
+    }
+   ],
+   "imponibile": "687,15",
+   "aliquota_iva": "22",
+   "iva": "151,17",
+   "totale": "838,32"
+  }
+ },
+ "danni": {
+  "ordine": [
+   [
+    "sfoca",
+    3.2
+   ]
+  ],
+  "ddt": [
+   [
+    "sfoca",
+    3.4
+   ],
+   [
+    "rumore",
+    5
+   ]
+  ],
+  "fattura": [
+   [
+    "sfoca",
+    3.0
+   ],
+   [
+    "storta",
+    2,
+    0.02,
+    4
+   ]
+  ]
+ }
+}

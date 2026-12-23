@@ -1,0 +1,89 @@
+{
+ "errori": [
+  {
+   "tipo": "totale",
+   "documento": "fattura",
+   "euro": "20.00"
+  }
+ ],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Gomma e Plastica Ticino Srl",
+   "numero": "OA-2026/130",
+   "data": "11 dicembre 2026",
+   "riferimento_ordine": null,
+   "righe": [
+    {
+     "codice": "OR-3218",
+     "descrizione": "Anello OR 32x1,8 NBR",
+     "quantita": "300",
+     "prezzo_unitario": "0,22",
+     "importo": null
+    },
+    {
+     "codice": "TP-PVC20",
+     "descrizione": "Tubo PVC 20 mm rotolo 50 m",
+     "quantita": "9",
+     "prezzo_unitario": "33,00",
+     "importo": null
+    }
+   ],
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null
+  },
+  "ddt": {
+   "fornitore": "Gomma e Plastica Ticino Srl",
+   "numero": "5520",
+   "data": "16/12/2026",
+   "riferimento_ordine": "OA-2026/130",
+   "righe": [
+    {
+     "codice": "OR-3218",
+     "descrizione": "Anello OR 32x1,8 NBR",
+     "quantita": "300",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "TP-PVC20",
+     "descrizione": "Tubo PVC 20 mm rotolo 50 m",
+     "quantita": "9",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ],
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null
+  },
+  "fattura": {
+   "fornitore": "Gomma e Plastica Ticino Srl",
+   "numero": "7718",
+   "data": "18/12/2026",
+   "riferimento_ordine": "OA-2026/130",
+   "righe": [
+    {
+     "codice": "OR-3218",
+     "descrizione": "Anello OR 32x1,8 NBR",
+     "quantita": "300",
+     "prezzo_unitario": "0,22",
+     "importo": "66,00"
+    },
+    {
+     "codice": "TP-PVC20",
+     "descrizione": "Tubo PVC 20 mm rotolo 50 m",
+     "quantita": "9",
+     "prezzo_unitario": "33,00",
+     "importo": "297,00"
+    }
+   ],
+   "imponibile": "363,00",
+   "aliquota_iva": "22",
+   "iva": "79,86",
+   "totale": "462,86"
+  }
+ }
+}

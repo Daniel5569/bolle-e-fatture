@@ -1,0 +1,29 @@
+{
+ "pratica": "05-prezzo-cambiato",
+ "tipo": "ddt",
+ "impronta": "15cf2c1613d8ed93d04a",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:36:21+01:00",
+ "risposta": "{\"fornitore\": \"Elettroforniture Lario Srl\", \"numero\": \"778\", \"data\": \"10/12/2026\", \"riferimento_ordine\": \"OA-2026/112\", \"righe\": [{\"codice\": \"IN-MT16\", \"descrizione\": \"Interruttore magnetotermico 16 A\", \"quantita\": \"30\", \"prezzo_unitario\": \"PZ\", \"importo\": \"PZ\"}, {\"codice\": \"CV-3G25\", \"descrizione\": \"Cavo 3G2,5 matassa 100 m\", \"quantita\": \"8\", \"prezzo_unitario\": \"PZ\", \"importo\": \"PZ\"}], \"imponibile\": \"null\", \"aliquota_iva\": \"null\", \"iva\": \"null\", \"totale\": \"null\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 17.49,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 17.492288800000097,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1170,
+   "output_tokens": 211
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Elettroforniture Lario Srl\", \"numero\": \"778\", \"data\": \"10/12/2026\", \"riferimento_ordine\": \"OA-2026/112\", \"righe\": [{\"codice\": \"IN-MT16\", \"descrizione\": \"Interruttore magnetotermico 16 A\", \"quantita\": \"30\", \"prezzo_unitario\": \"PZ\", \"importo\": \"PZ\"}, {\"codice\": \"CV-3G25\", \"descrizione\": \"Cavo 3G2,5 matassa 100 m\", \"quantita\": \"8\", \"prezzo_unitario\": \"PZ\", \"importo\": \"PZ\"}], \"imponibile\": \"null\", \"aliquota_iva\": \"null\", \"iva\": \"null\", \"totale\": \"null\"}"
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "pratica": "38-ordine-normale-totale-sbagliato",
+ "tipo": "ordine",
+ "impronta": "4bd55c502851af7e8ffa",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T17:03:10+01:00",
+ "risposta": "{\"fornitore\": \"Idraulica Greve Srl\", \"numero\": \"7/2026-C\", \"data\": \"12/12/2026\", \"riferimento_ordine\": null, \"righe\": [{\"codice\": \"VLV-34\", \"descrizione\": \"Valvola a sfera 3/4\", \"quantita\": \"20\", \"prezzo_unitario\": \"8,90\", \"importo\": null}, {\"codice\": \"FLT-Y1\", \"descrizione\": \"Filtro a Y 1 pollice\", \"quantita\": \"5\", \"prezzo_unitario\": \"13,20\", \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": null, \"iva\": null, \"totale\": null}",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 3.69,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1017,
+   "cache_read_input_tokens": 1479,
+   "output_tokens": 495,
+   "output_tokens_details": {
+    "thinking_tokens": 275
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1017,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 495,
+     "cache_read_input_tokens": 1479,
+     "cache_creation_input_tokens": 1017,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1017
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

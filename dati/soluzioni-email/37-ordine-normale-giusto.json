@@ -1,0 +1,83 @@
+{
+ "errori": [],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Lubrificanti Pesa Srl",
+   "numero": "OA-2026/140",
+   "data": "11/12/2026",
+   "riferimento_ordine": null,
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "OL-1040",
+     "descrizione": "Olio motore 10W40 5 L",
+     "quantita": "16",
+     "prezzo_unitario": "21,40",
+     "importo": null
+    },
+    {
+     "codice": "GR-LT2",
+     "descrizione": "Grasso al litio 1 kg",
+     "quantita": "10",
+     "prezzo_unitario": "7,60",
+     "importo": null
+    }
+   ]
+  },
+  "ddt": {
+   "fornitore": "Lubrificanti Pesa Srl",
+   "numero": "640",
+   "data": "15/12/2026",
+   "riferimento_ordine": "OA-2026/140",
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "OL-1040",
+     "descrizione": "Olio motore 10W40 5 L",
+     "quantita": "16",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "GR-LT2",
+     "descrizione": "Grasso al litio 1 kg",
+     "quantita": "10",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ]
+  },
+  "fattura": {
+   "fornitore": "Lubrificanti Pesa Srl",
+   "numero": "1377",
+   "data": "16/12/2026",
+   "riferimento_ordine": "OA-2026/140",
+   "imponibile": "418,40",
+   "aliquota_iva": "22",
+   "iva": "92,05",
+   "totale": "510,45",
+   "righe": [
+    {
+     "codice": "OL-1040",
+     "descrizione": "Olio motore 10W40 5 L",
+     "quantita": "16",
+     "prezzo_unitario": "21,40",
+     "importo": "342,40"
+    },
+    {
+     "codice": "GR-LT2",
+     "descrizione": "Grasso al litio 1 kg",
+     "quantita": "10",
+     "prezzo_unitario": "7,60",
+     "importo": "76,00"
+    }
+   ]
+  }
+ }
+}

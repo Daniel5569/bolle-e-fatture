@@ -1,0 +1,16 @@
+Detergenti Aurelia Sas
+Via dei Campi 7 - 00000 Borgo Finto (RM)   P.IVA 00000000000
+
+FATTURA N. 661   DEL 16/12/2026
+Spett.le Officine Bellandi Srl, Via della Prova 12, 00000 Borgo Finto (RM)
+Rif. vostro ordine OA-2026/118
+
+CODICE        DESCRIZIONE                         UM     QTA      PREZZO       IMPORTO
+DP-5L         Detergente pavimenti 5 L            PZ      20        9,80        196,00
+CM-800        Carta mani 800 strappi              PZ      36        3,20        115,20
+DS-SAP        Dispenser sapone a muro             PZ       6       14,50         87,00
+
+Totale imponibile                     398,20
+IVA 22%                                87,60
+TOTALE DOCUMENTO              EUR     485,80
+

@@ -1,0 +1,10 @@
+Idraulica Greve Srl
+Fattura 3051 del 17/12/2026
+Officine Bellandi Srl, vs ordine 7/2026-C
+
+VLV-34 | Valvola a sfera 3/4 | 20 | 8,90 | 178,00
+FLT-Y1 | Filtro a Y 1 pollice | 5 | 13,20 | 66,00
+
+Imponibile 244,00
+IVA 22% 53,68
+Totale 307,68

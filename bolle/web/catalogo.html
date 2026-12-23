@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>Catalogo ricambi</title>
+<style>
+:root{--scuro:#0f3d3a;--verde:#14746c;--testo:#1c2730;--grigio:#51616c;--linea:#d5dee0;--giallo:#ffeaa3}
+*{box-sizing:border-box}body{margin:0;font:16px/1.45 "Segoe UI",system-ui,sans-serif;color:var(--testo);background:#f3f6f6}
+header{background:#fff;border-bottom:2px solid var(--verde);padding:14px 20px}
+h1{font-size:20px;color:var(--scuro);margin:0}header p{margin:2px 0 0;font-size:14px;color:var(--grigio)}
+main{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px;max-width:1480px;margin:auto;padding:16px 20px;align-items:start}
+.cerca{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+input[type=search]{font:inherit;flex:1 1 260px;padding:10px 12px;border:1px solid #9fb0b4;border-radius:6px}
+.riquadro{background:#fff;border:1px solid var(--linea);border-radius:8px;padding:14px}
+.lista{overflow:auto;max-height:calc(100vh - 210px)}table{border-collapse:collapse;width:100%;font-size:15px}
+th{position:sticky;top:0;background:var(--scuro);color:#fff;text-align:left;padding:8px 10px}
+td{border-bottom:1px solid var(--linea);padding:7px 10px;overflow-wrap:anywhere}
+tr.scelta td{background:#e6f3f0}td.dubbio,tr.scelta td.dubbio{background:var(--giallo)}
+td button{font:inherit;background:none;border:0;color:var(--verde);text-decoration:underline;cursor:pointer;padding:2px 4px}
+:focus-visible{outline:3px solid #e0a100;outline-offset:2px}
+.foto{position:sticky;top:12px}.foto h2{font-size:17px;margin:0 0 8px;color:var(--scuro)}
+.foto div{overflow:auto;max-height:calc(100vh - 150px)}.foto img{width:100%;display:block;cursor:zoom-in}.foto img.grande{width:220%;cursor:zoom-out}
+.piccolo{font-size:14px;color:var(--grigio);margin:8px 0 0}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr);padding:12px}.foto{position:static}.lista{max-height:none}
+thead{display:none}tr{display:block;border-bottom:1px solid var(--linea);padding:8px 0}td{display:inline-block;border:0;padding:2px 6px}}
+</style></head><body>
+<header><h1>Catalogo ricambi</h1><p>{{nota}}</p></header>
+<main><section class="riquadro"><div class="cerca">
+<input type="search" id="q" placeholder="Cerca codice, nome, misura o anno" aria-label="Cerca">
+<label><input type="checkbox" id="solo"> Solo da controllare</label></div>
+<p class="piccolo" id="conta" role="status"></p>
+<div class="lista"><table><thead><tr><th>Codice<th>Nome<th>Misure<th>Anno<th>Pagina</tr></thead><tbody id="righe"></tbody></table></div>
+<p class="piccolo">Giallo: le due letture della foto non coincidono, o il dato manca. Anche un dato senza giallo può essere sbagliato: la foto accanto serve a controllare.</p></section>
+<section class="riquadro foto"><h2 id="titolo"></h2><div><img id="img" alt=""></div><p class="piccolo" id="guarda"></p></section></main>
+<script id="dati" type="application/json">{{dati}}</script>
+<script>
+const $=i=>document.getElementById(i),P=JSON.parse($("dati").textContent),C=["codice","nome","misure","anno"];
+const T=P.flatMap(p=>p.articoli.map(a=>({...a,p})));let scelta=T[0];
+const piatto=t=>(t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/×/g,"x");
+function el(t,a={},...f){const e=Object.assign(document.createElement(t),a);e.append(...f);return e}
+function foto(){if(!scelta)return;$("titolo").textContent="Pagina "+(scelta.p.pagina||"?")+" · "+(scelta.codice||scelta.nome||"");
+  if($("img").src!==scelta.p.img)$("img").src=scelta.p.img;$("img").alt="Foto della pagina "+scelta.p.pagina;
+  $("guarda").textContent=(scelta.guarda?"Da controllare: "+scelta.guarda+". ":"")+(scelta.p.saltati.length?"In questa pagina, codici visti in una lettura sola: "+scelta.p.saltati.join(", ")+".":"")}
+function lista(){const q=piatto($("q").value).split(/\s+/).filter(Boolean);
+  const v=T.filter(a=>(!$("solo").checked||a.guarda)&&q.every(x=>piatto(C.map(c=>a[c]).join(" ")+" pagina "+a.p.pagina).includes(x)));
+  $("conta").textContent=v.length+(v.length===1?" articolo":" articoli")+" su "+T.length+", "+v.filter(a=>a.guarda).length+" con qualcosa da controllare";
+  $("righe").replaceChildren(...v.map(a=>{const r=el("tr",{className:a===scelta?"scelta":""},
+    ...C.map(c=>el("td",{className:a.dubbi.includes(c)?"dubbio":""},a[c]||"non letto")),
+    el("td",{},el("button",{onclick:()=>{scelta=a;foto();lista();if(innerWidth<861)$("titolo").scrollIntoView()},ariaLabel:"Apri la foto di pagina "+a.p.pagina},"pag. "+(a.p.pagina||"?"))));return r}))}
+$("q").oninput=$("solo").onchange=lista;$("img").onclick=()=>$("img").classList.toggle("grande");foto();lista();
+</script></body></html>

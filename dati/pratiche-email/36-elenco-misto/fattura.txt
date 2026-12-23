@@ -1,0 +1,10 @@
+Imballaggi Elsa Srl - Fattura 1033 - 18/12/2026
+Officine Bellandi Srl - ordine 0042/B
+
+SCT-40  Scatola 40x30x30        150   0,80   120,00
+PLB-50  Pluriball rotolo 50 m   3    18,00    54,00
+NST-66  Nastro avana 66 m       24    1,50    36,00
+
+Imponibile 210,00
+IVA 22% 55,20
+Totale 265,20

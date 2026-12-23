@@ -1,0 +1,14 @@
+Da: acquisti@bellandi.example
+A: vendite@fornitore.example
+Data: 07/12/2026
+Oggetto: Ordine OA-2026/115
+
+Buongiorno Imballaggi Pontino Srl,
+vi confermiamo l'ordine:
+
+- 400 pezzi di Scatola cartone 40x30x30 (cod. SC-403030) a 0,92 euro l'uno
+- 72 pezzi di Nastro adesivo trasparente 50 mm (cod. NA-50T) a 1,65 euro l'uno
+
+Grazie,
+Ufficio acquisti
+Officine Bellandi Srl

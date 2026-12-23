@@ -1,0 +1,14 @@
+{
+ "pratica": "48-tutto-insieme",
+ "tipo": "fattura",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:14:45+01:00",
+ "grezzo": "```json\n{\"fornitore\":\"Colorificio Rupe Srl\",\"numero\":\"2026-0390\",\"data\":\"16/12/2026\",\"riferimento_ordine\":\"PO-6618\",\"righe\":[{\"codice\":\"SMT-RAL9010\",\"descrizione\":\"Smalto bianco RAL 9010 2,5 L\",\"quantita\":\"14\",\"prezzo_unitario\":\"26,80\",\"importo\":\"375,20\"},{\"codice\":\"RLL-25\",\"descrizione\":\"Rullo pelo corto 25 cm\",\"quantita\":\"18\",\"prezzo_unitario\":\"5,45\",\"importo\":\"98,10\"},{\"codice\":\"NST-50M\",\"descrizione\":\"Nastro carta 50 mm\",\"quantita\":\"72\",\"prezzo_unitario\":\"1,65\",\"importo\":\"118,80\"},{\"codice\":\"PNN-06\",\"descrizione\":\"Pennello piatto 60 mm\",\"quantita\":\"20\",\"prezzo_unitario\":\"3,15\",\"importo\":\"63,00\"}],\"imponibile\":\"655,10\",\"aliquota_iva\":null,\"iva\":null,\"totale\":\"799,22\"}\n```",
+ "trascrizione": "Colorificio Rupe Srl\nVia dei Campi 7, 00000 Borgo Finto (RM)\n\nSpett.le\nOfficine Bellandi Srl\n\nFattura n. 2026-0390\nData: 16/12/2026\nVostro ordine n. PO-6618\n\nCodice | Descrizione | Q.tà | Prezzo | Importo\nSMT-RAL9010 | Smalto bianco RAL 9010 2,5 L | 14 | 26,80 | 375,20\nRLL-25 | Rullo pelo corto 25 cm | 18 | 5,45 | 98,10\nNST-50M | Nastro carta 50 mm | 72 | 1,65 | 118,80\nPNN-06 | Pennello piatto 60 mm | 20 | 3,15 | 63,00\n\nImponibile | 655,10\n[?] | [?]\nTotale fattura | € 799,22",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 6.63,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "foto": "pag-33.jpg",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:18:39+01:00",
+ "trascrizione": "BREZZALTA 125 CRINALE | CATALOGO RICAMBI ED. 1988\nFrizione\nN. codice | Denominazione | Misure | Anno\n14.0183 | Disco conduttore guarnito | Ø 118x3,2 | 1980\n14.0186 | Disco condotto | Ø 116x1,5 | \"\n14.0196 | Serie dischi completa | 6+5 dischi | \"\n14.0206 | Molla frizione | Ø 16x32,5 | \"\n14.0209 | Molla frizione rinforzata | Ø 16x34,0 | 1987-90\n14.0212 | Campana frizione | 61 denti | \"\n14.0222 | Mozzo frizione | 16 scanalature | \"\n14.0225 | Asta di spinta | Ø 6x148 | \"\n14.0227 | Sfera asta di spinta | Ø 5,5 mm | 1986\n14.0237 | Piatto spingidisco | Ø 112 mm | \"\n14.0238 | Dado mozzo | M16x1 | \"\n14.0241 | Cavo frizione | L 1080 mm | \"\n— 33 —",
+ "grezzo": "{\"pagina\": \"33\", \"articoli\": [{\"codice\": \"14.0183\", \"nome\": \"Disco conduttore guarnito\", \"misure\": \"Ø 118x3,2\", \"anno\": \"1980\"}, {\"codice\": \"14.0186\", \"nome\": \"Disco condotto\", \"misure\": \"Ø 116x1,5\", \"anno\": \"\\\"\"}, {\"codice\": \"14.0196\", \"nome\": \"Serie dischi completa\", \"misure\": \"6+5 dischi\", \"anno\": \"\\\"\"}, {\"codice\": \"14.0206\", \"nome\": \"Molla frizione\", \"misure\": \"Ø 16x32,5\", \"anno\": \"\\\"\"}, {\"codice\": \"14.0209\", \"nome\": \"Molla frizione rinforzata\", \"misure\": \"Ø 16x34,0\", \"anno\": \"1987-90\"}, {\"codice\": \"14.0212\", \"nome\": \"Campana frizione\", \"misure\": \"61 denti\", \"anno\": \"\\\"\"}, {\"codice\": \"14.0222\", \"nome\": \"Mozzo frizione\", \"misure\": \"16 scanalature\", \"anno\": \"\\\"\"}, {\"codice\": \"14.0225\", \"nome\": \"Asta di spinta\", \"misure\": \"Ø 6x148\", \"anno\": \"\\\"\"}, {\"codice\": \"14.0227\", \"nome\": \"Sfera asta di spinta\", \"misure\": \"Ø 5,5 mm\", \"anno\": \"1986\"}, {\"codice\": \"14.0237\", \"nome\": \"Piatto spingidisco\", \"misure\": \"Ø 112 mm\", \"anno\": \"\\\"\"}, {\"codice\": \"14.0238\", \"nome\": \"Dado mozzo\", \"misure\": \"M16x1\", \"anno\": \"\\\"\"}, {\"codice\": \"14.0241\", \"nome\": \"Cavo frizione\", \"misure\": \"L 1080 mm\", \"anno\": \"\\\"\"}]}",
+ "errore": null,
+ "secondi": 5.2,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

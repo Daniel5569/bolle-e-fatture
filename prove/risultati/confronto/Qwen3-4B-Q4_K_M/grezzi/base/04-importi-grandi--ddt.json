@@ -1,0 +1,29 @@
+{
+ "pratica": "04-importi-grandi",
+ "tipo": "ddt",
+ "impronta": "5c52c628576cee5ea80d",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:35:20+01:00",
+ "risposta": "{\n  \"fornitore\": \"Legnami Alta Valle Spa\",\n  \"numero\": \"3021\",\n  \"data\": \"12/12/2026\",\n  \"riferimento_ordine\": \"2026-0115\",\n  \"righe\": [\n    {\n      \"codice\": \"PN-MULT18\",\n      \"descrizione\": \"Pannello multistrato 18 mm\",\n      \"quantita\": \"75\",\n      \"prezzo_unitario\": \"PZ\",\n      \"importo\": \"PZ\"\n    },\n    {\n      \"codice\": \"TR-ABE100\",\n      \"descrizione\": \"Trave abete 100x100x4000\",\n      \"quantita\": \"110\",\n      \"prezzo_unitario\": \"PZ\",\n      \"importo\": \"PZ\"\n    }\n  ],\n  \"imponibile\": \"4.180\",\n  \"aliquota_iva\": \"20\",\n  \"iva\": \"836\",\n  \"totale\": \"5016\"\n}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 19.76,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 19.755919100003666,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1207,
+   "output_tokens": 251
+  },
+  "ricevute": [
+   "{\n  \"fornitore\": \"Legnami Alta Valle Spa\",\n  \"numero\": \"3021\",\n  \"data\": \"12/12/2026\",\n  \"riferimento_ordine\": \"2026-0115\",\n  \"righe\": [\n    {\n      \"codice\": \"PN-MULT18\",\n      \"descrizione\": \"Pannello multistrato 18 mm\",\n      \"quantita\": \"75\",\n      \"prezzo_unitario\": \"PZ\",\n      \"importo\": \"PZ\"\n    },\n    {\n      \"codice\": \"TR-ABE100\",\n      \"descrizione\": \"Trave abete 100x100x4000\",\n      \"quantita\": \"110\",\n      \"prezzo_unitario\": \"PZ\",\n      \"importo\": \"PZ\"\n    }\n  ],\n  \"imponibile\": \"4.180\",\n  \"aliquota_iva\": \"20\",\n  \"iva\": \"836\",\n  \"totale\": \"5016\"\n}"
+  ]
+ }
+}

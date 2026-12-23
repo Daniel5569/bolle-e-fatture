@@ -1,0 +1,89 @@
+{
+ "errori": [
+  {
+   "tipo": "prezzo",
+   "documento": "fattura",
+   "euro": "16.50"
+  }
+ ],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Tubi Bientina Spa",
+   "numero": "OBS/2026/318",
+   "data": "9 dicembre 2026",
+   "riferimento_ordine": null,
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "TZ-100",
+     "descrizione": "tubi zincati da 1 pollice",
+     "quantita": "trentatré",
+     "prezzo_unitario": "14,50",
+     "importo": null
+    },
+    {
+     "codice": "CV90-1",
+     "descrizione": "curve a 90 gradi",
+     "quantita": "diciotto",
+     "prezzo_unitario": "2,80",
+     "importo": null
+    }
+   ]
+  },
+  "ddt": {
+   "fornitore": "Tubi Bientina Spa",
+   "numero": "880/A",
+   "data": "14/12/2026",
+   "riferimento_ordine": "OBS/2026/318",
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "TZ-100",
+     "descrizione": "Tubo zincato 1\"",
+     "quantita": "33",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "CV90-1",
+     "descrizione": "Curva 90 gradi 1\"",
+     "quantita": "18",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ]
+  },
+  "fattura": {
+   "fornitore": "Tubi Bientina Spa",
+   "numero": "2026/4471",
+   "data": "15/12/2026",
+   "riferimento_ordine": "OBS/2026/318",
+   "imponibile": "545,40",
+   "aliquota_iva": "22",
+   "iva": "119,99",
+   "totale": "665,39",
+   "righe": [
+    {
+     "codice": "TZ-100",
+     "descrizione": "Tubo zincato 1\"",
+     "quantita": "33",
+     "prezzo_unitario": "15,00",
+     "importo": "495,00"
+    },
+    {
+     "codice": "CV90-1",
+     "descrizione": "Curva 90 gradi 1\"",
+     "quantita": "18",
+     "prezzo_unitario": "2,80",
+     "importo": "50,40"
+    }
+   ]
+  }
+ }
+}

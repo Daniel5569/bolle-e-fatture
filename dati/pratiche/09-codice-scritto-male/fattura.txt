@@ -1,0 +1,16 @@
+FATTURA
+Numero: 905/26
+Data: 17/12/2026
+Mittente: Cuscinetti Meridiana Srl
+Destinatario: Officine Bellandi Srl
+Vs. ordine n. OA-2026/124
+
+1) Cuscinetto a sfere 20x47x14 - art. CU-6240-2RS
+   Q.tà 50 pz   Prezzo unit. € 3,60   Importo € 180,00
+2) Cuscinetto a sfere 25x62x17 - art. CU-6305-ZZ
+   Q.tà 30 pz   Prezzo unit. € 5,20   Importo € 156,00
+
+Imponibile € 336,00
+IVA 22% € 73,92
+Totale da pagare € 409,92
+

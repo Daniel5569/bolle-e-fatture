@@ -1,0 +1,29 @@
+{
+ "pratica": "09-codice-scritto-male",
+ "tipo": "ddt",
+ "impronta": "dd3f65e2b7f04696c738",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:40:10+01:00",
+ "risposta": "{\"fornitore\": \"Cuscinetti Meridiana Srl\", \"numero\": \"1450\", \"data\": \"15/12/2026\", \"riferimento_ordine\": \"OA-2026/124\", \"righe\": [{\"codice\": \"CU-6204-2RS\", \"descrizione\": \"Cuscinetto a sfere 20x47x14\", \"quantita\": \"50\", \"prezzo_unitario\": \"12,50\", \"importo\": \"625,00\"}, {\"codice\": \"CU-6305-ZZ\", \"descrizione\": \"Cuscinetto a sfere 25x62x17\", \"quantita\": \"30\", \"prezzo_unitario\": \"8,75\", \"importo\": \"262,50\"}], \"imponibile\": \"887,50\", \"aliquota_iva\": \"22\", \"iva\": \"195,25\", \"totale\": \"1082,75\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 20.06,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 20.064782799992827,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1178,
+   "output_tokens": 253
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Cuscinetti Meridiana Srl\", \"numero\": \"1450\", \"data\": \"15/12/2026\", \"riferimento_ordine\": \"OA-2026/124\", \"righe\": [{\"codice\": \"CU-6204-2RS\", \"descrizione\": \"Cuscinetto a sfere 20x47x14\", \"quantita\": \"50\", \"prezzo_unitario\": \"12,50\", \"importo\": \"625,00\"}, {\"codice\": \"CU-6305-ZZ\", \"descrizione\": \"Cuscinetto a sfere 25x62x17\", \"quantita\": \"30\", \"prezzo_unitario\": \"8,75\", \"importo\": \"262,50\"}], \"imponibile\": \"887,50\", \"aliquota_iva\": \"22\", \"iva\": \"195,25\", \"totale\": \"1082,75\"}"
+  ]
+ }
+}

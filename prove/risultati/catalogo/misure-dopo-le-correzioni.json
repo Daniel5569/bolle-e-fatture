@@ -1,0 +1,29 @@
+{
+ "pagine": 10,
+ "pagine_non_lette": 0,
+ "articoli": 124,
+ "articoli_letti": 124,
+ "dati_stampati": 490,
+ "giusti": 489,
+ "giusti_messi_da_controllare": 0,
+ "sbagliati_fermati": 1,
+ "sbagliati_passati": 0,
+ "coperti_o_assenti": 6,
+ "coperti_o_assenti_lasciati_vuoti": 6,
+ "coperti_o_assenti_riempiti_e_passati": 0,
+ "dati_da_controllare": 7,
+ "numeri_di_pagina_giusti": 10,
+ "codici_segnalati_come_saltati": 0,
+ "secondi_medi_per_pagina": 5.7,
+ "misurato": "2026-12-22T19:19:21+01:00",
+ "da_guardare": [
+  [
+   "39",
+   "46.0709",
+   "misure",
+   null,
+   "M14x258",
+   "fermato"
+  ]
+ ]
+}

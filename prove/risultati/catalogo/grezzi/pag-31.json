@@ -1,0 +1,12 @@
+{
+ "foto": "pag-31.jpg",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:18:39+01:00",
+ "trascrizione": "BREZZALTA 125 CRINALE | CATALOGO RICAMBI ED. 1988\nMotore: pistoni e fasce\nN. codice | Denominazione | Misure | Anno\n11.0119 | Pistone completo | Ø 52,40 mm | 1981-82\n11.0120 | Pistone completo 1ª maggiorazione | Ø 52,60 mm | 1984-87\n11.0120/B | Pistone completo 2ª maggiorazione | Ø 52,80 mm | 1984-86\n11.0122 | Serie fasce elastiche | Ø 52,40x1,5 | 1981\n11.0122/B | Fascia raschiaolio | Ø 52,40x3,0 | 1981-83\n11.0125 | Spinotto pistone | 15x44 mm | 1984-87\n11.0125/B | Fermo spinotto | Ø 16x1,2 | 1980-83\n11.0126 | Gabbia a rulli biella | 15x19x20 | 1986\n11.0136 | Biella completa | L 104,5 mm | 1985-87\n11.0136/B | Asse di accoppiamento | 20x52 mm | —\n11.0138 | Guarnizione testa | Ø 54x0,8 | 1986\n11.0138/B | Guarnizione base cilindro | sp. 0,5 mm | 1982\n— 31 —",
+ "grezzo": "{\"pagina\": \"31\", \"articoli\": [{\"codice\": \"11.0119\", \"nome\": \"Pistone completo\", \"misure\": \"Ø 52,40 mm\", \"anno\": \"1981-82\"}, {\"codice\": \"11.0120\", \"nome\": \"Pistone completo 1ª maggiorazione\", \"misure\": \"Ø 52,60 mm\", \"anno\": \"1984-87\"}, {\"codice\": \"11.0120/B\", \"nome\": \"Pistone completo 2ª maggiorazione\", \"misure\": \"Ø 52,80 mm\", \"anno\": \"1984-86\"}, {\"codice\": \"11.0122\", \"nome\": \"Serie fasce elastiche\", \"misure\": \"Ø 52,40x1,5\", \"anno\": \"1981\"}, {\"codice\": \"11.0122/B\", \"nome\": \"Fascia raschiaolio\", \"misure\": \"Ø 52,40x3,0\", \"anno\": \"1981-83\"}, {\"codice\": \"11.0125\", \"nome\": \"Spinotto pistone\", \"misure\": \"15x44 mm\", \"anno\": \"1984-87\"}, {\"codice\": \"11.0125/B\", \"nome\": \"Fermo spinotto\", \"misure\": \"Ø 16x1,2\", \"anno\": \"1980-83\"}, {\"codice\": \"11.0126\", \"nome\": \"Gabbia a rulli biella\", \"misure\": \"15x19x20\", \"anno\": \"1986\"}, {\"codice\": \"11.0136\", \"nome\": \"Biella completa\", \"misure\": \"L 104,5 mm\", \"anno\": \"1985-87\"}, {\"codice\": \"11.0136/B\", \"nome\": \"Asse di accoppiamento\", \"misure\": \"20x52 mm\", \"anno\": null}, {\"codice\": \"11.0138\", \"nome\": \"Guarnizione testa\", \"misure\": \"Ø 54x0,8\", \"anno\": \"1986\"}, {\"codice\": \"11.0138/B\", \"nome\": \"Guarnizione base cilindro\", \"misure\": \"sp. 0,5 mm\", \"anno\": \"1982\"}]}",
+ "errore": null,
+ "secondi": 5.34,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

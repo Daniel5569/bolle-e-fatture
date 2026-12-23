@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<FatturaElettronicaHeader>
+<DatiTrasmissione><IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>00000000000</IdCodice></IdTrasmittente><ProgressivoInvio>00001</ProgressivoInvio><FormatoTrasmissione>FPR12</FormatoTrasmissione><CodiceDestinatario>0000000</CodiceDestinatario></DatiTrasmissione>
+<CedentePrestatore><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>00000000000</IdCodice></IdFiscaleIVA><Anagrafica><Denominazione>Cuscinetti Meridiana Srl</Denominazione></Anagrafica><RegimeFiscale>RF01</RegimeFiscale></DatiAnagrafici><Sede><Indirizzo>Via dei Campi 7</Indirizzo><CAP>00000</CAP><Comune>Borgo Finto</Comune><Provincia>RM</Provincia><Nazione>IT</Nazione></Sede></CedentePrestatore>
+<CessionarioCommittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>00000000000</IdCodice></IdFiscaleIVA><Anagrafica><Denominazione>Officine Bellandi Srl</Denominazione></Anagrafica></DatiAnagrafici><Sede><Indirizzo>Via della Prova 12</Indirizzo><CAP>00000</CAP><Comune>Borgo Finto</Comune><Provincia>RM</Provincia><Nazione>IT</Nazione></Sede></CessionarioCommittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody>
+<DatiGenerali>
+<DatiGeneraliDocumento><TipoDocumento>TD24</TipoDocumento><Divisa>EUR</Divisa><Data>2026-12-17</Data><Numero>2210</Numero><ImportoTotaleDocumento>409.92</ImportoTotaleDocumento></DatiGeneraliDocumento>
+<DatiOrdineAcquisto><IdDocumento>OA-2026/124</IdDocumento></DatiOrdineAcquisto>
+<DatiDDT><NumeroDDT>1450</NumeroDDT><DataDDT>2026-12-15</DataDDT></DatiDDT>
+</DatiGenerali>
+<DatiBeniServizi>
+<DettaglioLinee><NumeroLinea>1</NumeroLinea><CodiceArticolo><CodiceTipo>Fornitore</CodiceTipo><CodiceValore>CU-6204-2RS</CodiceValore></CodiceArticolo><Descrizione>Cuscinetto a sfere 20x47x14</Descrizione><Quantita>50.00</Quantita><UnitaMisura>PZ</UnitaMisura><PrezzoUnitario>4.00</PrezzoUnitario><ScontoMaggiorazione><Tipo>SC</Tipo><Percentuale>10.00</Percentuale></ScontoMaggiorazione><PrezzoTotale>180.00</PrezzoTotale><AliquotaIVA>22.00</AliquotaIVA></DettaglioLinee>
+<DettaglioLinee><NumeroLinea>2</NumeroLinea><CodiceArticolo><CodiceTipo>Fornitore</CodiceTipo><CodiceValore>CU-6305-ZZ</CodiceValore></CodiceArticolo><Descrizione>Cuscinetto a sfere 25x62x17</Descrizione><Quantita>30.00</Quantita><UnitaMisura>PZ</UnitaMisura><PrezzoUnitario>5.20</PrezzoUnitario><PrezzoTotale>156.00</PrezzoTotale><AliquotaIVA>22.00</AliquotaIVA></DettaglioLinee>
+<DatiRiepilogo><AliquotaIVA>22.00</AliquotaIVA><ImponibileImporto>336.00</ImponibileImporto><Imposta>73.92</Imposta><EsigibilitaIVA>I</EsigibilitaIVA></DatiRiepilogo>
+</DatiBeniServizi>
+</FatturaElettronicaBody>
+</p:FatturaElettronica>

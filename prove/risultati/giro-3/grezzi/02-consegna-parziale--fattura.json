@@ -1,0 +1,50 @@
+{
+ "pratica": "02-consegna-parziale",
+ "tipo": "fattura",
+ "impronta": "6b9e89573b0830b7f3ce",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T17:00:46+01:00",
+ "risposta": "{\"fornitore\":\"Idraulica Sorgente Snc\",\"numero\":\"318/B\",\"data\":\"10/12/2026\",\"riferimento_ordine\":\"OA-2026/104\",\"righe\":[{\"codice\":\"TB-22R\",\"descrizione\":\"Tubo rame 22 mm barra 5 m\",\"quantita\":\"25\",\"prezzo_unitario\":\"31,50\",\"importo\":\"787,50\"},{\"codice\":\"RC-22\",\"descrizione\":\"Raccordo a pressare 22 mm\",\"quantita\":\"120\",\"prezzo_unitario\":\"2,35\",\"importo\":\"282,00\"}],\"imponibile\":\"1.069,50\",\"aliquota_iva\":\"22\",\"iva\":\"235,29\",\"totale\":\"1.304,79\"}",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 3.83,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1164,
+   "cache_read_input_tokens": 1395,
+   "output_tokens": 569,
+   "output_tokens_details": {
+    "thinking_tokens": 333
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1164,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 569,
+     "cache_read_input_tokens": 1395,
+     "cache_creation_input_tokens": 1164,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1164
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

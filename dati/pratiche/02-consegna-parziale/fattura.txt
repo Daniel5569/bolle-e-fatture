@@ -1,0 +1,17 @@
+FATTURA IMMEDIATA
+Numero: 318/B
+Data: 10/12/2026
+Mittente: Idraulica Sorgente Snc
+Destinatario: Officine Bellandi Srl
+Vs. ordine n. OA-2026/104
+
+1) Tubo rame 22 mm barra 5 m - art. TB-22R
+   Q.tà 25 pz   Prezzo unit. € 31,50   Importo € 787,50
+2) Raccordo a pressare 22 mm - art. RC-22
+   Q.tà 120 pz   Prezzo unit. € 2,35   Importo € 282,00
+
+Imponibile € 1.069,50
+IVA 22% € 235,29
+Totale da pagare € 1.304,79
+
+Fatturata la sola merce consegnata.

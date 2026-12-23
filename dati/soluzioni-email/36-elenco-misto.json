@@ -1,0 +1,110 @@
+{
+ "errori": [
+  {
+   "tipo": "iva",
+   "documento": "fattura",
+   "euro": "9.00"
+  }
+ ],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Imballaggi Elsa Srl",
+   "numero": "0042/B",
+   "data": "16/12/2026",
+   "riferimento_ordine": null,
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "SCT-40",
+     "descrizione": "scatole 40x30x30",
+     "quantita": "150",
+     "prezzo_unitario": "0,80",
+     "importo": null
+    },
+    {
+     "codice": "PLB-50",
+     "descrizione": "pluriball rotolo 50 m",
+     "quantita": "tre",
+     "prezzo_unitario": "18,00",
+     "importo": null
+    },
+    {
+     "codice": "NST-66",
+     "descrizione": "nastro avana",
+     "quantita": "due dozzine",
+     "prezzo_unitario": "1,50",
+     "importo": null
+    }
+   ]
+  },
+  "ddt": {
+   "fornitore": "Imballaggi Elsa Srl",
+   "numero": "771",
+   "data": "18/12/2026",
+   "riferimento_ordine": "0042/B",
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "SCT-40",
+     "descrizione": "Scatola 40x30x30",
+     "quantita": "150",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "PLB-50",
+     "descrizione": "Pluriball rotolo 50 m",
+     "quantita": "3",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "NST-66",
+     "descrizione": "Nastro avana 66 m",
+     "quantita": "24",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ]
+  },
+  "fattura": {
+   "fornitore": "Imballaggi Elsa Srl",
+   "numero": "1033",
+   "data": "18/12/2026",
+   "riferimento_ordine": "0042/B",
+   "imponibile": "210,00",
+   "aliquota_iva": "22",
+   "iva": "55,20",
+   "totale": "265,20",
+   "righe": [
+    {
+     "codice": "SCT-40",
+     "descrizione": "Scatola 40x30x30",
+     "quantita": "150",
+     "prezzo_unitario": "0,80",
+     "importo": "120,00"
+    },
+    {
+     "codice": "PLB-50",
+     "descrizione": "Pluriball rotolo 50 m",
+     "quantita": "3",
+     "prezzo_unitario": "18,00",
+     "importo": "54,00"
+    },
+    {
+     "codice": "NST-66",
+     "descrizione": "Nastro avana 66 m",
+     "quantita": "24",
+     "prezzo_unitario": "1,50",
+     "importo": "36,00"
+    }
+   ]
+  }
+ }
+}

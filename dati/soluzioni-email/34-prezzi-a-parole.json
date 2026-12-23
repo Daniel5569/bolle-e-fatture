@@ -1,0 +1,96 @@
+{
+ "errori": [
+  {
+   "tipo": "riga_in_piu",
+   "documento": "fattura",
+   "euro": "35.00"
+  }
+ ],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Vernici Orcia Snc",
+   "numero": "903",
+   "data": "14/12/2026",
+   "riferimento_ordine": null,
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "BRT-05",
+     "descrizione": "barattoli",
+     "quantita": "duecento",
+     "prezzo_unitario": "due euro e cinquanta",
+     "importo": null
+    },
+    {
+     "codice": "PNL-50",
+     "descrizione": "pennelli",
+     "quantita": "sei",
+     "prezzo_unitario": "quattro",
+     "importo": null
+    }
+   ]
+  },
+  "ddt": {
+   "fornitore": "Vernici Orcia Snc",
+   "numero": "418",
+   "data": "16/12/2026",
+   "riferimento_ordine": "903",
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "BRT-05",
+     "descrizione": "Barattolo smalto 0,5 L",
+     "quantita": "200",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "PNL-50",
+     "descrizione": "Pennello piatto 50 mm",
+     "quantita": "6",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ]
+  },
+  "fattura": {
+   "fornitore": "Vernici Orcia Snc",
+   "numero": "655",
+   "data": "17/12/2026",
+   "riferimento_ordine": "903",
+   "imponibile": "559,00",
+   "aliquota_iva": "22",
+   "iva": "122,98",
+   "totale": "681,98",
+   "righe": [
+    {
+     "codice": "BRT-05",
+     "descrizione": "Barattolo smalto 0,5 L",
+     "quantita": "200",
+     "prezzo_unitario": "2,50",
+     "importo": "500,00"
+    },
+    {
+     "codice": "PNL-50",
+     "descrizione": "Pennello piatto 50 mm",
+     "quantita": "6",
+     "prezzo_unitario": "4,00",
+     "importo": "24,00"
+    },
+    {
+     "codice": "TRS-01",
+     "descrizione": "Contributo consegna",
+     "quantita": "1",
+     "prezzo_unitario": "35,00",
+     "importo": "35,00"
+    }
+   ]
+  }
+ }
+}

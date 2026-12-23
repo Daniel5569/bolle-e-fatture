@@ -1,0 +1,16 @@
+FATTURA
+Numero: 2026/2047
+Data: 15/12/2026
+Mittente: Imballaggi Pontino Srl
+Destinatario: Officine Bellandi Srl
+Vs. ordine n. OA-2026/115
+
+1) Scatola cartone 40x30x30 - art. SC-403030
+   Q.tà 400 pz   Prezzo unit. € 0,92   Importo € 368,00
+2) Nastro adesivo trasparente 50 mm - art. NA-50T
+   Q.tà 72 pz   Prezzo unit. € 1,65   Importo € 118,80
+
+Imponibile € 486,80
+IVA 22% € 107,10
+Totale da pagare € 593,90
+

@@ -1,0 +1,29 @@
+{
+ "pratica": "31-ordine-dal-telefono",
+ "tipo": "ddt",
+ "impronta": "ff908f1288a329815ccd",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:49:29+01:00",
+ "risposta": "{\"fornitore\": \"UTENSILERIA BISENZIO SRL\", \"numero\": \"5521\", \"data\": \"14/12/2026\", \"riferimento_ordine\": \"2217\", \"righe\": [{\"codice\": \"PNT-HSS-8\", \"descrizione\": \"Punta HSS diametro 8\", \"quantita\": \"12\", \"prezzo_unitario\": \"PZ\", \"importo\": \"PZ\"}, {\"codice\": \"DSC-125\", \"descrizione\": \"Disco da taglio 125 mm\", \"quantita\": \"25\", \"prezzo_unitario\": \"PZ\", \"importo\": \"PZ\"}], \"imponibile\": \"null\", \"aliquota_iva\": \"null\", \"iva\": \"null\", \"totale\": \"null\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 16.33,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 16.33203100001265,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1082,
+   "output_tokens": 199
+  },
+  "ricevute": [
+   "{\"fornitore\": \"UTENSILERIA BISENZIO SRL\", \"numero\": \"5521\", \"data\": \"14/12/2026\", \"riferimento_ordine\": \"2217\", \"righe\": [{\"codice\": \"PNT-HSS-8\", \"descrizione\": \"Punta HSS diametro 8\", \"quantita\": \"12\", \"prezzo_unitario\": \"PZ\", \"importo\": \"PZ\"}, {\"codice\": \"DSC-125\", \"descrizione\": \"Disco da taglio 125 mm\", \"quantita\": \"25\", \"prezzo_unitario\": \"PZ\", \"importo\": \"PZ\"}], \"imponibile\": \"null\", \"aliquota_iva\": \"null\", \"iva\": \"null\", \"totale\": \"null\"}"
+  ]
+ }
+}

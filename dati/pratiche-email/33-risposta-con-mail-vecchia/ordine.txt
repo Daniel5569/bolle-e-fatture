@@ -1,0 +1,14 @@
+Da: acquisti@bellandi.example
+A: ordini@cecina.example
+Data: 11/12/2026
+Oggetto: R: Offerta 7731 sensori
+
+Buongiorno Elettronica Cecina Srl,
+ok per l'offerta 7731, con una modifica: i sensori diventano quaranta. Quindi:
+SNS-PT100, sonda PT100, quaranta pezzi a 9,50 euro
+CNT-M12, connettore M12, quaranta pezzi a 3,75 euro
+Il nostro ordine è il 26-1187.
+Officine Bellandi Srl, Laura
+
+> Il 10/12/2026 Elettronica Cecina Srl ha scritto:
+> offerta 7731: trenta sonde PT100 a 9,90 euro e trenta connettori M12 a 3,75 euro

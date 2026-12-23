@@ -1,0 +1,50 @@
+{
+ "pratica": "11-totale-che-non-torna",
+ "tipo": "fattura",
+ "impronta": "f5faaf966c7d00081bd9",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T17:01:55+01:00",
+ "risposta": "{\"fornitore\": \"Gomma e Plastica Ticino Srl\", \"numero\": \"7718\", \"data\": \"18/12/2026\", \"riferimento_ordine\": \"OA-2026/130\", \"righe\": [{\"codice\": \"OR-3218\", \"descrizione\": \"Anello OR 32x1,8 NBR\", \"quantita\": \"300\", \"prezzo_unitario\": \"0,22\", \"importo\": \"66,00\"}, {\"codice\": \"TP-PVC20\", \"descrizione\": \"Tubo PVC 20 mm rotolo 50 m\", \"quantita\": \"9\", \"prezzo_unitario\": \"33,00\", \"importo\": \"297,00\"}], \"imponibile\": \"363,00\", \"aliquota_iva\": \"22\", \"iva\": \"79,86\", \"totale\": \"462,86\"}",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 2.37,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1184,
+   "cache_read_input_tokens": 1395,
+   "output_tokens": 257,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1184,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 257,
+     "cache_read_input_tokens": 1395,
+     "cache_creation_input_tokens": 1184,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1184
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

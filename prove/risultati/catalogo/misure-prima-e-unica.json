@@ -1,0 +1,429 @@
+{
+ "pagine": 10,
+ "pagine_non_lette": 0,
+ "articoli": 124,
+ "articoli_letti": 124,
+ "dati_stampati": 490,
+ "giusti": 480,
+ "giusti_messi_da_controllare": 40,
+ "sbagliati_fermati": 10,
+ "sbagliati_passati": 0,
+ "coperti_o_assenti": 6,
+ "coperti_o_assenti_lasciati_vuoti": 5,
+ "coperti_o_assenti_riempiti_e_passati": 0,
+ "dati_da_controllare": 56,
+ "numeri_di_pagina_giusti": 10,
+ "codici_segnalati_come_saltati": 0,
+ "secondi_medi_per_pagina": 5.7,
+ "misurato": "2026-12-22T19:18:56+01:00",
+ "da_guardare": [
+  [
+   "32",
+   "12.0292/B",
+   "anno",
+   "1981",
+   "1981",
+   "giusto, da controllare"
+  ],
+  [
+   "33",
+   "14.0186",
+   "anno",
+   "\"",
+   "1980",
+   "fermato"
+  ],
+  [
+   "33",
+   "14.0196",
+   "anno",
+   "\"",
+   "1980",
+   "fermato"
+  ],
+  [
+   "33",
+   "14.0206",
+   "anno",
+   "\"",
+   "1980",
+   "fermato"
+  ],
+  [
+   "33",
+   "14.0212",
+   "anno",
+   "\"",
+   "1987-90",
+   "fermato"
+  ],
+  [
+   "33",
+   "14.0222",
+   "anno",
+   "\"",
+   "1987-90",
+   "fermato"
+  ],
+  [
+   "33",
+   "14.0225",
+   "anno",
+   "\"",
+   "1987-90",
+   "fermato"
+  ],
+  [
+   "33",
+   "14.0237",
+   "anno",
+   "\"",
+   "1986",
+   "fermato"
+  ],
+  [
+   "33",
+   "14.0238",
+   "anno",
+   "\"",
+   "1986",
+   "fermato"
+  ],
+  [
+   "33",
+   "14.0241",
+   "anno",
+   "\"",
+   "1986",
+   "fermato"
+  ],
+  [
+   "34",
+   "21.0217",
+   "nome",
+   "Pignone catena",
+   "Pignone catena",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0217",
+   "misure",
+   "13 denti",
+   "13 denti",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0217",
+   "anno",
+   "1982-85",
+   "1982-85",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0220",
+   "nome",
+   "Pignone catena",
+   "Pignone catena",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0220",
+   "misure",
+   "14 denti",
+   "14 denti",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0220",
+   "anno",
+   "1981-84",
+   "1981-84",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0221",
+   "nome",
+   "Pignone catena",
+   "Pignone catena",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0221",
+   "misure",
+   "15 denti",
+   "15 denti",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0221",
+   "anno",
+   "1986-89",
+   "1986-89",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0221/B",
+   "nome",
+   "Corona posteriore",
+   "Corona posteriore",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0221/B",
+   "misure",
+   "44 denti",
+   "44 denti",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0221/B",
+   "anno",
+   "1982",
+   "1982",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0231",
+   "nome",
+   "Corona posteriore",
+   "Corona posteriore",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0231",
+   "misure",
+   "46 denti",
+   "46 denti",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0231",
+   "anno",
+   "1982-84",
+   "1982-84",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0231/B",
+   "nome",
+   "Corona posteriore",
+   "Corona posteriore",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0231/B",
+   "misure",
+   "48 denti",
+   "48 denti",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0231/B",
+   "anno",
+   "1984-85",
+   "1984-85",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0233",
+   "nome",
+   "Catena",
+   "Catena",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0233",
+   "misure",
+   "428 118 maglie",
+   "428 118 maglie",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0233",
+   "anno",
+   "1984",
+   "1984",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0243",
+   "nome",
+   "Catena rinforzata",
+   "Catena rinforzata",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0243",
+   "misure",
+   "428 122 maglie",
+   "428 122 maglie",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0243",
+   "anno",
+   "1987",
+   "1987",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0253",
+   "nome",
+   "Giunto catena",
+   "Giunto catena",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0253",
+   "misure",
+   "428",
+   "428",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0253",
+   "anno",
+   "1983-86",
+   "1983-86",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0263",
+   "nome",
+   "Pattino forcellone",
+   "Pattino forcellone",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0263",
+   "misure",
+   "L 210 mm",
+   "L 210 mm",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0263",
+   "anno",
+   "1986-88",
+   "1986-88",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0265",
+   "nome",
+   "Tendicatena destro",
+   "Tendicatena destro",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0265",
+   "misure",
+   "M8x62",
+   "M8x62",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0265",
+   "anno",
+   "1980",
+   "1980",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0275",
+   "nome",
+   "Tendicatena sinistro",
+   "Tendicatena sinistro",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0275",
+   "misure",
+   "M8x62",
+   "M8x62",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0275",
+   "anno",
+   "1982",
+   "1982",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0277",
+   "nome",
+   "Parastrappi",
+   "Parastrappi",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0277",
+   "misure",
+   "Ø 38x24",
+   "Ø 38x24",
+   "giusto, da controllare"
+  ],
+  [
+   "34",
+   "21.0277",
+   "anno",
+   "1981-82",
+   "1981-82",
+   "giusto, da controllare"
+  ],
+  [
+   "35",
+   "23.0520/B",
+   "anno",
+   "—",
+   null,
+   "fermato"
+  ],
+  [
+   "39",
+   "46.0709",
+   "misure",
+   null,
+   "M14x258",
+   "fermato"
+  ]
+ ]
+}

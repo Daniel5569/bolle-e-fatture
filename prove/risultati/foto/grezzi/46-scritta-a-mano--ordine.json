@@ -1,0 +1,14 @@
+{
+ "pratica": "46-scritta-a-mano",
+ "tipo": "ordine",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:14:41+01:00",
+ "grezzo": "{\"fornitore\": \"Imballaggi Crinale Srl\", \"numero\": \"OA-0777\", \"data\": \"04/12/2026\", \"riferimento_ordine\": null, \"righe\": [{\"codice\": \"PLT-EPAL\", \"descrizione\": \"Pallet EPAL usato\", \"quantita\": \"40\", \"prezzo_unitario\": \"9,20\", \"importo\": null}, {\"codice\": \"FLM-500\", \"descrizione\": \"Film estensibile 500 mm\", \"quantita\": \"24\", \"prezzo_unitario\": \"6,75\", \"importo\": null}, {\"codice\": \"RGG-PP12\", \"descrizione\": \"Reggetta PP 12 mm\", \"quantita\": \"6\", \"prezzo_unitario\": \"21,30\", \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": \"22\", \"iva\": null, \"totale\": null}",
+ "trascrizione": "Officine Bellandi Srl\nVia dei Campi 7, 00000 Borgo Finto (RM)\nAl fornitore\nImballaggi Crinale Srl\nOrdine di acquisto n. OA-0777\nData: 04/12/2026\nCodice | Descrizione | Q.tà | Prezzo\nPLT-EPAL | Pallet EPAL usato | 40 | 9,20\nFLM-500 | Film estensibile 500 mm | 24 | 6,75\nRGG-PP12 | Reggetta PP 12 mm | 6 | 21,30\nPrezzi in euro, IVA 22% esclusa.",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 4.02,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "pratica": "08-iva-sbagliata",
+ "tipo": "ddt",
+ "impronta": "674b7b93bb53b4af9d34",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:39:13+01:00",
+ "risposta": "{\"fornitore\": \"Vernici Colle Oppio Srl\", \"numero\": \"DT-448\", \"data\": \"14/12/2026\", \"riferimento_ordine\": \"OA-2026/121\", \"righe\": [{\"codice\": \"SM-BI25\", \"descrizione\": \"Smalto bianco 2,5 L\", \"quantita\": \"18\", \"prezzo_unitario\": \"12,50\", \"importo\": \"225,00\"}, {\"codice\": \"PR-UNI5\", \"descrizione\": \"Primer universale 5 L\", \"quantita\": \"10\", \"prezzo_unitario\": \"8,00\", \"importo\": \"80,00\"}], \"imponibile\": \"305,00\", \"aliquota_iva\": \"22\", \"iva\": \"67,10\", \"totale\": \"372,10\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 18.41,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 18.40814689999388,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1099,
+   "output_tokens": 228
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Vernici Colle Oppio Srl\", \"numero\": \"DT-448\", \"data\": \"14/12/2026\", \"riferimento_ordine\": \"OA-2026/121\", \"righe\": [{\"codice\": \"SM-BI25\", \"descrizione\": \"Smalto bianco 2,5 L\", \"quantita\": \"18\", \"prezzo_unitario\": \"12,50\", \"importo\": \"225,00\"}, {\"codice\": \"PR-UNI5\", \"descrizione\": \"Primer universale 5 L\", \"quantita\": \"10\", \"prezzo_unitario\": \"8,00\", \"importo\": \"80,00\"}], \"imponibile\": \"305,00\", \"aliquota_iva\": \"22\", \"iva\": \"67,10\", \"totale\": \"372,10\"}"
+  ]
+ }
+}

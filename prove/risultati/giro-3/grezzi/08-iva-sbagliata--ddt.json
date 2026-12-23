@@ -1,0 +1,50 @@
+{
+ "pratica": "08-iva-sbagliata",
+ "tipo": "ddt",
+ "impronta": "674b7b93bb53b4af9d34",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T17:01:36+01:00",
+ "risposta": "```json\n{\"fornitore\": \"Vernici Colle Oppio Srl\", \"numero\": \"DT-448\", \"data\": \"14/12/2026\", \"riferimento_ordine\": \"OA-2026/121\", \"righe\": [{\"codice\": \"SM-BI25\", \"descrizione\": \"Smalto bianco 2,5 L\", \"quantita\": \"18\", \"prezzo_unitario\": null, \"importo\": null}, {\"codice\": \"PR-UNI5\", \"descrizione\": \"Primer universale 5 L\", \"quantita\": \"10\", \"prezzo_unitario\": null, \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": null, \"iva\": null, \"totale\": null}\n```",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 3.38,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1048,
+   "cache_read_input_tokens": 1408,
+   "output_tokens": 506,
+   "output_tokens_details": {
+    "thinking_tokens": 281
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1048,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 506,
+     "cache_read_input_tokens": 1408,
+     "cache_creation_input_tokens": 1048,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1048
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

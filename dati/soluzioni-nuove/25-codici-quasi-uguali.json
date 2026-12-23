@@ -1,0 +1,110 @@
+{
+ "errori": [
+  {
+   "tipo": "quantita",
+   "documento": "fattura",
+   "euro": "21.00"
+  }
+ ],
+ "documenti": {
+  "ordine": {
+   "fornitore": "RACCORDERIA MUGELLO SRL",
+   "numero": "C-2094",
+   "data": "11/12/2026",
+   "riferimento_ordine": null,
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "RG-3412M",
+     "descrizione": "Raccordo gomito 3/4 x 1/2 maschio",
+     "quantita": "50",
+     "prezzo_unitario": "2,10",
+     "importo": null
+    },
+    {
+     "codice": "RG-3412F",
+     "descrizione": "Raccordo gomito 3/4 x 1/2 femmina",
+     "quantita": "60",
+     "prezzo_unitario": "2,10",
+     "importo": null
+    },
+    {
+     "codice": "RG-1212M",
+     "descrizione": "Raccordo gomito 1/2 x 1/2 maschio",
+     "quantita": "40",
+     "prezzo_unitario": "1,75",
+     "importo": null
+    }
+   ]
+  },
+  "ddt": {
+   "fornitore": "RACCORDERIA MUGELLO SRL",
+   "numero": "9921",
+   "data": "16/12/2026",
+   "riferimento_ordine": "C-2094",
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "RG-3412M",
+     "descrizione": "Raccordo gomito 3/4 x 1/2 maschio",
+     "quantita": "50",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "RG-3412F",
+     "descrizione": "Raccordo gomito 3/4 x 1/2 femmina",
+     "quantita": "50",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "RG-1212M",
+     "descrizione": "Raccordo gomito 1/2 x 1/2 maschio",
+     "quantita": "40",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ]
+  },
+  "fattura": {
+   "fornitore": "RACCORDERIA MUGELLO SRL",
+   "numero": "4410",
+   "data": "18/12/2026",
+   "riferimento_ordine": "C-2094",
+   "imponibile": "301,00",
+   "aliquota_iva": "22",
+   "iva": "66,22",
+   "totale": "367,22",
+   "righe": [
+    {
+     "codice": "RG-3412M",
+     "descrizione": "Raccordo gomito 3/4 x 1/2 maschio",
+     "quantita": "50",
+     "prezzo_unitario": "2,10",
+     "importo": "105,00"
+    },
+    {
+     "codice": "RG-3412F",
+     "descrizione": "Raccordo gomito 3/4 x 1/2 femmina",
+     "quantita": "60",
+     "prezzo_unitario": "2,10",
+     "importo": "126,00"
+    },
+    {
+     "codice": "RG-1212M",
+     "descrizione": "Raccordo gomito 1/2 x 1/2 maschio",
+     "quantita": "40",
+     "prezzo_unitario": "1,75",
+     "importo": "70,00"
+    }
+   ]
+  }
+ }
+}

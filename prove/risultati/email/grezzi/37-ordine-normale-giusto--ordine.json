@@ -1,0 +1,50 @@
+{
+ "pratica": "37-ordine-normale-giusto",
+ "tipo": "ordine",
+ "impronta": "fc93f53474b17f790cbd",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T17:03:06+01:00",
+ "risposta": "{\"fornitore\": \"Lubrificanti Pesa Srl\", \"numero\": \"OA-2026/140\", \"data\": \"11/12/2026\", \"riferimento_ordine\": null, \"righe\": [{\"codice\": \"OL-1040\", \"descrizione\": \"Olio motore 10W40 5 L\", \"quantita\": \"16\", \"prezzo_unitario\": \"21,40\", \"importo\": null}, {\"codice\": \"GR-LT2\", \"descrizione\": \"Grasso al litio 1 kg\", \"quantita\": \"10\", \"prezzo_unitario\": \"7,60\", \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": null, \"iva\": null, \"totale\": null}",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 3.48,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1044,
+   "cache_read_input_tokens": 1479,
+   "output_tokens": 484,
+   "output_tokens_details": {
+    "thinking_tokens": 261
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1044,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 484,
+     "cache_read_input_tokens": 1479,
+     "cache_creation_input_tokens": 1044,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1044
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "pratica": "47-scansione-pdf",
+ "tipo": "ordine",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:14:41+01:00",
+ "grezzo": "{\"fornitore\":\"Lubrificanti Valsenio Spa\",\"numero\":\"AC/26/341\",\"data\":\"24/11/2026\",\"riferimento_ordine\":null,\"righe\":[{\"codice\":\"OLI-IDR46\",\"descrizione\":\"Olio idraulico 46 20 L\",\"quantita\":\"7\",\"prezzo_unitario\":\"58,90\",\"importo\":null},{\"codice\":\"GRS-LT2\",\"descrizione\":\"Grasso al litio 400 g\",\"quantita\":\"48\",\"prezzo_unitario\":\"3,95\",\"importo\":null},{\"codice\":\"FLT-H210\",\"descrizione\":\"Filtro idraulico H210\",\"quantita\":\"9\",\"prezzo_unitario\":\"32,40\",\"importo\":null}],\"imponibile\":null,\"aliquota_iva\":\"22\",\"iva\":null,\"totale\":null}",
+ "trascrizione": "Officine Bellandi Srl\nVia dei Campi 7, 00000 Borgo Finto (RM)\nAl fornitore\nLubrificanti Valsenio Spa\nOrdine di acquisto n. AC/26/341\nData: 24/11/2026\nCodice | Descrizione | Q.tà | Prezzo\nOLI-IDR46 | Olio idraulico 46 20 L | 7 | 58,90\nGRS-LT2 | Grasso al litio 400 g | 48 | 3,95\nFLT-H210 | Filtro idraulico H210 | 9 | 32,40\nPrezzi in euro, IVA 22% esclusa.",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 6.06,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

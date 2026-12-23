@@ -1,0 +1,89 @@
+{
+ "errori": [
+  {
+   "tipo": "totale",
+   "documento": "fattura",
+   "euro": "10.00"
+  }
+ ],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Idraulica Greve Srl",
+   "numero": "7/2026-C",
+   "data": "12/12/2026",
+   "riferimento_ordine": null,
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "VLV-34",
+     "descrizione": "Valvola a sfera 3/4",
+     "quantita": "20",
+     "prezzo_unitario": "8,90",
+     "importo": null
+    },
+    {
+     "codice": "FLT-Y1",
+     "descrizione": "Filtro a Y 1 pollice",
+     "quantita": "5",
+     "prezzo_unitario": "13,20",
+     "importo": null
+    }
+   ]
+  },
+  "ddt": {
+   "fornitore": "Idraulica Greve Srl",
+   "numero": "2290",
+   "data": "16/12/2026",
+   "riferimento_ordine": "7/2026-C",
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "VLV-34",
+     "descrizione": "Valvola a sfera 3/4",
+     "quantita": "20",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "FLT-Y1",
+     "descrizione": "Filtro a Y 1 pollice",
+     "quantita": "5",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ]
+  },
+  "fattura": {
+   "fornitore": "Idraulica Greve Srl",
+   "numero": "3051",
+   "data": "17/12/2026",
+   "riferimento_ordine": "7/2026-C",
+   "imponibile": "244,00",
+   "aliquota_iva": "22",
+   "iva": "53,68",
+   "totale": "307,68",
+   "righe": [
+    {
+     "codice": "VLV-34",
+     "descrizione": "Valvola a sfera 3/4",
+     "quantita": "20",
+     "prezzo_unitario": "8,90",
+     "importo": "178,00"
+    },
+    {
+     "codice": "FLT-Y1",
+     "descrizione": "Filtro a Y 1 pollice",
+     "quantita": "5",
+     "prezzo_unitario": "13,20",
+     "importo": "66,00"
+    }
+   ]
+  }
+ }
+}

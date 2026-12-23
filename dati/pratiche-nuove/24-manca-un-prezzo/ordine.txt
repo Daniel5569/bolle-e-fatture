@@ -1,0 +1,7 @@
+Ordine di acquisto OD-519
+Data ordine: 16/12/2026
+Fornitore: Guarnizioni Casentino Snc
+Acquirente: Officine Bellandi Srl
+
+Articolo GP-DN50, guarnizione piana DN50: 150 pezzi, prezzo 0,62
+Articolo GP-DN80, guarnizione piana DN80: 90 pezzi, prezzo 0,88

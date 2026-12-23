@@ -1,0 +1,166 @@
+{
+ "errori": [],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Idraulica Fontanile Srl",
+   "numero": "1290/2026",
+   "data": "27/11/2026",
+   "riferimento_ordine": null,
+   "righe": [
+    {
+     "codice": "TUB-PVC110",
+     "descrizione": "Tubo PVC diametro 110 2 m",
+     "quantita": "25",
+     "prezzo_unitario": "9,45",
+     "importo": null
+    },
+    {
+     "codice": "GOM-110-45",
+     "descrizione": "Gomito 110 45 gradi",
+     "quantita": "40",
+     "prezzo_unitario": "2,60",
+     "importo": null
+    },
+    {
+     "codice": "CLL-PVC1K",
+     "descrizione": "Colla PVC 1 kg",
+     "quantita": "6",
+     "prezzo_unitario": "14,20",
+     "importo": null
+    },
+    {
+     "codice": "GRN-110",
+     "descrizione": "Guarnizione 110",
+     "quantita": "80",
+     "prezzo_unitario": "0,85",
+     "importo": null
+    }
+   ],
+   "imponibile": null,
+   "aliquota_iva": "22",
+   "iva": null,
+   "totale": null
+  },
+  "ddt": {
+   "fornitore": "Idraulica Fontanile Srl",
+   "numero": "B-664",
+   "data": "04/12/2026",
+   "riferimento_ordine": "1290/2026",
+   "righe": [
+    {
+     "codice": "TUB-PVC110",
+     "descrizione": "Tubo PVC diametro 110 2 m",
+     "quantita": "25",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "GOM-110-45",
+     "descrizione": "Gomito 110 45 gradi",
+     "quantita": "40",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "CLL-PVC1K",
+     "descrizione": "Colla PVC 1 kg",
+     "quantita": "6",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "GRN-110",
+     "descrizione": "Guarnizione 110",
+     "quantita": "80",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ],
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null
+  },
+  "fattura": {
+   "fornitore": "Idraulica Fontanile Srl",
+   "numero": "1571/A",
+   "data": "05/12/2026",
+   "riferimento_ordine": "1290/2026",
+   "righe": [
+    {
+     "codice": "TUB-PVC110",
+     "descrizione": "Tubo PVC diametro 110 2 m",
+     "quantita": "25",
+     "prezzo_unitario": "9,45",
+     "importo": "236,25"
+    },
+    {
+     "codice": "GOM-110-45",
+     "descrizione": "Gomito 110 45 gradi",
+     "quantita": "40",
+     "prezzo_unitario": "2,60",
+     "importo": "104,00"
+    },
+    {
+     "codice": "CLL-PVC1K",
+     "descrizione": "Colla PVC 1 kg",
+     "quantita": "6",
+     "prezzo_unitario": "14,20",
+     "importo": "85,20"
+    },
+    {
+     "codice": "GRN-110",
+     "descrizione": "Guarnizione 110",
+     "quantita": "80",
+     "prezzo_unitario": "0,85",
+     "importo": "68,00"
+    }
+   ],
+   "imponibile": "493,45",
+   "aliquota_iva": "22",
+   "iva": "108,56",
+   "totale": "602,01"
+  }
+ },
+ "danni": {
+  "ordine": [
+   [
+    "piega",
+    592
+   ],
+   [
+    "ombra",
+    0.3,
+    80
+   ]
+  ],
+  "ddt": [
+   [
+    "piega",
+    640,
+    0.5,
+    8
+   ],
+   [
+    "storta",
+    3,
+    0.03,
+    7
+   ]
+  ],
+  "fattura": [
+   [
+    "piega",
+    625,
+    0.45,
+    7
+   ],
+   [
+    "piega",
+    900,
+    0.4,
+    -6
+   ]
+  ]
+ }
+}

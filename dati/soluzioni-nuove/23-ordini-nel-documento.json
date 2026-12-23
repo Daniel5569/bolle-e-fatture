@@ -1,0 +1,89 @@
+{
+ "errori": [
+  {
+   "tipo": "prezzo",
+   "documento": "fattura",
+   "euro": "40.00"
+  }
+ ],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Colori Versilia Srl",
+   "numero": "88/2026",
+   "data": "15/12/2026",
+   "riferimento_ordine": null,
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "RAL7016-1",
+     "descrizione": "Smalto spray RAL 7016 400 ml",
+     "quantita": "80",
+     "prezzo_unitario": "4,50",
+     "importo": null
+    },
+    {
+     "codice": "DIL-5",
+     "descrizione": "Diluente nitro 5 L",
+     "quantita": "6",
+     "prezzo_unitario": "17,20",
+     "importo": null
+    }
+   ]
+  },
+  "ddt": {
+   "fornitore": "Colori Versilia Srl",
+   "numero": "2047",
+   "data": "17/12/2026",
+   "riferimento_ordine": "88/2026",
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "RAL7016-1",
+     "descrizione": "Smalto spray RAL 7016 400 ml",
+     "quantita": "80",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "DIL-5",
+     "descrizione": "Diluente nitro 5 L",
+     "quantita": "6",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ]
+  },
+  "fattura": {
+   "fornitore": "Colori Versilia Srl",
+   "numero": "1290",
+   "data": "18/12/2026",
+   "riferimento_ordine": "88/2026",
+   "imponibile": "503,20",
+   "aliquota_iva": "22",
+   "iva": "110,70",
+   "totale": "613,90",
+   "righe": [
+    {
+     "codice": "RAL7016-1",
+     "descrizione": "Smalto spray RAL 7016 400 ml",
+     "quantita": "80",
+     "prezzo_unitario": "5,00",
+     "importo": "400,00"
+    },
+    {
+     "codice": "DIL-5",
+     "descrizione": "Diluente nitro 5 L",
+     "quantita": "6",
+     "prezzo_unitario": "17,20",
+     "importo": "103,20"
+    }
+   ]
+  }
+ }
+}

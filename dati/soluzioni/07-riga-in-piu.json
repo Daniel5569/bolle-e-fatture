@@ -1,0 +1,96 @@
+{
+ "errori": [
+  {
+   "tipo": "riga_in_piu",
+   "documento": "fattura",
+   "euro": "87.00"
+  }
+ ],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Detergenti Aurelia Sas",
+   "numero": "OA-2026/118",
+   "data": "09/12/2026",
+   "riferimento_ordine": null,
+   "righe": [
+    {
+     "codice": "DP-5L",
+     "descrizione": "Detergente pavimenti 5 L",
+     "quantita": "20",
+     "prezzo_unitario": "9,80",
+     "importo": "196,00"
+    },
+    {
+     "codice": "CM-800",
+     "descrizione": "Carta mani 800 strappi",
+     "quantita": "36",
+     "prezzo_unitario": "3,20",
+     "importo": "115,20"
+    }
+   ],
+   "imponibile": "311,20",
+   "aliquota_iva": "22",
+   "iva": "68,46",
+   "totale": "379,66"
+  },
+  "ddt": {
+   "fornitore": "Detergenti Aurelia Sas",
+   "numero": "0912",
+   "data": "14/12/2026",
+   "riferimento_ordine": "OA-2026/118",
+   "righe": [
+    {
+     "codice": "DP-5L",
+     "descrizione": "Detergente pavimenti 5 L",
+     "quantita": "20",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "CM-800",
+     "descrizione": "Carta mani 800 strappi",
+     "quantita": "36",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ],
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null
+  },
+  "fattura": {
+   "fornitore": "Detergenti Aurelia Sas",
+   "numero": "661",
+   "data": "16/12/2026",
+   "riferimento_ordine": "OA-2026/118",
+   "righe": [
+    {
+     "codice": "DP-5L",
+     "descrizione": "Detergente pavimenti 5 L",
+     "quantita": "20",
+     "prezzo_unitario": "9,80",
+     "importo": "196,00"
+    },
+    {
+     "codice": "CM-800",
+     "descrizione": "Carta mani 800 strappi",
+     "quantita": "36",
+     "prezzo_unitario": "3,20",
+     "importo": "115,20"
+    },
+    {
+     "codice": "DS-SAP",
+     "descrizione": "Dispenser sapone a muro",
+     "quantita": "6",
+     "prezzo_unitario": "14,50",
+     "importo": "87,00"
+    }
+   ],
+   "imponibile": "398,20",
+   "aliquota_iva": "22",
+   "iva": "87,60",
+   "totale": "485,80"
+  }
+ }
+}

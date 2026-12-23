@@ -1,0 +1,50 @@
+{
+ "pratica": "07-riga-in-piu",
+ "tipo": "ddt",
+ "impronta": "c80c5876ac62831803dc",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T17:01:33+01:00",
+ "risposta": "{\"fornitore\": \"Detergenti Aurelia Sas\", \"numero\": \"0912\", \"data\": \"14/12/2026\", \"riferimento_ordine\": \"OA-2026/118\", \"righe\": [{\"codice\": \"DP-5L\", \"descrizione\": \"Detergente pavimenti 5 L\", \"quantita\": \"20\", \"prezzo_unitario\": null, \"importo\": null}, {\"codice\": \"CM-800\", \"descrizione\": \"Carta mani 800 strappi\", \"quantita\": \"36\", \"prezzo_unitario\": null, \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": null, \"iva\": null, \"totale\": null}",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 3.0,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1053,
+   "cache_read_input_tokens": 1408,
+   "output_tokens": 414,
+   "output_tokens_details": {
+    "thinking_tokens": 199
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1053,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 414,
+     "cache_read_input_tokens": 1408,
+     "cache_creation_input_tokens": 1053,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1053
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

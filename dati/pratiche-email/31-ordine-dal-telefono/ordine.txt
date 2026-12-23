@@ -1,0 +1,11 @@
+Da: Piero Officina <piero@bellandi.example>
+A: vendite@bisenzio.example
+Data: 10/12/2026
+Oggetto: ordine
+
+buongiorno sono Piero di Officine Bellandi Srl, per Utensileria Bisenzio Srl
+mi servono una dozzina di punte PNT-HSS-8 a 3,20 l'una
+e venticinque dischi da taglio DSC-125 a 1,10 l'uno
+segnate come ordine 2217 grazie
+
+Inviato dal mio telefono

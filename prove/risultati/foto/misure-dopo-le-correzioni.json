@@ -1,0 +1,219 @@
+{
+ "documenti": 24,
+ "documenti_non_letti": 0,
+ "campi_totali": 532,
+ "campi_giusti": 527,
+ "sbagliati_fermati": 4,
+ "sbagliati_passati": 1,
+ "giusti_messi_da_controllare": 0,
+ "errori_attesi": 5,
+ "errori_trovati": 5,
+ "importi_errore_giusti": 5,
+ "falsi_allarmi": 6,
+ "secondi_medi_per_documento": 4.7,
+ "misurato": "2026-12-22T19:15:22+01:00",
+ "campi_da_guardare": [
+  [
+   "43-sfocate",
+   "ddt",
+   "riferimento_ordine",
+   "OF/1193",
+   "OF/1183",
+   "PASSATO"
+  ],
+  [
+   "43-sfocate",
+   "ddt",
+   "righe.3.codice",
+   "BCT-503",
+   "SCT-503",
+   "non_trovato"
+  ],
+  [
+   "48-tutto-insieme",
+   "ddt",
+   "righe.1.quantita",
+   null,
+   "18",
+   "assente"
+  ],
+  [
+   "48-tutto-insieme",
+   "fattura",
+   "aliquota_iva",
+   null,
+   "22",
+   "assente"
+  ],
+  [
+   "48-tutto-insieme",
+   "fattura",
+   "iva",
+   null,
+   "144,12",
+   "assente"
+  ]
+ ],
+ "casi": [
+  {
+   "pratica": "41-foto-storte",
+   "attesi": [
+    {
+     "tipo": "prezzo",
+     "documento": "fattura",
+     "euro": "36.80"
+    }
+   ],
+   "segnalati": [
+    [
+     "prezzo",
+     "Prezzo diverso: PRF-4040",
+     "36.80",
+     "Ordinato a 27,50 €, fatturato a 29,80 €, quantità 16."
+    ]
+   ],
+   "falsi_allarmi": []
+  },
+  {
+   "pratica": "42-con-ombra",
+   "attesi": [
+    {
+     "tipo": "quantita",
+     "documento": "fattura",
+     "euro": "106.80"
+    }
+   ],
+   "segnalati": [
+    [
+     "quantita",
+     "Quantità diversa: GNT-L-NIT",
+     "106.80",
+     "Ordinati 36, consegnati 24, fatturati 36. Fatturato più del dovuto."
+    ]
+   ],
+   "falsi_allarmi": []
+  },
+  {
+   "pratica": "43-sfocate",
+   "attesi": [],
+   "segnalati": [
+    [
+     "valore_non_verificato",
+     "Da controllare: codice (DDT)",
+     null,
+     "Il modello ha letto \"BCT-503\" come codice dell'articolo BCT-503, ma la trascrizione della foto dice altro: le due letture non coincidono. Non è stato usato nei conti."
+    ],
+    [
+     "ordine_diverso",
+     "Riferimento a un altro ordine (DDT)",
+     null,
+     "Il documento cita l'ordine OF/1193, ma l'ordine della pratica è OF/1183."
+    ]
+   ],
+   "falsi_allarmi": [
+    "Da controllare: codice (DDT)",
+    "Riferimento a un altro ordine (DDT)"
+   ]
+  },
+  {
+   "pratica": "44-con-timbro",
+   "attesi": [
+    {
+     "tipo": "riga_in_piu",
+     "documento": "fattura",
+     "euro": "18.50"
+    }
+   ],
+   "segnalati": [
+    [
+     "riga_in_piu",
+     "Riga in più in fattura: SPD-EXPR",
+     "18.50",
+     "\"Contributo consegna urgente\" è in fattura ma non nell'ordine. Non c'è nemmeno nel DDT."
+    ]
+   ],
+   "falsi_allarmi": []
+  },
+  {
+   "pratica": "45-con-piega",
+   "attesi": [],
+   "segnalati": [],
+   "falsi_allarmi": []
+  },
+  {
+   "pratica": "46-scritta-a-mano",
+   "attesi": [
+    {
+     "tipo": "scritta_a_mano",
+     "documento": "ddt",
+     "euro": null
+    }
+   ],
+   "segnalati": [
+    [
+     "scritta_a_mano",
+     "Scritta a mano (DDT)",
+     null,
+     "Sul documento c'è scritto a penna \"arrivati 36, mancano 4 pallet\". Il confronto usa solo i dati stampati: guardare la foto."
+    ],
+    [
+     "scritta_a_mano",
+     "Scritta a mano (DDT)",
+     null,
+     "Sul documento c'è scritto a penna \"G. Riva\". Il confronto usa solo i dati stampati: guardare la foto."
+    ]
+   ],
+   "falsi_allarmi": [
+    "Scritta a mano (DDT)"
+   ]
+  },
+  {
+   "pratica": "47-scansione-pdf",
+   "attesi": [
+    {
+     "tipo": "iva",
+     "documento": "fattura",
+     "euro": "18.00"
+    }
+   ],
+   "segnalati": [
+    [
+     "iva",
+     "IVA calcolata male",
+     "18.00",
+     "Il 22% di 893,50 € è 196,57 €, in fattura c'è 214,57 €."
+    ]
+   ],
+   "falsi_allarmi": []
+  },
+  {
+   "pratica": "48-tutto-insieme",
+   "attesi": [],
+   "segnalati": [
+    [
+     "campo_non_letto",
+     "Non letto: quantità (DDT)",
+     null,
+     "Nella foto manca o non si legge: quantità dell'articolo RLL-25. Guardare la foto."
+    ],
+    [
+     "campo_non_letto",
+     "Non letto: aliquota IVA (fattura)",
+     null,
+     "Nella foto manca o non si legge: aliquota IVA. Guardare la foto."
+    ],
+    [
+     "campo_non_letto",
+     "Non letto: importo IVA (fattura)",
+     null,
+     "Nella foto manca o non si legge: importo IVA. Guardare la foto."
+    ]
+   ],
+   "falsi_allarmi": [
+    "Non letto: quantità (DDT)",
+    "Non letto: aliquota IVA (fattura)",
+    "Non letto: importo IVA (fattura)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "pratica": "23-ordini-nel-documento",
+ "tipo": "ddt",
+ "impronta": "6d3a0f9319931e47b758",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:45:37+01:00",
+ "risposta": "{\"fornitore\": \"Colori Versilia Srl\", \"numero\": \"2047\", \"data\": \"17/12/2026\", \"riferimento_ordine\": \"88/2026\", \"righe\": [{\"codice\": \"RAL7016-1\", \"descrizione\": \"Smalto spray RAL 7016\", \"quantita\": \"400\", \"prezzo_unitario\": \"80\", \"importo\": \"80\"}, {\"codice\": \"DIL-5\", \"descrizione\": \"Diluente nitro 5 L\", \"quantita\": \"6\", \"prezzo_unitario\": \"6\", \"importo\": \"6\"}], \"imponibile\": \"86\", \"aliquota_iva\": \"22\", \"iva\": \"19\", \"totale\": \"86\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 16.42,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 16.424416900001233,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1070,
+   "output_tokens": 200
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Colori Versilia Srl\", \"numero\": \"2047\", \"data\": \"17/12/2026\", \"riferimento_ordine\": \"88/2026\", \"righe\": [{\"codice\": \"RAL7016-1\", \"descrizione\": \"Smalto spray RAL 7016\", \"quantita\": \"400\", \"prezzo_unitario\": \"80\", \"importo\": \"80\"}, {\"codice\": \"DIL-5\", \"descrizione\": \"Diluente nitro 5 L\", \"quantita\": \"6\", \"prezzo_unitario\": \"6\", \"importo\": \"6\"}], \"imponibile\": \"86\", \"aliquota_iva\": \"22\", \"iva\": \"19\", \"totale\": \"86\"}"
+  ]
+ }
+}

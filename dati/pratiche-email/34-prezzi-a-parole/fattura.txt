@@ -1,0 +1,10 @@
+Vernici Orcia Snc
+Fattura 655 del 17/12/2026 a Officine Bellandi Srl, ordine 903
+
+BRT-05  Barattolo smalto 0,5 L    200   2,50   500,00
+PNL-50  Pennello piatto 50 mm     6     4,00   24,00
+TRS-01  Contributo consegna       1     35,00  35,00
+
+Imponibile 559,00
+IVA 22% 122,98
+Totale 681,98

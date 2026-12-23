@@ -1,0 +1,14 @@
+Utensileria Pratomagno Srl
+Via dei Campi 7 - 00000 Borgo Finto (RM)   P.IVA 00000000000
+
+ORDINE N. OA-2026/133   DEL 11/12/2026
+Spett.le Officine Bellandi Srl, Via della Prova 12, 00000 Borgo Finto (RM)
+
+CODICE        DESCRIZIONE                         UM     QTA      PREZZO       IMPORTO
+PU-HSS10      Punta HSS 10 mm                     PZ      25        4,40        110,00
+DT-125        Disco taglio 125 mm                 PZ     100        1,05        105,00
+
+Totale imponibile                     215,00
+IVA 22%                                47,30
+TOTALE DOCUMENTO              EUR     262,30
+

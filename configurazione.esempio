@@ -1,0 +1,13 @@
+# Valori di base e alternative. Il file e' un promemoria: non viene letto da solo.
+MOTORE=esempi
+# per un modello vero, compatibile OpenAI:
+# MOTORE=api
+# MODELLO_URL=https://indirizzo-del-servizio/v1
+# MODELLO_NOME=nome-del-modello
+# MODELLO_CHIAVE=
+# MIA_AZIENDA=Nome di chi compra
+# MODELLO_URL: solo https, tranne un modello su questo computer.
+# cancellare da sole le pratiche caricate da piu' di N mesi (di base mai):
+# CANCELLA_DOPO_MESI=12
+# MOTORE=claude parte solo con questa riga, e solo con documenti inventati:
+# DOCUMENTI_INVENTATI=si

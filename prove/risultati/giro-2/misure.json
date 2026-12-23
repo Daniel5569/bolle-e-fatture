@@ -1,0 +1,198 @@
+{
+ "data": "2026-12-22T16:50:58+01:00",
+ "modelli": [
+  "claude-haiku-5-5"
+ ],
+ "documenti": 35,
+ "campi_giusti": 588,
+ "campi_totali": 588,
+ "errori_trovati": 8,
+ "errori_attesi": 8,
+ "importi_errore_giusti": 8,
+ "falsi_allarmi": 0,
+ "valori_scritti_dal_modello": 541,
+ "valori_non_presenti_nel_testo": 0,
+ "valori_lontani_dal_loro_articolo": 0,
+ "campi_vuoti_riempiti_dal_modello": 0,
+ "secondi_medi_per_documento": 3.7,
+ "secondi_max_per_documento": 5.04,
+ "campi_sbagliati": [],
+ "casi": [
+  {
+   "pratica": "01-tutto-torna",
+   "attesi": [],
+   "segnalati": [],
+   "falsi_allarmi": []
+  },
+  {
+   "pratica": "02-consegna-parziale",
+   "attesi": [],
+   "segnalati": [],
+   "falsi_allarmi": []
+  },
+  {
+   "pratica": "03-ordine-via-email",
+   "attesi": [],
+   "segnalati": [],
+   "falsi_allarmi": []
+  },
+  {
+   "pratica": "04-importi-grandi",
+   "attesi": [],
+   "segnalati": [],
+   "falsi_allarmi": []
+  },
+  {
+   "pratica": "05-prezzo-cambiato",
+   "attesi": [
+    {
+     "tipo": "prezzo",
+     "documento": "fattura",
+     "euro": "60.00"
+    }
+   ],
+   "segnalati": [
+    {
+     "tipo": "prezzo",
+     "titolo": "Prezzo diverso: CV-3G25",
+     "euro": "60.00",
+     "livello": "errore"
+    }
+   ],
+   "falsi_allarmi": []
+  },
+  {
+   "pratica": "06-quantita-diversa",
+   "attesi": [
+    {
+     "tipo": "quantita",
+     "documento": "fattura",
+     "euro": "46.00"
+    }
+   ],
+   "segnalati": [
+    {
+     "tipo": "quantita",
+     "titolo": "Quantità diversa: SC-403030",
+     "euro": "46.00",
+     "livello": "errore"
+    }
+   ],
+   "falsi_allarmi": []
+  },
+  {
+   "pratica": "07-riga-in-piu",
+   "attesi": [
+    {
+     "tipo": "riga_in_piu",
+     "documento": "fattura",
+     "euro": "87.00"
+    }
+   ],
+   "segnalati": [
+    {
+     "tipo": "riga_in_piu",
+     "titolo": "Riga in più in fattura: DS-SAP",
+     "euro": "87.00",
+     "livello": "errore"
+    }
+   ],
+   "falsi_allarmi": []
+  },
+  {
+   "pratica": "08-iva-sbagliata",
+   "attesi": [
+    {
+     "tipo": "iva",
+     "documento": "fattura",
+     "euro": "18.25"
+    }
+   ],
+   "segnalati": [
+    {
+     "tipo": "iva",
+     "titolo": "IVA calcolata male",
+     "euro": "18.25",
+     "livello": "errore"
+    }
+   ],
+   "falsi_allarmi": []
+  },
+  {
+   "pratica": "09-codice-scritto-male",
+   "attesi": [
+    {
+     "tipo": "codice_diverso",
+     "documento": "fattura",
+     "euro": "0.00"
+    }
+   ],
+   "segnalati": [
+    {
+     "tipo": "codice_diverso",
+     "titolo": "Codice scritto diverso: CU-6240-2RS",
+     "euro": "0.00",
+     "livello": "errore"
+    }
+   ],
+   "falsi_allarmi": []
+  },
+  {
+   "pratica": "10-data-mancante",
+   "attesi": [
+    {
+     "tipo": "campo_mancante",
+     "documento": "fattura",
+     "euro": null
+    }
+   ],
+   "segnalati": [
+    {
+     "tipo": "campo_mancante",
+     "titolo": "Manca: data (fattura)",
+     "euro": null,
+     "livello": "controllare"
+    }
+   ],
+   "falsi_allarmi": []
+  },
+  {
+   "pratica": "11-totale-che-non-torna",
+   "attesi": [
+    {
+     "tipo": "totale",
+     "documento": "fattura",
+     "euro": "20.00"
+    }
+   ],
+   "segnalati": [
+    {
+     "tipo": "totale",
+     "titolo": "Il totale non torna",
+     "euro": "20.00",
+     "livello": "errore"
+    }
+   ],
+   "falsi_allarmi": []
+  },
+  {
+   "pratica": "12-ddt-mancante",
+   "attesi": [
+    {
+     "tipo": "documento_mancante",
+     "documento": "ddt",
+     "euro": null
+    }
+   ],
+   "segnalati": [
+    {
+     "tipo": "documento_mancante",
+     "titolo": "Manca il DDT",
+     "euro": null,
+     "livello": "errore"
+    }
+   ],
+   "falsi_allarmi": []
+  }
+ ]
+}

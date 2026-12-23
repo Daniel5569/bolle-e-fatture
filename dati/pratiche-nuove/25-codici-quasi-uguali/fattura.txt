@@ -1,0 +1,9 @@
+RACCORDERIA MUGELLO SRL
+Fattura 4410 del 18/12/2026, ordine C-2094
+Officine Bellandi Srl
+
+RG-3412M  Raccordo gomito 3/4 x 1/2 maschio   50  2,10  105,00
+RG-3412F  Raccordo gomito 3/4 x 1/2 femmina   60  2,10  126,00
+RG-1212M  Raccordo gomito 1/2 x 1/2 maschio   40  1,75   70,00
+
+Imponibile 301,00  IVA 22% 66,22  Totale 367,22

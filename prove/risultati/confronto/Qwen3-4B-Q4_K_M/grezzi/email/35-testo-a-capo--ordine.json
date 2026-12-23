@@ -1,0 +1,29 @@
+{
+ "pratica": "35-testo-a-capo",
+ "tipo": "ordine",
+ "impronta": "2c9e959d575c091f5bdf",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:53:45+01:00",
+ "risposta": "{\"fornitore\": \"Cuscinetti Merse Srl\", \"numero\": null, \"data\": \"15 dicembre 2026\", \"riferimento_ordine\": \"PO-5540\", \"righe\": [{\"codice\": \"6204-2RS\", \"descrizione\": \"cuscinetti\", \"quantita\": \"sessanta\", \"prezzo_unitario\": \"4,35\", \"importo\": \"4,35\"}, {\"codice\": \"UCP-205\", \"descrizione\": \"supporti\", \"quantita\": \"otto\", \"prezzo_unitario\": \"11,90\", \"importo\": \"11,90\"}], \"imponibile\": \"57,80\", \"aliquota_iva\": \"22\", \"iva\": \"12,71\", \"totale\": \"70,51\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 17.38,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 17.376218700010213,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1168,
+   "output_tokens": 204
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Cuscinetti Merse Srl\", \"numero\": null, \"data\": \"15 dicembre 2026\", \"riferimento_ordine\": \"PO-5540\", \"righe\": [{\"codice\": \"6204-2RS\", \"descrizione\": \"cuscinetti\", \"quantita\": \"sessanta\", \"prezzo_unitario\": \"4,35\", \"importo\": \"4,35\"}, {\"codice\": \"UCP-205\", \"descrizione\": \"supporti\", \"quantita\": \"otto\", \"prezzo_unitario\": \"11,90\", \"importo\": \"11,90\"}], \"imponibile\": \"57,80\", \"aliquota_iva\": \"22\", \"iva\": \"12,71\", \"totale\": \"70,51\"}"
+  ]
+ }
+}

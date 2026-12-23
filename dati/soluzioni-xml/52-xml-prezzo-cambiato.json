@@ -1,0 +1,45 @@
+{
+ "segnalazioni": [
+  {
+   "tipo": "prezzo",
+   "livello": "errore",
+   "euro": "60.00"
+  }
+ ],
+ "fattura": {
+  "fornitore": "Elettroforniture Lario Srl",
+  "partita_iva": "IT00000000000",
+  "numero": "1533/2026",
+  "data": "14/12/2026",
+  "riferimento_ordine": "OA-2026/112",
+  "ddt": [
+   "778"
+  ],
+  "imponibile": "1034,00",
+  "aliquota_iva": "22",
+  "iva": "227,48",
+  "totale": "1261,48",
+  "righe": [
+   {
+    "codice": "IN-MT16",
+    "descrizione": "Interruttore magnetotermico 16 A",
+    "quantita": "30",
+    "unita": "PZ",
+    "prezzo_unitario": "11,40",
+    "sconti": null,
+    "importo": "342,00",
+    "aliquota_iva": "22"
+   },
+   {
+    "codice": "CV-3G25",
+    "descrizione": "Cavo 3G2,5 matassa 100 m",
+    "quantita": "8",
+    "unita": "PZ",
+    "prezzo_unitario": "86,50",
+    "sconti": null,
+    "importo": "692,00",
+    "aliquota_iva": "22"
+   }
+  ]
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "errori": [
+  {
+   "tipo": "prezzo",
+   "documento": "fattura",
+   "euro": "36.80"
+  }
+ ],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Ferramenta Colle Alto Srl",
+   "numero": "ACQ-2207",
+   "data": "01/12/2026",
+   "riferimento_ordine": null,
+   "righe": [
+    {
+     "codice": "VTE-0835",
+     "descrizione": "Vite testa esagonale 8x35",
+     "quantita": "400",
+     "prezzo_unitario": "0,18",
+     "importo": null
+    },
+    {
+     "codice": "DAD-M08",
+     "descrizione": "Dado autobloccante M8",
+     "quantita": "400",
+     "prezzo_unitario": "0,07",
+     "importo": null
+    },
+    {
+     "codice": "RND-08L",
+     "descrizione": "Rondella larga 8 mm",
+     "quantita": "800",
+     "prezzo_unitario": "0,03",
+     "importo": null
+    },
+    {
+     "codice": "PRF-4040",
+     "descrizione": "Profilo alluminio 40x40 3 m",
+     "quantita": "16",
+     "prezzo_unitario": "27,50",
+     "importo": null
+    }
+   ],
+   "imponibile": null,
+   "aliquota_iva": "22",
+   "iva": null,
+   "totale": null
+  },
+  "ddt": {
+   "fornitore": "Ferramenta Colle Alto Srl",
+   "numero": "918/T",
+   "data": "09/12/2026",
+   "riferimento_ordine": "ACQ-2207",
+   "righe": [
+    {
+     "codice": "VTE-0835",
+     "descrizione": "Vite testa esagonale 8x35",
+     "quantita": "400",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "DAD-M08",
+     "descrizione": "Dado autobloccante M8",
+     "quantita": "400",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "RND-08L",
+     "descrizione": "Rondella larga 8 mm",
+     "quantita": "800",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "PRF-4040",
+     "descrizione": "Profilo alluminio 40x40 3 m",
+     "quantita": "16",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ],
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null
+  },
+  "fattura": {
+   "fornitore": "Ferramenta Colle Alto Srl",
+   "numero": "2026/1406",
+   "data": "11/12/2026",
+   "riferimento_ordine": "ACQ-2207",
+   "righe": [
+    {
+     "codice": "VTE-0835",
+     "descrizione": "Vite testa esagonale 8x35",
+     "quantita": "400",
+     "prezzo_unitario": "0,18",
+     "importo": "72,00"
+    },
+    {
+     "codice": "DAD-M08",
+     "descrizione": "Dado autobloccante M8",
+     "quantita": "400",
+     "prezzo_unitario": "0,07",
+     "importo": "28,00"
+    },
+    {
+     "codice": "RND-08L",
+     "descrizione": "Rondella larga 8 mm",
+     "quantita": "800",
+     "prezzo_unitario": "0,03",
+     "importo": "24,00"
+    },
+    {
+     "codice": "PRF-4040",
+     "descrizione": "Profilo alluminio 40x40 3 m",
+     "quantita": "16",
+     "prezzo_unitario": "29,80",
+     "importo": "476,80"
+    }
+   ],
+   "imponibile": "600,80",
+   "aliquota_iva": "22",
+   "iva": "132,18",
+   "totale": "732,98"
+  }
+ },
+ "danni": {
+  "ordine": [
+   [
+    "storta",
+    5,
+    0.05,
+    3
+   ]
+  ],
+  "ddt": [
+   [
+    "storta",
+    -6,
+    0.06,
+    5
+   ]
+  ],
+  "fattura": [
+   [
+    "storta",
+    7,
+    0.07,
+    8
+   ],
+   [
+    "rumore",
+    5
+   ]
+  ]
+ }
+}

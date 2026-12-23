@@ -1,0 +1,14 @@
+Elettroforniture Lario Srl
+Via dei Campi 7 - 00000 Borgo Finto (RM)   P.IVA 00000000000
+
+ORDINE N. OA-2026/112   DEL 04/12/2026
+Spett.le Officine Bellandi Srl, Via della Prova 12, 00000 Borgo Finto (RM)
+
+CODICE        DESCRIZIONE                         UM     QTA      PREZZO       IMPORTO
+IN-MT16       Interruttore magnetotermico 16 A    PZ      30       11,40        342,00
+CV-3G25       Cavo 3G2,5 matassa 100 m            PZ       8       79,00        632,00
+
+Totale imponibile                     974,00
+IVA 22%                               214,28
+TOTALE DOCUMENTO              EUR   1.188,28
+

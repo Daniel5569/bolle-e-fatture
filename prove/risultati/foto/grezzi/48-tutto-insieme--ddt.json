@@ -1,0 +1,14 @@
+{
+ "pratica": "48-tutto-insieme",
+ "tipo": "ddt",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:14:44+01:00",
+ "grezzo": "```json\n{\"fornitore\": \"Colorificio Rupe Srl\", \"numero\": \"DDT/808\", \"data\": \"12/12/2026\", \"riferimento_ordine\": \"PO-6618\", \"righe\": [{\"codice\": \"SMT-RAL9010\", \"descrizione\": \"Smalto bianco RAL 9010 2,5 L\", \"quantita\": \"14\", \"prezzo_unitario\": null, \"importo\": null}, {\"codice\": \"RLL-25\", \"descrizione\": \"Rullo pelo corto 25 cm\", \"quantita\": null, \"prezzo_unitario\": null, \"importo\": null}, {\"codice\": \"NST-50M\", \"descrizione\": \"Nastro carta 50 mm\", \"quantita\": \"72\", \"prezzo_unitario\": null, \"importo\": null}, {\"codice\": \"PNN-06\", \"descrizione\": \"Pennello piatto 60 mm\", \"quantita\": \"20\", \"prezzo_unitario\": null, \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": null, \"iva\": null, \"totale\": null}\n```",
+ "trascrizione": "Colorificio Rupe Srl\nVia dei Campi 7, 00000 Borgo Finto (RM)\nSpett.le\nOfficine Bellandi Srl\nDocumento di trasporto n. DDT/808\nData: 12/12/2026\nVostro ordine n. PO-6618\nCodice | Descrizione | Q.tà\nSMT-RAL9010 | Smalto bianco RAL 9010 2,5 L | 14\nRLL-25 | Rullo pelo corto 25 cm | [?]\nNST-50M | Nastro carta 50 mm | 72\nPNN-06 | Pennello piatto 60 mm | 20\n[timbro: RICEVUTO]",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 5.12,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "pratica": "21-due-errori-insieme",
+ "tipo": "ordine",
+ "impronta": "63d6ef79040dd0ee90a1",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:44:17+01:00",
+ "risposta": "{\"fornitore\": \"Bulloneria Serchio Srl\", \"numero\": \"2026/OF/0771\", \"data\": \"14.12.2026\", \"riferimento_ordine\": null, \"righe\": [{\"codice\": \"BLZ-1260\", \"descrizione\": \"Bullone zincato 12x60\", \"quantita\": \"240\", \"prezzo_unitario\": \"0,35\", \"importo\": \"0,35\"}, {\"codice\": \"BRG-M16\", \"descrizione\": \"Barra filettata M16 1 m\", \"quantita\": \"30\", \"prezzo_unitario\": \"5,00\", \"importo\": \"5,00\"}], \"imponibile\": \"0,35\", \"aliquota_iva\": \"22\", \"iva\": \"0\", \"totale\": \"0\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 18.16,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 18.16181350000261,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1205,
+   "output_tokens": 217
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Bulloneria Serchio Srl\", \"numero\": \"2026/OF/0771\", \"data\": \"14.12.2026\", \"riferimento_ordine\": null, \"righe\": [{\"codice\": \"BLZ-1260\", \"descrizione\": \"Bullone zincato 12x60\", \"quantita\": \"240\", \"prezzo_unitario\": \"0,35\", \"importo\": \"0,35\"}, {\"codice\": \"BRG-M16\", \"descrizione\": \"Barra filettata M16 1 m\", \"quantita\": \"30\", \"prezzo_unitario\": \"5,00\", \"importo\": \"5,00\"}], \"imponibile\": \"0,35\", \"aliquota_iva\": \"22\", \"iva\": \"0\", \"totale\": \"0\"}"
+  ]
+ }
+}

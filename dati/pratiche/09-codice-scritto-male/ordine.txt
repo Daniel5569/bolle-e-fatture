@@ -1,0 +1,14 @@
+Cuscinetti Meridiana Srl
+Via dei Campi 7 - 00000 Borgo Finto (RM)   P.IVA 00000000000
+
+ORDINE N. OA-2026/124   DEL 10/12/2026
+Spett.le Officine Bellandi Srl, Via della Prova 12, 00000 Borgo Finto (RM)
+
+CODICE        DESCRIZIONE                         UM     QTA      PREZZO       IMPORTO
+CU-6204-2RS   Cuscinetto a sfere 20x47x14         PZ      50        3,60        180,00
+CU-6305-ZZ    Cuscinetto a sfere 25x62x17         PZ      30        5,20        156,00
+
+Totale imponibile                     336,00
+IVA 22%                                73,92
+TOTALE DOCUMENTO              EUR     409,92
+

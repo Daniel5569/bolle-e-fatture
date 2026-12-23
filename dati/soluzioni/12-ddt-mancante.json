@@ -1,0 +1,63 @@
+{
+ "errori": [
+  {
+   "tipo": "documento_mancante",
+   "documento": "ddt",
+   "euro": null
+  }
+ ],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Utensileria Pratomagno Srl",
+   "numero": "OA-2026/133",
+   "data": "11/12/2026",
+   "riferimento_ordine": null,
+   "righe": [
+    {
+     "codice": "PU-HSS10",
+     "descrizione": "Punta HSS 10 mm",
+     "quantita": "25",
+     "prezzo_unitario": "4,40",
+     "importo": "110,00"
+    },
+    {
+     "codice": "DT-125",
+     "descrizione": "Disco taglio 125 mm",
+     "quantita": "100",
+     "prezzo_unitario": "1,05",
+     "importo": "105,00"
+    }
+   ],
+   "imponibile": "215,00",
+   "aliquota_iva": "22",
+   "iva": "47,30",
+   "totale": "262,30"
+  },
+  "fattura": {
+   "fornitore": "Utensileria Pratomagno Srl",
+   "numero": "FA/3300",
+   "data": "18/12/2026",
+   "riferimento_ordine": "OA-2026/133",
+   "righe": [
+    {
+     "codice": "PU-HSS10",
+     "descrizione": "Punta HSS 10 mm",
+     "quantita": "25",
+     "prezzo_unitario": "4,40",
+     "importo": "110,00"
+    },
+    {
+     "codice": "DT-125",
+     "descrizione": "Disco taglio 125 mm",
+     "quantita": "100",
+     "prezzo_unitario": "1,05",
+     "importo": "105,00"
+    }
+   ],
+   "imponibile": "215,00",
+   "aliquota_iva": "22",
+   "iva": "47,30",
+   "totale": "262,30"
+  }
+ }
+}

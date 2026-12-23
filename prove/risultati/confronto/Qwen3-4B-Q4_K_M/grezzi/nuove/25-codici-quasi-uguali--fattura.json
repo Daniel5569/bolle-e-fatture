@@ -1,0 +1,29 @@
+{
+ "pratica": "25-codici-quasi-uguali",
+ "tipo": "fattura",
+ "impronta": "d7602b717cd6cdc4b909",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:47:48+01:00",
+ "risposta": "{\"fornitore\": \"RACCORDERIA MUGELLO SRL\", \"numero\": \"4410\", \"data\": \"18/12/2026\", \"riferimento_ordine\": \"C-2094\", \"righe\": [{\"codice\": \"RG-3412M\", \"descrizione\": \"Raccordo gomito 3/4 x 1/2 maschio\", \"quantita\": \"50\", \"prezzo_unitario\": \"2,10\", \"importo\": \"105,00\"}, {\"codice\": \"RG-3412F\", \"descrizione\": \"Raccordo gomito 3/4 x 1/2 femmina\", \"quantita\": \"60\", \"prezzo_unitario\": \"2,10\", \"importo\": \"126,00\"}, {\"codice\": \"RG-1212M\", \"descrizione\": \"Raccordo gomito 1/2 x 1/2 maschio\", \"quantita\": \"40\", \"prezzo_unitario\": \"1,75\", \"importo\": \"70,00\"}], \"imponibile\": \"301,00\", \"aliquota_iva\": \"22\", \"iva\": \"66,22\", \"totale\": \"367,22\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 23.37,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 23.373247600000468,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1181,
+   "output_tokens": 314
+  },
+  "ricevute": [
+   "{\"fornitore\": \"RACCORDERIA MUGELLO SRL\", \"numero\": \"4410\", \"data\": \"18/12/2026\", \"riferimento_ordine\": \"C-2094\", \"righe\": [{\"codice\": \"RG-3412M\", \"descrizione\": \"Raccordo gomito 3/4 x 1/2 maschio\", \"quantita\": \"50\", \"prezzo_unitario\": \"2,10\", \"importo\": \"105,00\"}, {\"codice\": \"RG-3412F\", \"descrizione\": \"Raccordo gomito 3/4 x 1/2 femmina\", \"quantita\": \"60\", \"prezzo_unitario\": \"2,10\", \"importo\": \"126,00\"}, {\"codice\": \"RG-1212M\", \"descrizione\": \"Raccordo gomito 1/2 x 1/2 maschio\", \"quantita\": \"40\", \"prezzo_unitario\": \"1,75\", \"importo\": \"70,00\"}], \"imponibile\": \"301,00\", \"aliquota_iva\": \"22\", \"iva\": \"66,22\", \"totale\": \"367,22\"}"
+  ]
+ }
+}

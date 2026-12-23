@@ -1,0 +1,14 @@
+{
+ "pratica": "44-con-timbro",
+ "tipo": "ordine",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:14:32+01:00",
+ "grezzo": "{\"fornitore\": \"Cancelleria Torre Srl\", \"numero\": \"UA-0916\", \"data\": \"02/12/2026\", \"riferimento_ordine\": null, \"righe\": [{\"codice\": \"CRT-A4-80\", \"descrizione\": \"Carta A4 80 g (risma)\", \"quantita\": \"50\", \"prezzo_unitario\": \"4,15\", \"importo\": null}, {\"codice\": \"TNR-HX12\", \"descrizione\": \"Toner nero HX12\", \"quantita\": \"4\", \"prezzo_unitario\": \"61,00\", \"importo\": null}, {\"codice\": \"ETC-7037\", \"descrizione\": \"Etichette 70x37 (100 fg)\", \"quantita\": \"10\", \"prezzo_unitario\": \"7,80\", \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": \"22\", \"iva\": null, \"totale\": null}",
+ "trascrizione": "Officine Bellandi Srl\nVia dei Campi 7, 00000 Borgo Finto (RM)\nAl fornitore\nCancelleria Torre Srl\nOrdine di acquisto n. UA-0916\nData: 02/12/2026\nCodice | Descrizione | Q.tà | Prezzo\nCRT-A4-80 | Carta A4 80 g (risma) | 50 | 4,15\nTNR-HX12 | Toner nero HX12 | 4 | 61,00\nETC-7037 | Etichette 70x37 (100 fg) | 10 | 7,80\nPrezzi in euro, IVA 22% esclusa.\n[timbro: INVIATO 02 DIC 2026]",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 5.84,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

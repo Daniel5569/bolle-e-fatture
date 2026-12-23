@@ -1,0 +1,89 @@
+{
+ "errori": [
+  {
+   "tipo": "iva",
+   "documento": "fattura",
+   "euro": "18.25"
+  }
+ ],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Vernici Colle Oppio Srl",
+   "numero": "OA-2026/121",
+   "data": "09/12/2026",
+   "riferimento_ordine": null,
+   "righe": [
+    {
+     "codice": "SM-BI25",
+     "descrizione": "Smalto bianco 2,5 L",
+     "quantita": "18",
+     "prezzo_unitario": "27,90",
+     "importo": "502,20"
+    },
+    {
+     "codice": "PR-UNI5",
+     "descrizione": "Primer universale 5 L",
+     "quantita": "10",
+     "prezzo_unitario": "41,00",
+     "importo": "410,00"
+    }
+   ],
+   "imponibile": "912,20",
+   "aliquota_iva": "22",
+   "iva": "200,68",
+   "totale": "1.112,88"
+  },
+  "ddt": {
+   "fornitore": "Vernici Colle Oppio Srl",
+   "numero": "DT-448",
+   "data": "14/12/2026",
+   "riferimento_ordine": "OA-2026/121",
+   "righe": [
+    {
+     "codice": "SM-BI25",
+     "descrizione": "Smalto bianco 2,5 L",
+     "quantita": "18",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "PR-UNI5",
+     "descrizione": "Primer universale 5 L",
+     "quantita": "10",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ],
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null
+  },
+  "fattura": {
+   "fornitore": "Vernici Colle Oppio Srl",
+   "numero": "FV-1021",
+   "data": "16/12/2026",
+   "riferimento_ordine": "OA-2026/121",
+   "righe": [
+    {
+     "codice": "SM-BI25",
+     "descrizione": "Smalto bianco 2,5 L",
+     "quantita": "18",
+     "prezzo_unitario": "27,90",
+     "importo": "502,20"
+    },
+    {
+     "codice": "PR-UNI5",
+     "descrizione": "Primer universale 5 L",
+     "quantita": "10",
+     "prezzo_unitario": "41,00",
+     "importo": "410,00"
+    }
+   ],
+   "imponibile": "912,20",
+   "aliquota_iva": "22",
+   "iva": "218,93",
+   "totale": "1.131,13"
+  }
+ }
+}

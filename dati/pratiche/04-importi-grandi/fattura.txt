@@ -1,0 +1,18 @@
+Fattura differita
+Numero: V1/2290
+Data: 15/12/2026
+Mittente: Legnami Alta Valle Spa
+Destinatario: Officine Bellandi Srl
+Vs. ordine n. 2026-0115
+
+1) Pannello multistrato 18 mm - art. PN-MULT18
+   Q.tà 75 pz   Prezzo unit. € 46,80   Importo € 3.510,00
+2) Trave abete 100x100x4000 - art. TR-ABE100
+   Q.tà 110 pz   Prezzo unit. € 28,00   Importo € 3.080,00
+
+Imponibile € 6.590,00
+IVA 22% € 1.449,80
+Totale da pagare € 8.039,80
+
+Acconto già versato € 1.000,00 da detrarre al saldo.
+Scadenza 31/01/2027

@@ -1,0 +1,29 @@
+{
+ "pratica": "07-riga-in-piu",
+ "tipo": "fattura",
+ "impronta": "4f8348327954ba26b675",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:38:32+01:00",
+ "risposta": "{\"fornitore\": \"Detergenti Aurelia Sas\", \"numero\": \"661\", \"data\": \"16/12/2026\", \"riferimento_ordine\": \"OA-2026/118\", \"righe\": [{\"codice\": \"DP-5L\", \"descrizione\": \"Detergente pavimenti 5 L\", \"quantita\": \"20\", \"prezzo_unitario\": \"9,80\", \"importo\": \"196,00\"}, {\"codice\": \"CM-800\", \"descrizione\": \"Carta mani 800 strappi\", \"quantita\": \"36\", \"prezzo_unitario\": \"3,20\", \"importo\": \"115,20\"}, {\"codice\": \"DS-SAP\", \"descrizione\": \"Dispenser sapone a muro\", \"quantita\": \"6\", \"prezzo_unitario\": \"14,50\", \"importo\": \"87,00\"}], \"imponibile\": \"398,20\", \"aliquota_iva\": \"22\", \"iva\": \"87,60\", \"totale\": \"485,80\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 21.94,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 21.935536100005265,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1256,
+   "output_tokens": 281
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Detergenti Aurelia Sas\", \"numero\": \"661\", \"data\": \"16/12/2026\", \"riferimento_ordine\": \"OA-2026/118\", \"righe\": [{\"codice\": \"DP-5L\", \"descrizione\": \"Detergente pavimenti 5 L\", \"quantita\": \"20\", \"prezzo_unitario\": \"9,80\", \"importo\": \"196,00\"}, {\"codice\": \"CM-800\", \"descrizione\": \"Carta mani 800 strappi\", \"quantita\": \"36\", \"prezzo_unitario\": \"3,20\", \"importo\": \"115,20\"}, {\"codice\": \"DS-SAP\", \"descrizione\": \"Dispenser sapone a muro\", \"quantita\": \"6\", \"prezzo_unitario\": \"14,50\", \"importo\": \"87,00\"}], \"imponibile\": \"398,20\", \"aliquota_iva\": \"22\", \"iva\": \"87,60\", \"totale\": \"485,80\"}"
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "pratica": "07-riga-in-piu",
+ "tipo": "fattura",
+ "impronta": "4f8348327954ba26b675",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T16:50:20+01:00",
+ "risposta": "{\"fornitore\":\"Detergenti Aurelia Sas\",\"numero\":\"661\",\"data\":\"16/12/2026\",\"riferimento_ordine\":\"OA-2026/118\",\"righe\":[{\"codice\":\"DP-5L\",\"descrizione\":\"Detergente pavimenti 5 L\",\"quantita\":\"20\",\"prezzo_unitario\":\"9,80\",\"importo\":\"196,00\"},{\"codice\":\"CM-800\",\"descrizione\":\"Carta mani 800 strappi\",\"quantita\":\"36\",\"prezzo_unitario\":\"3,20\",\"importo\":\"115,20\"},{\"codice\":\"DS-SAP\",\"descrizione\":\"Dispenser sapone a muro\",\"quantita\":\"6\",\"prezzo_unitario\":\"14,50\",\"importo\":\"87,00\"}],\"imponibile\":\"398,20\",\"aliquota_iva\":\"22\",\"iva\":\"87,60\",\"totale\":\"485,80\"}",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 4.01,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1211,
+   "cache_read_input_tokens": 1361,
+   "output_tokens": 553,
+   "output_tokens_details": {
+    "thinking_tokens": 269
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1211,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 553,
+     "cache_read_input_tokens": 1361,
+     "cache_creation_input_tokens": 1211,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1211
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

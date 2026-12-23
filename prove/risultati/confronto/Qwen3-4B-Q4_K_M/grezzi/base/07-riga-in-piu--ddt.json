@@ -1,0 +1,29 @@
+{
+ "pratica": "07-riga-in-piu",
+ "tipo": "ddt",
+ "impronta": "c80c5876ac62831803dc",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:38:16+01:00",
+ "risposta": "{\"fornitore\": \"Detergenti Aurelia Sas\", \"numero\": \"0912\", \"data\": \"14/12/2026\", \"riferimento_ordine\": \"OA-2026/118\", \"righe\": [{\"codice\": \"DP-5L\", \"descrizione\": \"Detergente pavimenti 5 L\", \"quantita\": \"20\", \"prezzo_unitario\": \"0\", \"importo\": \"0\"}, {\"codice\": \"CM-800\", \"descrizione\": \"Carta mani 800 strappi\", \"quantita\": \"36\", \"prezzo_unitario\": \"0\", \"importo\": \"0\"}], \"imponibile\": \"0\", \"aliquota_iva\": \"0\", \"iva\": \"0\", \"totale\": \"0\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 16.63,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 16.630035299996962,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1107,
+   "output_tokens": 197
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Detergenti Aurelia Sas\", \"numero\": \"0912\", \"data\": \"14/12/2026\", \"riferimento_ordine\": \"OA-2026/118\", \"righe\": [{\"codice\": \"DP-5L\", \"descrizione\": \"Detergente pavimenti 5 L\", \"quantita\": \"20\", \"prezzo_unitario\": \"0\", \"importo\": \"0\"}, {\"codice\": \"CM-800\", \"descrizione\": \"Carta mani 800 strappi\", \"quantita\": \"36\", \"prezzo_unitario\": \"0\", \"importo\": \"0\"}], \"imponibile\": \"0\", \"aliquota_iva\": \"0\", \"iva\": \"0\", \"totale\": \"0\"}"
+  ]
+ }
+}

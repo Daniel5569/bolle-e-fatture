@@ -1,0 +1,55 @@
+{
+ "segnalazioni": [
+  {
+   "tipo": "riga_in_piu",
+   "livello": "errore",
+   "euro": "87.00"
+  }
+ ],
+ "fattura": {
+  "fornitore": "Detergenti Aurelia Sas",
+  "partita_iva": "IT00000000000",
+  "numero": "661",
+  "data": "16/12/2026",
+  "riferimento_ordine": "OA-2026/118",
+  "ddt": [
+   "0912"
+  ],
+  "imponibile": "398,20",
+  "aliquota_iva": "22",
+  "iva": "87,60",
+  "totale": "485,80",
+  "righe": [
+   {
+    "codice": "DP-5L",
+    "descrizione": "Detergente pavimenti 5 L",
+    "quantita": "20",
+    "unita": "PZ",
+    "prezzo_unitario": "9,80",
+    "sconti": null,
+    "importo": "196,00",
+    "aliquota_iva": "22"
+   },
+   {
+    "codice": "CM-800",
+    "descrizione": "Carta mani 800 strappi",
+    "quantita": "36",
+    "unita": "PZ",
+    "prezzo_unitario": "3,20",
+    "sconti": null,
+    "importo": "115,20",
+    "aliquota_iva": "22"
+   },
+   {
+    "codice": "DS-SAP",
+    "descrizione": "Dispenser sapone a muro",
+    "quantita": "6",
+    "unita": "PZ",
+    "prezzo_unitario": "14,50",
+    "sconti": null,
+    "importo": "87,00",
+    "aliquota_iva": "22"
+   }
+  ]
+ }
+}

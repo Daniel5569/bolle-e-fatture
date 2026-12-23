@@ -1,0 +1,29 @@
+{
+ "pratica": "35-testo-a-capo",
+ "tipo": "fattura",
+ "impronta": "4a58ba5a2a513d41be5a",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:53:27+01:00",
+ "risposta": "{\"fornitore\": \"CUSCINETTI MERSE SRL\", \"numero\": \"8816\", \"data\": \"18/12/2026\", \"riferimento_ordine\": \"PO-5540\", \"righe\": [{\"codice\": \"6204-2RS\", \"descrizione\": \"Cuscinetto a sfere 20x47x14\", \"quantita\": \"60\", \"prezzo_unitario\": \"4,35\", \"importo\": \"261,00\"}, {\"codice\": \"UCP-205\", \"descrizione\": \"Supporto ritto albero 25\", \"quantita\": \"8\", \"prezzo_unitario\": \"11,90\", \"importo\": \"95,20\"}], \"imponibile\": \"356,20\", \"aliquota_iva\": \"22\", \"iva\": \"78,36\", \"totale\": \"434,56\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 18.51,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 18.511959199997364,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1126,
+   "output_tokens": 233
+  },
+  "ricevute": [
+   "{\"fornitore\": \"CUSCINETTI MERSE SRL\", \"numero\": \"8816\", \"data\": \"18/12/2026\", \"riferimento_ordine\": \"PO-5540\", \"righe\": [{\"codice\": \"6204-2RS\", \"descrizione\": \"Cuscinetto a sfere 20x47x14\", \"quantita\": \"60\", \"prezzo_unitario\": \"4,35\", \"importo\": \"261,00\"}, {\"codice\": \"UCP-205\", \"descrizione\": \"Supporto ritto albero 25\", \"quantita\": \"8\", \"prezzo_unitario\": \"11,90\", \"importo\": \"95,20\"}], \"imponibile\": \"356,20\", \"aliquota_iva\": \"22\", \"iva\": \"78,36\", \"totale\": \"434,56\"}"
+  ]
+ }
+}

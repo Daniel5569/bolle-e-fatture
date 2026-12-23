@@ -1,0 +1,29 @@
+{
+ "pratica": "22-decimali-e-chili",
+ "tipo": "ddt",
+ "impronta": "d95ca42587e7805eb4b3",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:44:36+01:00",
+ "risposta": "{\"fornitore\": \"METALLI GARFAGNANA SPA\", \"numero\": \"12-0098\", \"data\": \"15 dicembre 2026\", \"riferimento_ordine\": \"448-26\", \"righe\": [{\"codice\": \"LAM-S235-3\", \"descrizione\": \"lamiera S235 sp. 3 mm\", \"quantita\": \"1.250,5\", \"prezzo_unitario\": \"KG\", \"importo\": \"1.250,5\"}, {\"codice\": \"TON-C45-40\", \"descrizione\": \"tondo C45 diam. 40\", \"quantita\": \"312,0\", \"prezzo_unitario\": \"KG\", \"importo\": \"312,0\"}], \"imponibile\": \"1.562,5\", \"aliquota_iva\": \"22\", \"iva\": \"343,75\", \"totale\": \"1.906,25\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 19.03,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 19.032230999990134,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1133,
+   "output_tokens": 241
+  },
+  "ricevute": [
+   "{\"fornitore\": \"METALLI GARFAGNANA SPA\", \"numero\": \"12-0098\", \"data\": \"15 dicembre 2026\", \"riferimento_ordine\": \"448-26\", \"righe\": [{\"codice\": \"LAM-S235-3\", \"descrizione\": \"lamiera S235 sp. 3 mm\", \"quantita\": \"1.250,5\", \"prezzo_unitario\": \"KG\", \"importo\": \"1.250,5\"}, {\"codice\": \"TON-C45-40\", \"descrizione\": \"tondo C45 diam. 40\", \"quantita\": \"312,0\", \"prezzo_unitario\": \"KG\", \"importo\": \"312,0\"}], \"imponibile\": \"1.562,5\", \"aliquota_iva\": \"22\", \"iva\": \"343,75\", \"totale\": \"1.906,25\"}"
+  ]
+ }
+}

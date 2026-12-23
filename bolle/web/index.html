@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Bolle e fatture</title>
+<style>
+:root{--scuro:#0f3d3a;--verde:#14746c;--testo:#1c2730;--grigio:#51616c;--linea:#d5dee0;--fondo:#f3f6f6;
+--rosso:#a8321f;--rossofondo:#fbeeea;--ambra:#7a5200;--ambrafondo:#fdf4df;--giallo:#ffeaa3}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.45 "Segoe UI",system-ui,sans-serif;color:var(--testo);background:var(--fondo)}
+header{background:#fff;border-bottom:2px solid var(--verde);padding:14px 20px}
+.dentro{max-width:1280px;margin:auto}
+header .dentro{display:flex;gap:12px 20px;align-items:center;flex-wrap:wrap}
+h1{font-size:20px;color:var(--scuro);margin:0}
+h2{font-size:17px;color:var(--scuro);margin:0 0 10px}
+header p{margin:0;color:var(--grigio);font-size:14px;flex:1 1 260px}
+select,input,textarea,button{font:inherit;color:inherit}
+select,input,textarea{border:1px solid #9fb0b4;border-radius:6px;padding:8px 10px;background:#fff;width:100%}
+button{border:1px solid var(--verde);background:#fff;color:var(--verde);border-radius:6px;padding:9px 16px;font-weight:600;cursor:pointer}
+button.pieno{background:var(--verde);color:#fff}
+button.no{border-color:var(--rosso);color:var(--rosso)}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #e0a100;outline-offset:2px}
+main{max-width:1280px;margin:auto;padding:16px 20px 40px}
+.scelta{display:flex;gap:10px;margin-bottom:14px}
+.scelta select{flex:1;min-width:0}
+.due{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+.riquadro{background:#fff;border:1px solid var(--linea);border-radius:8px;padding:16px;margin-bottom:16px}
+.schede{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap}
+.schede button{padding:6px 12px;border-color:var(--linea);color:var(--grigio)}
+.schede button[aria-selected=true]{background:var(--scuro);border-color:var(--scuro);color:#fff}
+.foglio{font:13px/1.6 Consolas,monospace;overflow-x:auto;border:1px solid var(--linea);border-radius:6px;padding:8px 0;background:#fdfefe}
+.foglio div{white-space:pre;padding:0 12px 0 0;min-width:max-content}
+.foglio span{display:inline-block;width:34px;text-align:right;color:#8a989e;margin-right:12px;user-select:none}
+.foglio .segno{background:var(--giallo)}
+.originale{display:block;width:100%;border:1px solid var(--linea);border-radius:6px;margin-bottom:10px}
+.esito{border-radius:8px;padding:14px 16px;margin-bottom:12px;background:#e6f3f0;color:var(--scuro)}
+.esito.differenze{background:var(--rossofondo);color:var(--rosso)}
+.esito.da_controllare{background:var(--ambrafondo);color:var(--ambra)}
+.esito b{font-size:19px;display:block}
+.voce{border-top:1px solid var(--linea);padding:12px 0}
+.voce:first-child{border-top:0}
+.testa{display:flex;justify-content:space-between;gap:12px;font-weight:600}
+.testa .euro{white-space:nowrap;color:var(--rosso)}
+.voce p{margin:4px 0 8px}
+.tipo{font-size:13px;font-weight:600;color:var(--rosso)}
+.tipo.controllare{color:var(--ambra)}.tipo.nota{color:var(--verde)}
+.fonte{display:block;width:100%;text-align:left;font-weight:400;font-size:14px;color:var(--testo);border-color:var(--linea);padding:6px 10px;margin-top:4px;overflow-wrap:anywhere}
+.fonte b{color:var(--verde)}
+.azioni{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.campi{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+label{font-size:14px;font-weight:600;display:block}
+label input,label textarea,label select{font-weight:400;margin-top:4px}
+textarea{resize:vertical}
+.piccolo{font-size:14px;color:var(--grigio);margin:6px 0 0}
+.registro{list-style:none;margin:0;padding:0;font-size:14px}
+.registro li{border-top:1px solid var(--linea);padding:8px 0}
+.avviso{color:var(--rosso);font-weight:600;margin:10px 0 0}
+dialog{border:0;border-radius:10px;padding:20px;width:min(760px,calc(100vw - 24px))}
+dialog::backdrop{background:#0f3d3a88}
+dialog label{margin-top:12px}
+.spunta{display:flex;gap:8px;align-items:center;font-weight:400}.spunta input{width:auto;margin:0}
+[hidden]{display:none!important}
+@media(max-width:820px){.due,.campi{grid-template-columns:minmax(0,1fr)}main{padding:12px 12px 32px}header{padding:12px}
+.azioni button{flex:1 1 100%}}
+</style>
+</head>
+<body>
+<header><div class="dentro"><h1>Bolle e fatture</h1>
+<p>Confronta ordine, DDT e fattura. Il programma prepara, una persona decide. Niente viene inviato da solo.</p>
+<button id="scarica">Scarica Excel (solo approvate)</button>
+<button id="apri-nuova">Nuova pratica</button></div></header>
+<main>
+<div class="scelta"><select id="elenco" aria-label="Pratica"></select></div>
+<div id="pratica" hidden>
+  <div class="due">
+    <section class="riquadro" aria-label="Documenti"><h2>Documenti</h2>
+      <div class="schede" role="tablist" id="schede"></div><div id="foto"></div><div class="foglio" id="foglio" tabindex="0"></div>
+      <p class="piccolo" id="motore"></p></section>
+    <section class="riquadro" aria-label="Differenze"><h2>Cosa non torna</h2>
+      <div class="esito" id="esito"></div><div id="voci"></div></section>
+  </div>
+  <section class="riquadro"><h2>Decisione</h2>
+    <label id="blocco-mail">Mail pronta per il fornitore. Si può correggere: non parte da sola.
+      <textarea id="mail" rows="12"></textarea></label>
+    <p id="niente-mail">Non c'è nulla da chiedere al fornitore.</p>
+    <div class="campi"><label>Chi decide<input id="chi" autocomplete="name" placeholder="Nome e cognome" maxlength="80"></label>
+      <label>Nota (facoltativa)<input id="nota" maxlength="1000"></label></div>
+    <div class="azioni"><button class="pieno" data-azione="approva">Approva</button>
+      <button data-azione="correggi">Salva la correzione</button>
+      <button class="no" data-azione="rifiuta">Rifiuta</button></div>
+    <p class="avviso" id="avviso" role="alert" hidden></p></section>
+  <section class="riquadro"><h2>Registro</h2><ul class="registro" id="registro"></ul>
+    <div class="azioni"><button class="no" id="apri-cancella">Cancella questa pratica…</button></div></section>
+</div>
+<p class="piccolo" id="conservazione"></p>
+<details id="blocco-cancellate" hidden><summary>Pratiche cancellate</summary><ul class="registro" id="cancellate"></ul></details>
+</main>
+<dialog id="nuova" aria-labelledby="tn"><form id="modulo"><h2 id="tn">Nuova pratica</h2>
+  <p class="piccolo">Incolla il testo oppure scegli un file: PDF, foto (JPG, PNG), scansione, .txt o fattura elettronica (.xml, .xml.p7m). Un documento può mancare.</p>
+  <label>Nome della pratica<input name="nome" required maxlength="120"></label>
+  <div id="ingressi"></div>
+  <div class="azioni"><button class="pieno" id="controlla">Leggi e confronta</button><button type="button" id="chiudi">Annulla</button></div>
+  <p class="avviso" id="avviso-nuova" role="alert" hidden></p></form></dialog>
+<dialog id="cancella" aria-labelledby="tc"><form id="modulo-cancella"><h2 id="tc"></h2>
+  <p>Si cancellano per sempre: documenti e foto, dati letti, differenze, mail preparata, decisioni e note. La pratica non esce più nei prossimi Excel.</p>
+  <p>Resta solo una riga: numero della pratica, data e ora, chi l’ha cancellata. Serve a dimostrare che è stato fatto.</p>
+  <p><b>Da togliere a mano:</b> i fogli Excel già scaricati, le mail già spedite e le copie di sicurezza.</p>
+  <label>Chi cancella<input id="chi-cancella" required minlength="2" maxlength="80" autocomplete="name"></label>
+  <label class="spunta"><input type="checkbox" id="conferma-cancella" required> Ho capito: non si può tornare indietro</label>
+  <div class="azioni"><button class="no">Cancella per sempre</button><button type="button" id="chiudi-cancella">Annulla</button></div>
+  <p class="avviso" id="avviso-cancella" role="alert" hidden></p></form></dialog>
+<script>
+const $=id=>document.getElementById(id), NOMI={ordine:"Ordine",ddt:"DDT",fattura:"Fattura"};
+const STATI={in_attesa:"in attesa",approvata:"approvata",corretta:"corretta, da approvare",rifiutata:"rifiutata"};
+const TIPI={errore:"Non torna",controllare:"Da controllare",nota:"Per informazione"};
+let P=null, aperta=null;
+// Il testo dei documenti entra sempre come testo, mai come HTML.
+function el(tag,attr={},...figli){const e=document.createElement(tag);
+  for(const[k,v]of Object.entries(attr))k in e?e[k]=v:e.setAttribute(k,v);e.append(...figli);return e}
+const euro=v=>Number(v).toLocaleString("it-IT",{minimumFractionDigits:2,maximumFractionDigits:2,useGrouping:"always"})+" €";
+async function chiama(u,o){let r;try{r=await fetch(u,o)}catch{throw Error("Il programma non risponde: è ancora acceso?")}
+  const d=await r.json().catch(()=>({}));
+  if(!r.ok)throw Error(typeof d.detail==="string"?d.detail:"Dati non accettati: controlla i campi.");return d}
+function errore(id,t){$(id).textContent=t||"";$(id).hidden=!t}
+async function elenco(scelta){const l=await chiama("/api/pratiche");
+  const E={ok:"tutto torna",differenze:"differenze",da_controllare:"da controllare"};
+  $("elenco").replaceChildren(...l.map(p=>el("option",{value:p.id},`${p.nome} · ${E[p.esito]} · ${STATI[p.stato]}`)));
+  if(!l.length){$("pratica").hidden=true;$("elenco").append(el("option",{},"Nessuna pratica: premi Nuova pratica"));return}
+  $("elenco").value=scelta||l[0].id}
+async function mostra(id){P=await chiama("/api/pratiche/"+id);errore("avviso");$("pratica").hidden=false;$("nota").value="";
+  const doc=Object.keys(P.documenti);const prima=P.differenze.flatMap(d=>d.fonti).at(-1);
+  aperta=prima?prima.documento:doc.at(-1);foglio(prima?prima.riga:null);
+  $("motore").textContent="Letto da: "+P.motore+". Confronto e conti: codice, senza modello."+(P.documenti.fattura?.xml?" Fattura elettronica letta dal codice, senza modello.":"");
+  const veri=P.differenze.filter(d=>d.livello!=="nota"),tot=veri.reduce((s,d)=>s+Math.round(Number(d.euro||0)*100),0)/100;
+  $("esito").className="esito "+P.esito;
+  $("esito").replaceChildren(el("b",{},P.esito==="ok"?"Tutto torna":
+    (veri.length===1?"1 punto da vedere":veri.length+" punti da vedere")+(tot?": "+euro(tot):"")),
+    P.esito==="ok"?"Prezzi, quantità e totali corrispondono.":tot?"Somma delle differenze trovate. Prezzi e quantità sono senza IVA.":"Nessun importo calcolabile.");
+  $("voci").replaceChildren(...P.differenze.map(d=>el("div",{className:"voce"},
+    el("div",{className:"tipo "+d.livello},TIPI[d.livello]),
+    el("div",{className:"testa"},el("span",{},d.titolo),el("span",{className:"euro"},d.euro!==null?euro(d.euro):"")),
+    el("p",{},d.spiegazione),
+    ...d.fonti.map(f=>el("button",{className:"fonte",onclick:()=>{aperta=f.documento;foglio(f.riga,true)}},
+      el("b",{},`${NOMI[f.documento]}, riga ${f.riga}: `),f.testo||"")))));
+  $("mail").value=P.mail;$("blocco-mail").hidden=!P.mail;$("niente-mail").hidden=!!P.mail;
+  document.querySelector("[data-azione=correggi]").hidden=!P.mail;
+  $("registro").replaceChildren(...(P.registro.length?P.registro.map(r=>el("li",{},
+    `${new Date(r.quando).toLocaleString("it-IT")}: ${r.chi}, ${STATI[r.prima]} → ${STATI[r.dopo]}${r.nota?" · "+r.nota:""}`))
+    :[el("li",{},"Ancora nessuna decisione.")]))}
+function foglio(riga,vai){const doc=P.documenti;
+  $("schede").replaceChildren(...Object.keys(NOMI).map(t=>el("button",{role:"tab",ariaSelected:String(t===aperta),disabled:!doc[t],
+    onclick:()=>{aperta=t;foglio()}},NOMI[t]+(doc[t]?"":" (manca)"))));
+  const n=doc[aperta].foto||0;
+  $("foto").replaceChildren(...Array.from({length:n},(_,i)=>{const u=`/api/pratiche/${P.id}/foto/${aperta}/${i}`;
+    return el("a",{href:u,target:"_blank"},el("img",{className:"originale",src:u,alt:"Foto del documento, pagina "+(i+1)}))}),
+    ...(n?[el("p",{className:"piccolo"},"Letto da una foto, due volte: qui sotto la trascrizione. Il controllo è più debole che su un PDF con testo: prima di pagare confronta gli importi con la foto.")]:[]));
+  if(doc[aperta].xml)$("foto").append(el("p",{className:"piccolo"},"Fattura elettronica: questi sono i dati letti dall’XML, non il file intero."+(doc[aperta].xml.firmata?" La firma non è stata controllata.":"")));
+  const segni=new Set(P.differenze.flatMap(d=>d.fonti).filter(f=>f.documento===aperta).map(f=>f.riga));
+  $("foglio").replaceChildren(...doc[aperta].testo.trimEnd().split("\n").map((t,i)=>
+    el("div",{className:segni.has(i+1)?"segno":""},el("span",{},i+1),t)));
+  if(vai&&riga)$("foglio").children[riga-1].scrollIntoView({block:"center",inline:"start"})}
+$("elenco").onchange=e=>mostra(e.target.value);
+document.querySelectorAll("[data-azione]").forEach(b=>b.onclick=async()=>{
+  if($("chi").value.trim().length<2){errore("avviso","Scrivi chi decide: va nel registro.");$("chi").focus();return}
+  try{const id=P.id;await chiama(`/api/pratiche/${id}/decisione`,{method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({azione:b.dataset.azione,chi:$("chi").value,nota:$("nota").value,mail:$("mail").value})});
+    await elenco(id);await mostra(id)}catch(e){errore("avviso",e.message)}});
+async function cancellate(){const l=await chiama("/api/cancellate"),{mesi}=await chiama("/api/conservazione");
+  $("conservazione").textContent=mesi?`Cancellazione automatica accesa: ogni pratica, decisa o no, sparisce ${mesi===1?"un mese":mesi+" mesi"} dopo il caricamento.`:"Cancellazione automatica spenta: le pratiche restano finché qualcuno non le cancella.";
+  $("blocco-cancellate").hidden=!l.length;
+  $("cancellate").replaceChildren(...l.map(r=>el("li",{},`Pratica n. ${r.pratica}: cancellata il ${new Date(r.quando).toLocaleString("it-IT")}, ${r.chi} (${r.motivo})`)))}
+$("apri-cancella").onclick=()=>{$("modulo-cancella").reset();errore("avviso-cancella");$("tc").textContent=`Cancellare la pratica n. ${P.id}, “${P.nome}”?`;$("cancella").showModal()};
+$("chiudi-cancella").onclick=()=>$("cancella").close();
+$("modulo-cancella").onsubmit=async e=>{e.preventDefault();
+  try{await chiama(`/api/pratiche/${P.id}/cancella`,{method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({chi:$("chi-cancella").value,conferma:$("conferma-cancella").checked})});
+    $("cancella").close();await elenco();await cancellate();if(+$("elenco").value)await mostra($("elenco").value)}catch(x){errore("avviso-cancella",x.message)}};
+$("ingressi").append(...Object.entries(NOMI).map(([t,n])=>el("label",{},n,
+  el("textarea",{name:t+"-testo",rows:3,placeholder:"Incolla qui il testo"}),el("input",{type:"file",name:t,accept:".pdf,.txt,.jpg,.jpeg,.png"+(t==="fattura"?",.xml,.p7m":"")}))));
+$("scarica").onclick=async()=>{try{const r=await fetch("/api/approvate.xlsx");
+  if(!r.ok)throw Error((await r.json()).detail);
+  const a=el("a",{href:URL.createObjectURL(await r.blob()),download:"righe-approvate.xlsx"});a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}catch(e){alert(e.message)}};
+$("apri-nuova").onclick=()=>{errore("avviso-nuova");$("nuova").showModal()};$("chiudi").onclick=()=>$("nuova").close();
+$("modulo").onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target),d=new FormData();d.append("nome",f.get("nome"));
+  for(const t in NOMI){const file=f.get(t),testo=f.get(t+"-testo").trim();
+    if(file.size)d.append(t,file);else if(testo)d.append(t,new Blob([testo]),t+".txt")}
+  $("controlla").disabled=true;$("controlla").textContent="Sto leggendo…";errore("avviso-nuova");
+  try{const p=await chiama("/api/pratiche/file",{method:"POST",body:d});$("nuova").close();e.target.reset();await elenco(p.id);await mostra(p.id)}
+  catch(x){errore("avviso-nuova",x.message)}finally{$("controlla").disabled=false;$("controlla").textContent="Leggi e confronta"}};
+cancellate().catch(()=>{});elenco().then(()=>{if(+$("elenco").value)return mostra($("elenco").value)}).catch(e=>alert(e.message));
+</script>
+</body></html>

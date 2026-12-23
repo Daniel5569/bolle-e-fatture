@@ -1,0 +1,12 @@
+{
+ "foto": "pag-35.jpg",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:18:44+01:00",
+ "trascrizione": "BREZZALTA 125 CRINALE\nCATALOGO RICAMBI ED. 1988\nCarburatore e aspirazione\nN. codice | Denominazione | Misure | Anno\n23.0475 | Carburatore completo | Ø 24 mm | 1984\n23.0485 | Carburatore completo | Ø 26 mm | 1981\n23.0487 | Getto massimo | 105 | 1981\n23.0489 | Getto massimo | 108 | 1982\n23.0492 | Getto minimo | 45 | 1985-88\n23.0495 | Spillo conico | Ø 2,5 E10 | 1984-87\n23.0498 | Valvola gas | taglio 40 | 1987\n23.0500 | Galleggiante | [?] | 1986-88\n23.0500/B | Guarnizione vaschetta | sp. 1,0 mm | 1986-87\n23.0510 | Collettore aspirazione | Ø 28x55 | 1985-86\n23.0520 | Fascetta collettore | 32-50 mm | 1984-87\n23.0520/B | Filtro aria in spugna | 180x90x25 | —\n23.0522 | Lamella aspirazione | sp. 0,35 mm | 1981-83\n— 35 —",
+ "grezzo": "```json\n{\"pagina\": \"35\", \"articoli\": [{\"codice\": \"23.0475\", \"nome\": \"Carburatore completo\", \"misure\": \"Ø 24 mm\", \"anno\": \"1984\"}, {\"codice\": \"23.0485\", \"nome\": \"Carburatore completo\", \"misure\": \"Ø 26 mm\", \"anno\": \"1981\"}, {\"codice\": \"23.0487\", \"nome\": \"Getto massimo\", \"misure\": \"105\", \"anno\": \"1981\"}, {\"codice\": \"23.0489\", \"nome\": \"Getto massimo\", \"misure\": \"108\", \"anno\": \"1982\"}, {\"codice\": \"23.0492\", \"nome\": \"Getto minimo\", \"misure\": \"45\", \"anno\": \"1985-88\"}, {\"codice\": \"23.0495\", \"nome\": \"Spillo conico\", \"misure\": \"Ø 2,5 E10\", \"anno\": \"1984-87\"}, {\"codice\": \"23.0498\", \"nome\": \"Valvola gas\", \"misure\": \"taglio 40\", \"anno\": \"1987\"}, {\"codice\": \"23.0500\", \"nome\": \"Galleggiante\", \"misure\": null, \"anno\": \"1986-88\"}, {\"codice\": \"23.0500/B\", \"nome\": \"Guarnizione vaschetta\", \"misure\": \"sp. 1,0 mm\", \"anno\": \"1986-87\"}, {\"codice\": \"23.0510\", \"nome\": \"Collettore aspirazione\", \"misure\": \"Ø 28x55\", \"anno\": \"1985-86\"}, {\"codice\": \"23.0520\", \"nome\": \"Fascetta collettore\", \"misure\": \"32-50 mm\", \"anno\": \"1984-87\"}, {\"codice\": \"23.0520/B\", \"nome\": \"Filtro aria in spugna\", \"misure\": \"180x90x25\", \"anno\": \"—\"}, {\"codice\": \"23.0522\", \"nome\": \"Lamella aspirazione\", \"misure\": \"sp. 0,35 mm\", \"anno\": \"1981-83\"}]}\n```",
+ "errore": null,
+ "secondi": 8.09,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

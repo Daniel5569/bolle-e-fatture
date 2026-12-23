@@ -1,0 +1,13 @@
+OFFICINE BELLANDI SRL
+Ufficio acquisti
+
+Ordine a fornitore n. 2026/OF/0771                    Borgo Finto, 14.12.2026
+
+Fornitore: Bulloneria Serchio Srl
+           Zona industriale, lotto 4
+
+Pos  Cod.art.   Descrizione                 Q.ta'   Prezzo cad.
+10   BLZ-1260   Bullone zincato 12x60       240     0,35
+20   BRG-M16    Barra filettata M16 1 m     30      5,00
+
+Resa franco nostro magazzino. IVA 22% esclusa.

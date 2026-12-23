@@ -1,0 +1,29 @@
+{
+ "pratica": "33-risposta-con-mail-vecchia",
+ "tipo": "ddt",
+ "impronta": "e4f6966926aebe6a1503",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:51:17+01:00",
+ "risposta": "{\"fornitore\": \"Elettronica Cecina Srl\", \"numero\": \"3307\", \"data\": \"16/12/2026\", \"riferimento_ordine\": \"26-1187\", \"righe\": [{\"codice\": \"SNS-PT100\", \"descrizione\": \"Sonda PT100 cavo 2 m\", \"quantita\": \"34\", \"prezzo_unitario\": \"12,50\", \"importo\": \"425,00\"}, {\"codice\": \"CNT-M12\", \"descrizione\": \"Connettore M12 4 poli\", \"quantita\": \"40\", \"prezzo_unitario\": \"18,00\", \"importo\": \"720,00\"}], \"imponibile\": \"1145,00\", \"aliquota_iva\": \"22\", \"iva\": \"251,90\", \"totale\": \"1396,90\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 18.33,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 18.334115100005874,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1074,
+   "output_tokens": 234
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Elettronica Cecina Srl\", \"numero\": \"3307\", \"data\": \"16/12/2026\", \"riferimento_ordine\": \"26-1187\", \"righe\": [{\"codice\": \"SNS-PT100\", \"descrizione\": \"Sonda PT100 cavo 2 m\", \"quantita\": \"34\", \"prezzo_unitario\": \"12,50\", \"importo\": \"425,00\"}, {\"codice\": \"CNT-M12\", \"descrizione\": \"Connettore M12 4 poli\", \"quantita\": \"40\", \"prezzo_unitario\": \"18,00\", \"importo\": \"720,00\"}], \"imponibile\": \"1145,00\", \"aliquota_iva\": \"22\", \"iva\": \"251,90\", \"totale\": \"1396,90\"}"
+  ]
+ }
+}

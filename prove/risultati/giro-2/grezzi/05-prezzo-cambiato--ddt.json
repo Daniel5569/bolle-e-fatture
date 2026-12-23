@@ -1,0 +1,50 @@
+{
+ "pratica": "05-prezzo-cambiato",
+ "tipo": "ddt",
+ "impronta": "15cf2c1613d8ed93d04a",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T16:50:07+01:00",
+ "risposta": "```json\n{\n  \"fornitore\": \"Elettroforniture Lario Srl\",\n  \"numero\": \"778\",\n  \"data\": \"10/12/2026\",\n  \"riferimento_ordine\": \"OA-2026/112\",\n  \"righe\": [\n    {\n      \"codice\": \"IN-MT16\",\n      \"descrizione\": \"Interruttore magnetotermico 16 A\",\n      \"quantita\": \"30\",\n      \"prezzo_unitario\": null,\n      \"importo\": null\n    },\n    {\n      \"codice\": \"CV-3G25\",\n      \"descrizione\": \"Cavo 3G2,5 matassa 100 m\",\n      \"quantita\": \"8\",\n      \"prezzo_unitario\": null,\n      \"importo\": null\n    }\n  ],\n  \"imponibile\": null,\n  \"aliquota_iva\": null,\n  \"iva\": null,\n  \"totale\": null\n}\n```",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 3.43,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1128,
+   "cache_read_input_tokens": 1374,
+   "output_tokens": 493,
+   "output_tokens_details": {
+    "thinking_tokens": 213
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1128,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 493,
+     "cache_read_input_tokens": 1374,
+     "cache_creation_input_tokens": 1128,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1128
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

@@ -1,0 +1,12 @@
+METALLI GARFAGNANA SPA
+Fattura n. 12-0551
+Data 16 dicembre 2026
+Spett. Officine Bellandi Srl
+Ordine cliente 448-26 - DDT 12-0098
+
+LAM-S235-3   lamiera S235 sp. 3 mm    KG    1.250,5    1,185     1.481,84
+TON-C45-40   tondo C45 diam. 40       KG      312,0    1,640       511,68
+
+                                         Imponibile    1.993,52
+                                         IVA 22%         438,57
+                                         Totale        2.432,09

@@ -1,0 +1,14 @@
+{
+ "pratica": "45-con-piega",
+ "tipo": "fattura",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:14:34+01:00",
+ "grezzo": "```json\n{\n  \"fornitore\": \"Idraulica Fontanile Srl\",\n  \"numero\": \"1571/A\",\n  \"data\": \"05/12/2026\",\n  \"riferimento_ordine\": \"1290/2026\",\n  \"righe\": [\n    {\n      \"codice\": \"TUB-PVC110\",\n      \"descrizione\": \"Tubo PVC diametro 110 2 m\",\n      \"quantita\": \"25\",\n      \"prezzo_unitario\": \"9,45\",\n      \"importo\": \"236,25\"\n    },\n    {\n      \"codice\": \"GOM-110-45\",\n      \"descrizione\": \"Gomito 110 45 gradi\",\n      \"quantita\": \"40\",\n      \"prezzo_unitario\": \"2,60\",\n      \"importo\": \"104,00\"\n    },\n    {\n      \"codice\": \"CLL-PVC1K\",\n      \"descrizione\": \"Colla PVC 1 kg\",\n      \"quantita\": \"6\",\n      \"prezzo_unitario\": \"14,20\",\n      \"importo\": \"85,20\"\n    },\n    {\n      \"codice\": \"GRN-110\",\n      \"descrizione\": \"Guarnizione 110\",\n      \"quantita\": \"80\",\n      \"prezzo_unitario\": \"0,85\",\n      \"importo\": \"68,00\"\n    }\n  ],\n  \"imponibile\": \"493,45\",\n  \"aliquota_iva\": \"22\",\n  \"iva\": \"108,56\",\n  \"totale\": \"602,01\"\n}\n```",
+ "trascrizione": "Idraulica Fontanile Srl\nVia dei Campi 7, 00000 Borgo Finto (RM)\nSpett.le\nOfficine Bellandi Srl\nFattura n. 1571/A\nData: 05/12/2026\nVostro ordine n. 1290/2026\nCodice | Descrizione | Q.tà | Prezzo | Importo\nTUB-PVC110 | Tubo PVC diametro 110 2 m | 25 | 9,45 | 236,25\nGOM-110-45 | Gomito 110 45 gradi | 40 | 2,60 | 104,00\nCLL-PVC1K | Colla PVC 1 kg | 6 | 14,20 | 85,20\nGRN-110 | Guarnizione 110 | 80 | 0,85 | 68,00\nImponibile | 493,45\nIVA 22% | 108,56\nTotale fattura | € 602,01",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 6.83,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

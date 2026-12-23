@@ -1,0 +1,29 @@
+{
+ "pratica": "26-tutto-in-una-frase",
+ "tipo": "ddt",
+ "impronta": "ad3fcf937949f771bf47",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:48:35+01:00",
+ "risposta": "{\"fornitore\": \"Pneumatica Valdarno Srl\", \"numero\": \"0713\", \"data\": \"21/12/2026\", \"riferimento_ordine\": \"1206\", \"righe\": [{\"codice\": \"CIL-32-100\", \"descrizione\": \"cilindro 32x100\", \"quantita\": \"15\", \"prezzo_unitario\": \"15\", \"importo\": \"15\"}, {\"codice\": \"GF-14\", \"descrizione\": \"gruppo filtro 1/4\", \"quantita\": \"2\", \"prezzo_unitario\": \"2\", \"importo\": \"2\"}], \"imponibile\": \"17\", \"aliquota_iva\": \"22\", \"iva\": \"3,74\", \"totale\": \"20,74\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 16.73,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 16.725801999986288,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1064,
+   "output_tokens": 206
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Pneumatica Valdarno Srl\", \"numero\": \"0713\", \"data\": \"21/12/2026\", \"riferimento_ordine\": \"1206\", \"righe\": [{\"codice\": \"CIL-32-100\", \"descrizione\": \"cilindro 32x100\", \"quantita\": \"15\", \"prezzo_unitario\": \"15\", \"importo\": \"15\"}, {\"codice\": \"GF-14\", \"descrizione\": \"gruppo filtro 1/4\", \"quantita\": \"2\", \"prezzo_unitario\": \"2\", \"importo\": \"2\"}], \"imponibile\": \"17\", \"aliquota_iva\": \"22\", \"iva\": \"3,74\", \"totale\": \"20,74\"}"
+  ]
+ }
+}

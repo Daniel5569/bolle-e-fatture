@@ -1,0 +1,29 @@
+{
+ "pratica": "33-risposta-con-mail-vecchia",
+ "tipo": "ordine",
+ "impronta": "f38e65d559c79d89c965",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:51:54+01:00",
+ "risposta": "{\"fornitore\": \"Elettronica Cecina Srl\", \"numero\": \"26-1187\", \"data\": \"11/12/2026\", \"riferimento_ordine\": \"7731\", \"righe\": [{\"codice\": \"SNS-PT100\", \"descrizione\": \"sonda PT100\", \"quantita\": \"40\", \"prezzo_unitario\": \"9,50\", \"importo\": \"380,00\"}, {\"codice\": \"CNT-M12\", \"descrizione\": \"connettore M12\", \"quantita\": \"40\", \"prezzo_unitario\": \"3,75\", \"importo\": \"150,00\"}], \"imponibile\": \"530,00\", \"aliquota_iva\": \"22\", \"iva\": \"116,60\", \"totale\": \"646,60\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 18.68,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 18.679905899989535,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1263,
+   "output_tokens": 221
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Elettronica Cecina Srl\", \"numero\": \"26-1187\", \"data\": \"11/12/2026\", \"riferimento_ordine\": \"7731\", \"righe\": [{\"codice\": \"SNS-PT100\", \"descrizione\": \"sonda PT100\", \"quantita\": \"40\", \"prezzo_unitario\": \"9,50\", \"importo\": \"380,00\"}, {\"codice\": \"CNT-M12\", \"descrizione\": \"connettore M12\", \"quantita\": \"40\", \"prezzo_unitario\": \"3,75\", \"importo\": \"150,00\"}], \"imponibile\": \"530,00\", \"aliquota_iva\": \"22\", \"iva\": \"116,60\", \"totale\": \"646,60\"}"
+  ]
+ }
+}

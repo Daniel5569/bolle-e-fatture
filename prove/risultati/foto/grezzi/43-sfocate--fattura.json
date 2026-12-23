@@ -1,0 +1,14 @@
+{
+ "pratica": "43-sfocate",
+ "tipo": "fattura",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:14:26+01:00",
+ "grezzo": "```json\n{\"fornitore\": \"Elettroforniture Pieve Srl\", \"numero\": \"FT-2968\", \"data\": \"14/12/2026\", \"riferimento_ordine\": \"OF/1183\", \"righe\": [{\"codice\": \"LMP-E27-9\", \"descrizione\": \"Lampadina LED E27 9 W\", \"quantita\": \"60\", \"prezzo_unitario\": \"1,95\", \"importo\": \"117,00\"}, {\"codice\": \"PLF-60N\", \"descrizione\": \"Plafoniera 60 cm neutra\", \"quantita\": \"12\", \"prezzo_unitario\": \"23,40\", \"importo\": \"280,80\"}, {\"codice\": \"CVO-3G15\", \"descrizione\": \"Cavo 3G1,5 matassa 100 m\", \"quantita\": \"5\", \"prezzo_unitario\": \"48,75\", \"importo\": \"243,75\"}, {\"codice\": \"SCT-503\", \"descrizione\": \"Scatola incasso 503\", \"quantita\": \"120\", \"prezzo_unitario\": \"0,38\", \"importo\": \"45,60\"}], \"imponibile\": \"687,15\", \"aliquota_iva\": \"22\", \"iva\": \"151,17\", \"totale\": \"838,32\"}\n```",
+ "trascrizione": "Elettroforniture Pieve Srl\nVia dei Campi 7, 00000 Borgo Finto (RM)\nSpett.le\nOfficine Bellandi Srl\nFattura n. FT-2968\nData: 14/12/2026\nVostro ordine n. OF/1183\nCodice | Descrizione | Q.tà | Prezzo | Importo\nLMP-E27-9 | Lampadina LED E27 9 W | 60 | 1,95 | 117,00\nPLF-60N | Plafoniera 60 cm neutra | 12 | 23,40 | 280,80\nCVO-3G15 | Cavo 3G1,5 matassa 100 m | 5 | 48,75 | 243,75\nSCT-503 | Scatola incasso 503 | 120 | 0,38 | 45,60\nImponibile | 687,15\nIVA 22% | 151,17\nTotale fattura | € 838,32",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 5.42,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

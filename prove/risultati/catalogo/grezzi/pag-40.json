@@ -1,0 +1,12 @@
+{
+ "foto": "pag-40.jpg",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:18:51+01:00",
+ "trascrizione": "BREZZALTA 125 CRINALE\nCATALOGO RICAMBI ED. 1988\nCarrozzeria e minuteria\nN. codice | Denominazione | Misure\nModelli 1981\n52.0684 | Serbatoio | 9,5 litri\n52.0687 | Tappo serbatoio | Ø 60 mm\n52.0690 | Rubinetto benzina | M14x1\n52.0690/B | Sella biposto | L 640 mm\nModelli 1984\n52.0693 | Parafango anteriore | L 720 mm\n52.0696 | Fianchetto destro | 310x240\n52.0699 | Fianchetto sinistro | 310x240\n52.0699/B | Specchio retrovisore | M8x1,25\nModelli 1986-88\n52.0700 | Vite fissaggio fianchetto | M6x16\n52.0700/B | Gommino antivibrante | Ø 18x10\n52.0700/C | Serie viti carter | M6 14 pezzi\n52.0700/D | Decalcomania serbatoio | 280x65\n— 40 —",
+ "grezzo": "{\"pagina\": \"40\", \"articoli\": [{\"codice\": \"52.0684\", \"nome\": \"Serbatoio\", \"misure\": \"9,5 litri\", \"anno\": \"1981\"}, {\"codice\": \"52.0687\", \"nome\": \"Tappo serbatoio\", \"misure\": \"Ø 60 mm\", \"anno\": \"1981\"}, {\"codice\": \"52.0690\", \"nome\": \"Rubinetto benzina\", \"misure\": \"M14x1\", \"anno\": \"1981\"}, {\"codice\": \"52.0690/B\", \"nome\": \"Sella biposto\", \"misure\": \"L 640 mm\", \"anno\": \"1981\"}, {\"codice\": \"52.0693\", \"nome\": \"Parafango anteriore\", \"misure\": \"L 720 mm\", \"anno\": \"1984\"}, {\"codice\": \"52.0696\", \"nome\": \"Fianchetto destro\", \"misure\": \"310x240\", \"anno\": \"1984\"}, {\"codice\": \"52.0699\", \"nome\": \"Fianchetto sinistro\", \"misure\": \"310x240\", \"anno\": \"1984\"}, {\"codice\": \"52.0699/B\", \"nome\": \"Specchio retrovisore\", \"misure\": \"M8x1,25\", \"anno\": \"1984\"}, {\"codice\": \"52.0700\", \"nome\": \"Vite fissaggio fianchetto\", \"misure\": \"M6x16\", \"anno\": \"1986-88\"}, {\"codice\": \"52.0700/B\", \"nome\": \"Gommino antivibrante\", \"misure\": \"Ø 18x10\", \"anno\": \"1986-88\"}, {\"codice\": \"52.0700/C\", \"nome\": \"Serie viti carter\", \"misure\": \"M6 14 pezzi\", \"anno\": \"1986-88\"}, {\"codice\": \"52.0700/D\", \"nome\": \"Decalcomania serbatoio\", \"misure\": \"280x65\", \"anno\": \"1986-88\"}]}",
+ "errore": null,
+ "secondi": 3.79,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

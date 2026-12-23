@@ -1,0 +1,50 @@
+{
+ "pratica": "09-codice-scritto-male",
+ "tipo": "ddt",
+ "impronta": "dd3f65e2b7f04696c738",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T16:50:27+01:00",
+ "risposta": "{\"fornitore\": \"Cuscinetti Meridiana Srl\", \"numero\": \"1450\", \"data\": \"15/12/2026\", \"riferimento_ordine\": \"OA-2026/124\", \"righe\": [{\"codice\": \"CU-6204-2RS\", \"descrizione\": \"Cuscinetto a sfere 20x47x14\", \"quantita\": \"50\", \"prezzo_unitario\": null, \"importo\": null}, {\"codice\": \"CU-6305-ZZ\", \"descrizione\": \"Cuscinetto a sfere 25x62x17\", \"quantita\": \"30\", \"prezzo_unitario\": null, \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": null, \"iva\": null, \"totale\": null}",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 3.33,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1122,
+   "cache_read_input_tokens": 1374,
+   "output_tokens": 491,
+   "output_tokens_details": {
+    "thinking_tokens": 254
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1122,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 491,
+     "cache_read_input_tokens": 1374,
+     "cache_creation_input_tokens": 1122,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1122
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

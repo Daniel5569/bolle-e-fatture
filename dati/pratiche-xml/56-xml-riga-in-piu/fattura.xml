@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<FatturaElettronicaHeader>
+<DatiTrasmissione><IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>00000000000</IdCodice></IdTrasmittente><ProgressivoInvio>00001</ProgressivoInvio><FormatoTrasmissione>FPR12</FormatoTrasmissione><CodiceDestinatario>0000000</CodiceDestinatario></DatiTrasmissione>
+<CedentePrestatore><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>00000000000</IdCodice></IdFiscaleIVA><Anagrafica><Denominazione>Detergenti Aurelia Sas</Denominazione></Anagrafica><RegimeFiscale>RF01</RegimeFiscale></DatiAnagrafici><Sede><Indirizzo>Via dei Campi 7</Indirizzo><CAP>00000</CAP><Comune>Borgo Finto</Comune><Provincia>RM</Provincia><Nazione>IT</Nazione></Sede></CedentePrestatore>
+<CessionarioCommittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>00000000000</IdCodice></IdFiscaleIVA><Anagrafica><Denominazione>Officine Bellandi Srl</Denominazione></Anagrafica></DatiAnagrafici><Sede><Indirizzo>Via della Prova 12</Indirizzo><CAP>00000</CAP><Comune>Borgo Finto</Comune><Provincia>RM</Provincia><Nazione>IT</Nazione></Sede></CessionarioCommittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody>
+<DatiGenerali>
+<DatiGeneraliDocumento><TipoDocumento>TD24</TipoDocumento><Divisa>EUR</Divisa><Data>2026-12-16</Data><Numero>661</Numero><ImportoTotaleDocumento>485.80</ImportoTotaleDocumento></DatiGeneraliDocumento>
+<DatiOrdineAcquisto><IdDocumento>OA-2026/118</IdDocumento></DatiOrdineAcquisto>
+<DatiDDT><NumeroDDT>0912</NumeroDDT><DataDDT>2026-12-14</DataDDT></DatiDDT>
+</DatiGenerali>
+<DatiBeniServizi>
+<DettaglioLinee><NumeroLinea>1</NumeroLinea><Descrizione>Vostro ordine OA-2026/118, nostra consegna 0912</Descrizione><PrezzoUnitario>0.00</PrezzoUnitario><PrezzoTotale>0.00</PrezzoTotale><AliquotaIVA>22.00</AliquotaIVA></DettaglioLinee>
+<DettaglioLinee><NumeroLinea>2</NumeroLinea><CodiceArticolo><CodiceTipo>Fornitore</CodiceTipo><CodiceValore>DP-5L</CodiceValore></CodiceArticolo><Descrizione>Detergente pavimenti 5 L</Descrizione><Quantita>20.00</Quantita><UnitaMisura>PZ</UnitaMisura><PrezzoUnitario>9.80</PrezzoUnitario><PrezzoTotale>196.00</PrezzoTotale><AliquotaIVA>22.00</AliquotaIVA></DettaglioLinee>
+<DettaglioLinee><NumeroLinea>3</NumeroLinea><CodiceArticolo><CodiceTipo>Fornitore</CodiceTipo><CodiceValore>CM-800</CodiceValore></CodiceArticolo><Descrizione>Carta mani 800 strappi</Descrizione><Quantita>36.00</Quantita><UnitaMisura>PZ</UnitaMisura><PrezzoUnitario>3.20</PrezzoUnitario><PrezzoTotale>115.20</PrezzoTotale><AliquotaIVA>22.00</AliquotaIVA></DettaglioLinee>
+<DettaglioLinee><NumeroLinea>4</NumeroLinea><CodiceArticolo><CodiceTipo>Fornitore</CodiceTipo><CodiceValore>DS-SAP</CodiceValore></CodiceArticolo><Descrizione>Dispenser sapone a muro</Descrizione><Quantita>6.00</Quantita><UnitaMisura>PZ</UnitaMisura><PrezzoUnitario>14.50</PrezzoUnitario><PrezzoTotale>87.00</PrezzoTotale><AliquotaIVA>22.00</AliquotaIVA></DettaglioLinee>
+<DatiRiepilogo><AliquotaIVA>22.00</AliquotaIVA><ImponibileImporto>398.20</ImponibileImporto><Imposta>87.60</Imposta><EsigibilitaIVA>I</EsigibilitaIVA></DatiRiepilogo>
+</DatiBeniServizi>
+</FatturaElettronicaBody>
+</p:FatturaElettronica>

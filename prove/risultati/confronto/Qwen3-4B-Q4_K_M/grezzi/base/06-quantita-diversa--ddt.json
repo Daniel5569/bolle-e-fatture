@@ -1,0 +1,29 @@
+{
+ "pratica": "06-quantita-diversa",
+ "tipo": "ddt",
+ "impronta": "481a3e6094669ea897f6",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:37:18+01:00",
+ "risposta": "{\"fornitore\": \"Imballaggi Pontino Srl\", \"numero\": \"2026/3391\", \"data\": \"11/12/2026\", \"riferimento_ordine\": \"OA-2026/115\", \"righe\": [{\"codice\": \"SC-403030\", \"descrizione\": \"Scatola cartone 40x30x30\", \"quantita\": \"350\", \"prezzo_unitario\": \"PZ\", \"importo\": \"PZ\"}, {\"codice\": \"NA-50T\", \"descrizione\": \"Nastro adesivo trasparente 50 mm\", \"quantita\": \"72\", \"prezzo_unitario\": \"PZ\", \"importo\": \"PZ\"}], \"imponibile\": \"Bancali 2\", \"aliquota_iva\": \"Peso kg 210\", \"iva\": \"Bancali 2\", \"totale\": \"Peso kg 210\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 19.12,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 19.124915799999144,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1186,
+   "output_tokens": 237
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Imballaggi Pontino Srl\", \"numero\": \"2026/3391\", \"data\": \"11/12/2026\", \"riferimento_ordine\": \"OA-2026/115\", \"righe\": [{\"codice\": \"SC-403030\", \"descrizione\": \"Scatola cartone 40x30x30\", \"quantita\": \"350\", \"prezzo_unitario\": \"PZ\", \"importo\": \"PZ\"}, {\"codice\": \"NA-50T\", \"descrizione\": \"Nastro adesivo trasparente 50 mm\", \"quantita\": \"72\", \"prezzo_unitario\": \"PZ\", \"importo\": \"PZ\"}], \"imponibile\": \"Bancali 2\", \"aliquota_iva\": \"Peso kg 210\", \"iva\": \"Bancali 2\", \"totale\": \"Peso kg 210\"}"
+  ]
+ }
+}

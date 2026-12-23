@@ -1,0 +1,29 @@
+{
+ "pratica": "03-ordine-via-email",
+ "tipo": "ordine",
+ "impronta": "e3a4d44e1ce6ad3d8866",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:34:58+01:00",
+ "risposta": "{\"fornitore\": \"Carta & Ufficio Tevere Srl\", \"numero\": null, \"data\": \"4 dicembre 2026\", \"riferimento_ordine\": \"OA-2026/109\", \"righe\": [{\"codice\": \"A4-80\", \"descrizione\": \"Carta A4 80 g, risma\", \"quantita\": \"60\", \"prezzo_unitario\": \"4,10\", \"importo\": \"246,00\"}, {\"codice\": \"TN-1550\", \"descrizione\": \"Toner nero compatibile 1550\", \"quantita\": \"4\", \"prezzo_unitario\": \"38,90\", \"importo\": \"155,60\"}, {\"codice\": \"RC-DL\", \"descrizione\": \"Raccoglitore dorso largo\", \"quantita\": \"24\", \"prezzo_unitario\": \"2,75\", \"importo\": \"66,00\"}], \"imponibile\": \"467,60\", \"aliquota_iva\": \"22\", \"iva\": \"102,87\", \"totale\": \"570,47\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 22.24,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 22.23894680000376,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1263,
+   "output_tokens": 286
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Carta & Ufficio Tevere Srl\", \"numero\": null, \"data\": \"4 dicembre 2026\", \"riferimento_ordine\": \"OA-2026/109\", \"righe\": [{\"codice\": \"A4-80\", \"descrizione\": \"Carta A4 80 g, risma\", \"quantita\": \"60\", \"prezzo_unitario\": \"4,10\", \"importo\": \"246,00\"}, {\"codice\": \"TN-1550\", \"descrizione\": \"Toner nero compatibile 1550\", \"quantita\": \"4\", \"prezzo_unitario\": \"38,90\", \"importo\": \"155,60\"}, {\"codice\": \"RC-DL\", \"descrizione\": \"Raccoglitore dorso largo\", \"quantita\": \"24\", \"prezzo_unitario\": \"2,75\", \"importo\": \"66,00\"}], \"imponibile\": \"467,60\", \"aliquota_iva\": \"22\", \"iva\": \"102,87\", \"totale\": \"570,47\"}"
+  ]
+ }
+}

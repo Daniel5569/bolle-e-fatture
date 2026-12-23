@@ -1,0 +1,16 @@
+Da: acquisti@bellandi.example
+A: vendite@fornitore.example
+Data: 4 dicembre 2026
+Oggetto: Ordine OA-2026/109
+
+Buongiorno Carta & Ufficio Tevere Srl,
+vi confermiamo l'ordine:
+
+- 60 pezzi di Carta A4 80 g, risma (cod. A4-80) a 4,10 euro l'uno
+- 4 pezzi di Toner nero compatibile 1550 (cod. TN-1550) a 38,90 euro l'uno
+- 24 pezzi di Raccoglitore dorso largo (cod. RC-DL) a 2,75 euro l'uno
+
+Il toner ci serve prima del 15 dicembre, chiamate il 06 0000000 per lo scarico.
+Grazie,
+Ufficio acquisti
+Officine Bellandi Srl

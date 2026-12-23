@@ -1,0 +1,29 @@
+{
+ "pratica": "02-consegna-parziale",
+ "tipo": "fattura",
+ "impronta": "6b9e89573b0830b7f3ce",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:33:35+01:00",
+ "risposta": "{\"fornitore\": \"Idraulica Sorgente Snc\", \"numero\": \"318/B\", \"data\": \"10/12/2026\", \"riferimento_ordine\": \"OA-2026/104\", \"righe\": [{\"codice\": \"TB-22R\", \"descrizione\": \"Tubo rame 22 mm barra 5 m\", \"quantita\": \"25\", \"prezzo_unitario\": \"31,50\", \"importo\": \"787,50\"}, {\"codice\": \"RC-22\", \"descrizione\": \"Raccordo a pressare 22 mm\", \"quantita\": \"120\", \"prezzo_unitario\": \"2,35\", \"importo\": \"282,00\"}], \"imponibile\": \"1.069,50\", \"aliquota_iva\": \"22\", \"iva\": \"235,29\", \"totale\": \"1.304,79\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 19.37,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 19.368725399996038,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1204,
+   "output_tokens": 240
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Idraulica Sorgente Snc\", \"numero\": \"318/B\", \"data\": \"10/12/2026\", \"riferimento_ordine\": \"OA-2026/104\", \"righe\": [{\"codice\": \"TB-22R\", \"descrizione\": \"Tubo rame 22 mm barra 5 m\", \"quantita\": \"25\", \"prezzo_unitario\": \"31,50\", \"importo\": \"787,50\"}, {\"codice\": \"RC-22\", \"descrizione\": \"Raccordo a pressare 22 mm\", \"quantita\": \"120\", \"prezzo_unitario\": \"2,35\", \"importo\": \"282,00\"}], \"imponibile\": \"1.069,50\", \"aliquota_iva\": \"22\", \"iva\": \"235,29\", \"totale\": \"1.304,79\"}"
+  ]
+ }
+}

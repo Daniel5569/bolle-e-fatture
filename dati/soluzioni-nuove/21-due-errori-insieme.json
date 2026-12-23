@@ -1,0 +1,94 @@
+{
+ "errori": [
+  {
+   "tipo": "prezzo",
+   "documento": "fattura",
+   "euro": "12.00"
+  },
+  {
+   "tipo": "quantita",
+   "documento": "fattura",
+   "euro": "30.00"
+  }
+ ],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Bulloneria Serchio Srl",
+   "numero": "2026/OF/0771",
+   "data": "14.12.2026",
+   "riferimento_ordine": null,
+   "imponibile": null,
+   "aliquota_iva": "22",
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "BLZ-1260",
+     "descrizione": "Bullone zincato 12x60",
+     "quantita": "240",
+     "prezzo_unitario": "0,35",
+     "importo": null
+    },
+    {
+     "codice": "BRG-M16",
+     "descrizione": "Barra filettata M16 1 m",
+     "quantita": "30",
+     "prezzo_unitario": "5,00",
+     "importo": null
+    }
+   ]
+  },
+  "ddt": {
+   "fornitore": "Bulloneria Serchio Srl",
+   "numero": "6012",
+   "data": "17.12.2026",
+   "riferimento_ordine": "2026/OF/0771",
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "BLZ-1260",
+     "descrizione": "Bullone zincato 12x60",
+     "quantita": "240",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "BRG-M16",
+     "descrizione": "Barra filettata M16 1 m",
+     "quantita": "24",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ]
+  },
+  "fattura": {
+   "fornitore": "Bulloneria Serchio Srl",
+   "numero": "3318",
+   "data": "18.12.2026",
+   "riferimento_ordine": "2026/OF/0771",
+   "imponibile": "246,00",
+   "aliquota_iva": "22",
+   "iva": "54,12",
+   "totale": "300,12",
+   "righe": [
+    {
+     "codice": "BLZ-1260",
+     "descrizione": "Bullone zincato 12x60",
+     "quantita": "240",
+     "prezzo_unitario": "0,40",
+     "importo": "96,00"
+    },
+    {
+     "codice": "BRG-M16",
+     "descrizione": "Barra filettata M16 1 m",
+     "quantita": "30",
+     "prezzo_unitario": "5,00",
+     "importo": "150,00"
+    }
+   ]
+  }
+ }
+}

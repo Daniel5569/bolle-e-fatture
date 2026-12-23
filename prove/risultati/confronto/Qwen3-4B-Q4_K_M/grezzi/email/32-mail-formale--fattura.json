@@ -1,0 +1,29 @@
+{
+ "pratica": "32-mail-formale",
+ "tipo": "fattura",
+ "impronta": "3e428cd3f0c7de94ad09",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:50:39+01:00",
+ "risposta": "{\"fornitore\": \"Tubi Bientina Spa\", \"numero\": \"2026/4471\", \"data\": \"15/12/2026\", \"riferimento_ordine\": \"OBS/2026/318\", \"righe\": [{\"codice\": \"TZ-100\", \"descrizione\": \"Tubo zincato 1\\\"\", \"quantita\": \"33\", \"prezzo_unitario\": \"15,00\", \"importo\": \"495,00\"}, {\"codice\": \"CV90-1\", \"descrizione\": \"Curva 90 gradi 1\\\"\", \"quantita\": \"18\", \"prezzo_unitario\": \"2,80\", \"importo\": \"50,40\"}], \"imponibile\": \"545,40\", \"aliquota_iva\": \"22\", \"iva\": \"119,99\", \"totale\": \"665,39\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 18.52,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 18.52223889999732,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1144,
+   "output_tokens": 230
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Tubi Bientina Spa\", \"numero\": \"2026/4471\", \"data\": \"15/12/2026\", \"riferimento_ordine\": \"OBS/2026/318\", \"righe\": [{\"codice\": \"TZ-100\", \"descrizione\": \"Tubo zincato 1\\\"\", \"quantita\": \"33\", \"prezzo_unitario\": \"15,00\", \"importo\": \"495,00\"}, {\"codice\": \"CV90-1\", \"descrizione\": \"Curva 90 gradi 1\\\"\", \"quantita\": \"18\", \"prezzo_unitario\": \"2,80\", \"importo\": \"50,40\"}], \"imponibile\": \"545,40\", \"aliquota_iva\": \"22\", \"iva\": \"119,99\", \"totale\": \"665,39\"}"
+  ]
+ }
+}

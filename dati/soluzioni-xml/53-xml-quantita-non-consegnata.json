@@ -1,0 +1,45 @@
+{
+ "segnalazioni": [
+  {
+   "tipo": "quantita",
+   "livello": "errore",
+   "euro": "472.50"
+  }
+ ],
+ "fattura": {
+  "fornitore": "Idraulica Sorgente Snc",
+  "partita_iva": "IT00000000000",
+  "numero": "318/B",
+  "data": "10/12/2026",
+  "riferimento_ordine": "OA-2026/104",
+  "ddt": [
+   "554/26"
+  ],
+  "imponibile": "1542,00",
+  "aliquota_iva": "22",
+  "iva": "339,24",
+  "totale": "1881,24",
+  "righe": [
+   {
+    "codice": "TB-22R",
+    "descrizione": "Tubo rame 22 mm barra 5 m",
+    "quantita": "40",
+    "unita": "PZ",
+    "prezzo_unitario": "31,50",
+    "sconti": null,
+    "importo": "1260,00",
+    "aliquota_iva": "22"
+   },
+   {
+    "codice": "RC-22",
+    "descrizione": "Raccordo a pressare 22 mm",
+    "quantita": "120",
+    "unita": "PZ",
+    "prezzo_unitario": "2,35",
+    "sconti": null,
+    "importo": "282,00",
+    "aliquota_iva": "22"
+   }
+  ]
+ }
+}

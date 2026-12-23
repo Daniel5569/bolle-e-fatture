@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<FatturaElettronicaHeader>
+<DatiTrasmissione><IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>00000000000</IdCodice></IdTrasmittente><ProgressivoInvio>00001</ProgressivoInvio><FormatoTrasmissione>FPR12</FormatoTrasmissione><CodiceDestinatario>0000000</CodiceDestinatario></DatiTrasmissione>
+<CedentePrestatore><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>00000000000</IdCodice></IdFiscaleIVA><Anagrafica><Denominazione>Vernici Colle Oppio Srl</Denominazione></Anagrafica><RegimeFiscale>RF01</RegimeFiscale></DatiAnagrafici><Sede><Indirizzo>Via dei Campi 7</Indirizzo><CAP>00000</CAP><Comune>Borgo Finto</Comune><Provincia>RM</Provincia><Nazione>IT</Nazione></Sede></CedentePrestatore>
+<CessionarioCommittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>00000000000</IdCodice></IdFiscaleIVA><Anagrafica><Denominazione>Officine Bellandi Srl</Denominazione></Anagrafica></DatiAnagrafici><Sede><Indirizzo>Via della Prova 12</Indirizzo><CAP>00000</CAP><Comune>Borgo Finto</Comune><Provincia>RM</Provincia><Nazione>IT</Nazione></Sede></CessionarioCommittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody>
+<DatiGenerali>
+<DatiGeneraliDocumento><TipoDocumento>TD24</TipoDocumento><Divisa>EUR</Divisa><Data>2026-12-16</Data><Numero>FV-1021</Numero><ImportoTotaleDocumento>1212.88</ImportoTotaleDocumento></DatiGeneraliDocumento>
+<DatiOrdineAcquisto><IdDocumento>OA-2026/121</IdDocumento></DatiOrdineAcquisto>
+<DatiDDT><NumeroDDT>DT-448</NumeroDDT><DataDDT>2026-12-14</DataDDT></DatiDDT>
+</DatiGenerali>
+<DatiBeniServizi>
+<DettaglioLinee><NumeroLinea>1</NumeroLinea><CodiceArticolo><CodiceTipo>Fornitore</CodiceTipo><CodiceValore>SM-BI25</CodiceValore></CodiceArticolo><Descrizione>Smalto bianco 2,5 L</Descrizione><Quantita>18.00</Quantita><UnitaMisura>PZ</UnitaMisura><PrezzoUnitario>27.90</PrezzoUnitario><PrezzoTotale>502.20</PrezzoTotale><AliquotaIVA>22.00</AliquotaIVA></DettaglioLinee>
+<DettaglioLinee><NumeroLinea>2</NumeroLinea><CodiceArticolo><CodiceTipo>Fornitore</CodiceTipo><CodiceValore>PR-UNI5</CodiceValore></CodiceArticolo><Descrizione>Primer universale 5 L</Descrizione><Quantita>10.00</Quantita><UnitaMisura>PZ</UnitaMisura><PrezzoUnitario>41.00</PrezzoUnitario><PrezzoTotale>410.00</PrezzoTotale><AliquotaIVA>22.00</AliquotaIVA></DettaglioLinee>
+<DatiRiepilogo><AliquotaIVA>22.00</AliquotaIVA><ImponibileImporto>912.20</ImponibileImporto><Imposta>200.68</Imposta><EsigibilitaIVA>I</EsigibilitaIVA></DatiRiepilogo>
+</DatiBeniServizi>
+</FatturaElettronicaBody>
+</p:FatturaElettronica>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica versione="FPR12" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2">
+<FatturaElettronicaHeader>
+<DatiTrasmissione><IdTrasmittente><IdPaese>IT</IdPaese><IdCodice>00000000000</IdCodice></IdTrasmittente><ProgressivoInvio>00001</ProgressivoInvio><FormatoTrasmissione>FPR12</FormatoTrasmissione><CodiceDestinatario>0000000</CodiceDestinatario></DatiTrasmissione>
+<CedentePrestatore><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>00000000000</IdCodice></IdFiscaleIVA><Anagrafica><Denominazione>Idraulica Sorgente Snc</Denominazione></Anagrafica><RegimeFiscale>RF01</RegimeFiscale></DatiAnagrafici><Sede><Indirizzo>Via dei Campi 7</Indirizzo><CAP>00000</CAP><Comune>Borgo Finto</Comune><Provincia>RM</Provincia><Nazione>IT</Nazione></Sede></CedentePrestatore>
+<CessionarioCommittente><DatiAnagrafici><IdFiscaleIVA><IdPaese>IT</IdPaese><IdCodice>00000000000</IdCodice></IdFiscaleIVA><Anagrafica><Denominazione>Officine Bellandi Srl</Denominazione></Anagrafica></DatiAnagrafici><Sede><Indirizzo>Via della Prova 12</Indirizzo><CAP>00000</CAP><Comune>Borgo Finto</Comune><Provincia>RM</Provincia><Nazione>IT</Nazione></Sede></CessionarioCommittente>
+</FatturaElettronicaHeader>
+<FatturaElettronicaBody>
+<DatiGenerali>
+<DatiGeneraliDocumento><TipoDocumento>TD24</TipoDocumento><Divisa>EUR</Divisa><Data>2026-12-10</Data><Numero>318/B</Numero><ImportoTotaleDocumento>1881.24</ImportoTotaleDocumento></DatiGeneraliDocumento>
+<DatiOrdineAcquisto><IdDocumento>OA-2026/104</IdDocumento></DatiOrdineAcquisto>
+<DatiDDT><NumeroDDT>554/26</NumeroDDT><DataDDT>2026-12-10</DataDDT></DatiDDT>
+</DatiGenerali>
+<DatiBeniServizi>
+<DettaglioLinee><NumeroLinea>1</NumeroLinea><CodiceArticolo><CodiceTipo>Fornitore</CodiceTipo><CodiceValore>TB-22R</CodiceValore></CodiceArticolo><Descrizione>Tubo rame 22 mm barra 5 m</Descrizione><Quantita>40.00</Quantita><UnitaMisura>PZ</UnitaMisura><PrezzoUnitario>31.50</PrezzoUnitario><PrezzoTotale>1260.00</PrezzoTotale><AliquotaIVA>22.00</AliquotaIVA></DettaglioLinee>
+<DettaglioLinee><NumeroLinea>2</NumeroLinea><CodiceArticolo><CodiceTipo>Fornitore</CodiceTipo><CodiceValore>RC-22</CodiceValore></CodiceArticolo><Descrizione>Raccordo a pressare 22 mm</Descrizione><Quantita>120.00</Quantita><UnitaMisura>PZ</UnitaMisura><PrezzoUnitario>2.35</PrezzoUnitario><PrezzoTotale>282.00</PrezzoTotale><AliquotaIVA>22.00</AliquotaIVA></DettaglioLinee>
+<DatiRiepilogo><AliquotaIVA>22.00</AliquotaIVA><ImponibileImporto>1542.00</ImponibileImporto><Imposta>339.24</Imposta><EsigibilitaIVA>I</EsigibilitaIVA></DatiRiepilogo>
+</DatiBeniServizi>
+</FatturaElettronicaBody>
+</p:FatturaElettronica>

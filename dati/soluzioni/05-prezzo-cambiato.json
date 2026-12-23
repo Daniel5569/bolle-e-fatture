@@ -1,0 +1,89 @@
+{
+ "errori": [
+  {
+   "tipo": "prezzo",
+   "documento": "fattura",
+   "euro": "60.00"
+  }
+ ],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Elettroforniture Lario Srl",
+   "numero": "OA-2026/112",
+   "data": "04/12/2026",
+   "riferimento_ordine": null,
+   "righe": [
+    {
+     "codice": "IN-MT16",
+     "descrizione": "Interruttore magnetotermico 16 A",
+     "quantita": "30",
+     "prezzo_unitario": "11,40",
+     "importo": "342,00"
+    },
+    {
+     "codice": "CV-3G25",
+     "descrizione": "Cavo 3G2,5 matassa 100 m",
+     "quantita": "8",
+     "prezzo_unitario": "79,00",
+     "importo": "632,00"
+    }
+   ],
+   "imponibile": "974,00",
+   "aliquota_iva": "22",
+   "iva": "214,28",
+   "totale": "1.188,28"
+  },
+  "ddt": {
+   "fornitore": "Elettroforniture Lario Srl",
+   "numero": "778",
+   "data": "10/12/2026",
+   "riferimento_ordine": "OA-2026/112",
+   "righe": [
+    {
+     "codice": "IN-MT16",
+     "descrizione": "Interruttore magnetotermico 16 A",
+     "quantita": "30",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "CV-3G25",
+     "descrizione": "Cavo 3G2,5 matassa 100 m",
+     "quantita": "8",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ],
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null
+  },
+  "fattura": {
+   "fornitore": "Elettroforniture Lario Srl",
+   "numero": "1533/2026",
+   "data": "14/12/2026",
+   "riferimento_ordine": "OA-2026/112",
+   "righe": [
+    {
+     "codice": "IN-MT16",
+     "descrizione": "Interruttore magnetotermico 16 A",
+     "quantita": "30",
+     "prezzo_unitario": "11,40",
+     "importo": "342,00"
+    },
+    {
+     "codice": "CV-3G25",
+     "descrizione": "Cavo 3G2,5 matassa 100 m",
+     "quantita": "8",
+     "prezzo_unitario": "86,50",
+     "importo": "692,00"
+    }
+   ],
+   "imponibile": "1.034,00",
+   "aliquota_iva": "22",
+   "iva": "227,48",
+   "totale": "1.261,48"
+  }
+ }
+}

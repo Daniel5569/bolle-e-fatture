@@ -1,0 +1,29 @@
+{
+ "pratica": "34-prezzi-a-parole",
+ "tipo": "ordine",
+ "impronta": "3298b3a0b76d8bd4e3f2",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:52:50+01:00",
+ "risposta": "{\"fornitore\": \"Vernici Orcia Snc\", \"numero\": \"903\", \"data\": \"14/12/2026\", \"riferimento_ordine\": null, \"righe\": [{\"codice\": \"BRT-05\", \"descrizione\": \"barattoli\", \"quantita\": \"200\", \"prezzo_unitario\": \"2,50\", \"importo\": \"500,00\"}, {\"codice\": \"PNL-50\", \"descrizione\": \"pennelli\", \"quantita\": \"6\", \"prezzo_unitario\": \"4,00\", \"importo\": \"24,00\"}], \"imponibile\": \"524,00\", \"aliquota_iva\": \"22\", \"iva\": \"115,28\", \"totale\": \"639,28}\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 17.42,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 17.422857399986242,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1144,
+   "output_tokens": 205
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Vernici Orcia Snc\", \"numero\": \"903\", \"data\": \"14/12/2026\", \"riferimento_ordine\": null, \"righe\": [{\"codice\": \"BRT-05\", \"descrizione\": \"barattoli\", \"quantita\": \"200\", \"prezzo_unitario\": \"2,50\", \"importo\": \"500,00\"}, {\"codice\": \"PNL-50\", \"descrizione\": \"pennelli\", \"quantita\": \"6\", \"prezzo_unitario\": \"4,00\", \"importo\": \"24,00\"}], \"imponibile\": \"524,00\", \"aliquota_iva\": \"22\", \"iva\": \"115,28\", \"totale\": \"639,28}\"}"
+  ]
+ }
+}

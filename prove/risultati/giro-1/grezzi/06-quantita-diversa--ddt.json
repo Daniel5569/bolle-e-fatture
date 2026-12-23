@@ -1,0 +1,50 @@
+{
+ "pratica": "06-quantita-diversa",
+ "tipo": "ddt",
+ "impronta": "481a3e6094669ea897f6",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T16:47:40+01:00",
+ "risposta": "{\"fornitore\": \"Imballaggi Pontino Srl\", \"numero\": \"2026/3391\", \"data\": \"11/12/2026\", \"riferimento_ordine\": \"OA-2026/115\", \"righe\": [{\"codice\": \"SC-403030\", \"descrizione\": \"Scatola cartone 40x30x30\", \"quantita\": \"350\", \"prezzo_unitario\": null, \"importo\": null}, {\"codice\": \"NA-50T\", \"descrizione\": \"Nastro adesivo trasparente 50 mm\", \"quantita\": \"72\", \"prezzo_unitario\": null, \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": null, \"iva\": null, \"totale\": null}",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 3.61,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1127,
+   "cache_read_input_tokens": 1344,
+   "output_tokens": 399,
+   "output_tokens_details": {
+    "thinking_tokens": 174
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1127,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 399,
+     "cache_read_input_tokens": 1344,
+     "cache_creation_input_tokens": 1127,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1127
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

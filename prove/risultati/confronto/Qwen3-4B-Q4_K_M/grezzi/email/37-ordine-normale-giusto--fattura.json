@@ -1,0 +1,29 @@
+{
+ "pratica": "37-ordine-normale-giusto",
+ "tipo": "fattura",
+ "impronta": "3827b62e7bb053e37a3b",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:55:22+01:00",
+ "risposta": "{\"fornitore\": \"Lubrificanti Pesa Srl\", \"numero\": \"1377\", \"data\": \"16/12/2026\", \"riferimento_ordine\": \"OA-2026/140\", \"righe\": [{\"codice\": \"OL-1040\", \"descrizione\": \"Olio motore 10W40 5 L\", \"quantita\": \"16\", \"prezzo_unitario\": \"21,40\", \"importo\": \"342,40\"}, {\"codice\": \"GR-LT2\", \"descrizione\": \"Grasso al litio 1 kg\", \"quantita\": \"10\", \"prezzo_unitario\": \"7,60\", \"importo\": \"76,00\"}], \"imponibile\": \"418,40\", \"aliquota_iva\": \"22\", \"iva\": \"92,05\", \"totale\": \"510,45\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 18.3,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 18.29698389999976,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1128,
+   "output_tokens": 232
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Lubrificanti Pesa Srl\", \"numero\": \"1377\", \"data\": \"16/12/2026\", \"riferimento_ordine\": \"OA-2026/140\", \"righe\": [{\"codice\": \"OL-1040\", \"descrizione\": \"Olio motore 10W40 5 L\", \"quantita\": \"16\", \"prezzo_unitario\": \"21,40\", \"importo\": \"342,40\"}, {\"codice\": \"GR-LT2\", \"descrizione\": \"Grasso al litio 1 kg\", \"quantita\": \"10\", \"prezzo_unitario\": \"7,60\", \"importo\": \"76,00\"}], \"imponibile\": \"418,40\", \"aliquota_iva\": \"22\", \"iva\": \"92,05\", \"totale\": \"510,45\"}"
+  ]
+ }
+}

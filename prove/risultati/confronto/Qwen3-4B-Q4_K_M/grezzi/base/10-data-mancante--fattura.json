@@ -1,0 +1,29 @@
+{
+ "pratica": "10-data-mancante",
+ "tipo": "fattura",
+ "impronta": "abaa689787e5be842188",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:41:28+01:00",
+ "risposta": "{\"fornitore\": \"Tessuti da Lavoro Ombrone Srl\", \"numero\": \"430\", \"data\": \"15/12/2026\", \"riferimento_ordine\": \"OA-2026/127\", \"righe\": [{\"codice\": \"GU-NIT9\", \"descrizione\": \"Guanto nitrile taglia 9\", \"quantita\": \"200\", \"prezzo_unitario\": \"1,15\", \"importo\": \"230,00\"}, {\"codice\": \"TU-BLU-L\", \"descrizione\": \"Tuta blu cotone taglia L\", \"quantita\": \"12\", \"prezzo_unitario\": \"24,60\", \"importo\": \"295,20\"}], \"imponibile\": \"525,20\", \"aliquota_iva\": \"22\", \"iva\": \"115,54\", \"totale\": \"640,74\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 18.83,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 18.834029499994358,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1212,
+   "output_tokens": 232
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Tessuti da Lavoro Ombrone Srl\", \"numero\": \"430\", \"data\": \"15/12/2026\", \"riferimento_ordine\": \"OA-2026/127\", \"righe\": [{\"codice\": \"GU-NIT9\", \"descrizione\": \"Guanto nitrile taglia 9\", \"quantita\": \"200\", \"prezzo_unitario\": \"1,15\", \"importo\": \"230,00\"}, {\"codice\": \"TU-BLU-L\", \"descrizione\": \"Tuta blu cotone taglia L\", \"quantita\": \"12\", \"prezzo_unitario\": \"24,60\", \"importo\": \"295,20\"}], \"imponibile\": \"525,20\", \"aliquota_iva\": \"22\", \"iva\": \"115,54\", \"totale\": \"640,74\"}"
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "errori": [
+  {
+   "tipo": "quantita",
+   "documento": "fattura",
+   "euro": "57.00"
+  }
+ ],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Elettronica Cecina Srl",
+   "numero": "26-1187",
+   "data": "11/12/2026",
+   "riferimento_ordine": null,
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "SNS-PT100",
+     "descrizione": "sonda PT100",
+     "quantita": "quaranta",
+     "prezzo_unitario": "9,50",
+     "importo": null
+    },
+    {
+     "codice": "CNT-M12",
+     "descrizione": "connettore M12",
+     "quantita": "quaranta",
+     "prezzo_unitario": "3,75",
+     "importo": null
+    }
+   ]
+  },
+  "ddt": {
+   "fornitore": "Elettronica Cecina Srl",
+   "numero": "3307",
+   "data": "16/12/2026",
+   "riferimento_ordine": "26-1187",
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "SNS-PT100",
+     "descrizione": "Sonda PT100 cavo 2 m",
+     "quantita": "34",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "CNT-M12",
+     "descrizione": "Connettore M12 4 poli",
+     "quantita": "40",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ]
+  },
+  "fattura": {
+   "fornitore": "Elettronica Cecina Srl",
+   "numero": "2119",
+   "data": "17/12/2026",
+   "riferimento_ordine": "26-1187",
+   "imponibile": "530,00",
+   "aliquota_iva": "22",
+   "iva": "116,60",
+   "totale": "646,60",
+   "righe": [
+    {
+     "codice": "SNS-PT100",
+     "descrizione": "Sonda PT100 cavo 2 m",
+     "quantita": "40",
+     "prezzo_unitario": "9,50",
+     "importo": "380,00"
+    },
+    {
+     "codice": "CNT-M12",
+     "descrizione": "Connettore M12 4 poli",
+     "quantita": "40",
+     "prezzo_unitario": "3,75",
+     "importo": "150,00"
+    }
+   ]
+  }
+ }
+}

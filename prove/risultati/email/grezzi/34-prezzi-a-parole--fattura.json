@@ -1,0 +1,50 @@
+{
+ "pratica": "34-prezzi-a-parole",
+ "tipo": "fattura",
+ "impronta": "de1feafa246bb01503f5",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T17:02:47+01:00",
+ "risposta": "{\"fornitore\":\"Vernici Orcia Snc\",\"numero\":\"655\",\"data\":\"17/12/2026\",\"riferimento_ordine\":\"903\",\"righe\":[{\"codice\":\"BRT-05\",\"descrizione\":\"Barattolo smalto 0,5 L\",\"quantita\":\"200\",\"prezzo_unitario\":\"2,50\",\"importo\":\"500,00\"},{\"codice\":\"PNL-50\",\"descrizione\":\"Pennello piatto 50 mm\",\"quantita\":\"6\",\"prezzo_unitario\":\"4,00\",\"importo\":\"24,00\"},{\"codice\":\"TRS-01\",\"descrizione\":\"Contributo consegna\",\"quantita\":\"1\",\"prezzo_unitario\":\"35,00\",\"importo\":\"35,00\"}],\"imponibile\":\"559,00\",\"aliquota_iva\":\"22\",\"iva\":\"122,98\",\"totale\":\"681,98\"}",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 3.85,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1057,
+   "cache_read_input_tokens": 1395,
+   "output_tokens": 631,
+   "output_tokens_details": {
+    "thinking_tokens": 357
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1057,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 631,
+     "cache_read_input_tokens": 1395,
+     "cache_creation_input_tokens": 1057,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1057
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

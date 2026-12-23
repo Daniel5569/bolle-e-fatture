@@ -1,0 +1,10 @@
+Da: Officine Bellandi Srl <acquisti@bellandi.example>
+A: Imballaggi Elsa Srl
+Data: 16/12/2026
+Oggetto: ORDINE 0042/B
+
+Salve, ecco l'ordine:
+1) SCT-40 scatole 40x30x30, 150 pezzi, 0,80 euro
+2) PLB-50 pluriball rotolo 50 m, tre pezzi, 18,00 euro
+3) NST-66 nastro avana, due dozzine, 1,50 euro
+Pagamento 30 giorni come al solito.

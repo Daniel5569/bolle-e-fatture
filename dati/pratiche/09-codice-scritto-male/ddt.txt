@@ -1,0 +1,11 @@
+Cuscinetti Meridiana Srl
+Via dei Campi 7 - 00000 Borgo Finto (RM)   P.IVA 00000000000
+
+DDT N. 1450   DEL 15/12/2026
+Spett.le Officine Bellandi Srl, Via della Prova 12, 00000 Borgo Finto (RM)
+Rif. vostro ordine OA-2026/124
+
+CODICE        DESCRIZIONE                         UM     QTA
+CU-6204-2RS   Cuscinetto a sfere 20x47x14         PZ      50
+CU-6305-ZZ    Cuscinetto a sfere 25x62x17         PZ      30
+

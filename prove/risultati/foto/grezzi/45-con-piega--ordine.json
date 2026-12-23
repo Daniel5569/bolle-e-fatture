@@ -1,0 +1,14 @@
+{
+ "pratica": "45-con-piega",
+ "tipo": "ordine",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:14:35+01:00",
+ "grezzo": "{\"fornitore\": \"Idraulica Fontanile Srl\", \"numero\": \"1290/2026\", \"data\": \"27/11/2026\", \"riferimento_ordine\": null, \"righe\": [{\"codice\": \"TUB-PVC110\", \"descrizione\": \"Tubo PVC diametro 110 2 m\", \"quantita\": \"25\", \"prezzo_unitario\": \"9,45\", \"importo\": null}, {\"codice\": \"GOM-110-45\", \"descrizione\": \"Gomito 110 45 gradi.\", \"quantita\": \"40\", \"prezzo_unitario\": \"2,60\", \"importo\": null}, {\"codice\": \"CLL-PVC1K\", \"descrizione\": \"Colla PVC 1 kg\", \"quantita\": \"6\", \"prezzo_unitario\": \"14,20\", \"importo\": null}, {\"codice\": \"GRN-110\", \"descrizione\": \"Guarnizione 110\", \"quantita\": \"80\", \"prezzo_unitario\": \"0,85\", \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": \"22\", \"iva\": null, \"totale\": null}",
+ "trascrizione": "Officine Bellandi Srl\nVia dei Campi 7, 00000 Borgo Finto (RM)\nAl fornitore\nIdraulica Fontanile Srl\nOrdine di acquisto n. 1290/2026\nData: 27/11/2026\nCodice | Descrizione | Q.tà | Prezzo\nTUB-PVC110 | Tubo PVC diametro 110 2 m | 25 | 9,45\nGOM-110-45 | Gomito 110 45 gradi. | 40 | 2,60\nCLL-PVC1K | Colla PVC 1 kg | 6 | 14,20\nGRN-110 | Guarnizione 110 | 80 | 0,85\nPrezzi in euro, IVA 22% esclusa.",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 5.76,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

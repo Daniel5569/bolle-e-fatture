@@ -1,0 +1,12 @@
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+pydantic>=2.8,<3
+httpx>=0.27,<1
+pdfplumber>=0.11,<1
+pillow>=10.4
+pypdfium2>=4.30
+python-multipart>=0.0.12
+openpyxl>=3.1,<4
+# solo per i test e per ricreare i PDF di prova
+pytest>=8
+reportlab>=4

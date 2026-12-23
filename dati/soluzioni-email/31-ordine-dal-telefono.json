@@ -1,0 +1,83 @@
+{
+ "errori": [],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Utensileria Bisenzio Srl",
+   "numero": "2217",
+   "data": "10/12/2026",
+   "riferimento_ordine": null,
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "PNT-HSS-8",
+     "descrizione": "punte",
+     "quantita": "una dozzina",
+     "prezzo_unitario": "3,20",
+     "importo": null
+    },
+    {
+     "codice": "DSC-125",
+     "descrizione": "dischi da taglio",
+     "quantita": "venticinque",
+     "prezzo_unitario": "1,10",
+     "importo": null
+    }
+   ]
+  },
+  "ddt": {
+   "fornitore": "UTENSILERIA BISENZIO SRL",
+   "numero": "5521",
+   "data": "14/12/2026",
+   "riferimento_ordine": "2217",
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "PNT-HSS-8",
+     "descrizione": "Punta HSS diametro 8",
+     "quantita": "12",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "DSC-125",
+     "descrizione": "Disco da taglio 125 mm",
+     "quantita": "25",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ]
+  },
+  "fattura": {
+   "fornitore": "UTENSILERIA BISENZIO SRL",
+   "numero": "1904",
+   "data": "15/12/2026",
+   "riferimento_ordine": "2217",
+   "imponibile": "65,90",
+   "aliquota_iva": "22",
+   "iva": "14,50",
+   "totale": "80,40",
+   "righe": [
+    {
+     "codice": "PNT-HSS-8",
+     "descrizione": "Punta HSS diametro 8",
+     "quantita": "12",
+     "prezzo_unitario": "3,20",
+     "importo": "38,40"
+    },
+    {
+     "codice": "DSC-125",
+     "descrizione": "Disco da taglio 125 mm",
+     "quantita": "25",
+     "prezzo_unitario": "1,10",
+     "importo": "27,50"
+    }
+   ]
+  }
+ }
+}

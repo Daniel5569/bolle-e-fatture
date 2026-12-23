@@ -1,0 +1,14 @@
+{
+ "pratica": "42-con-ombra",
+ "tipo": "fattura",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:14:25+01:00",
+ "grezzo": "{\"fornitore\": \"Antinfortunistica Sasso Snc\", \"numero\": \"884/26\", \"data\": \"10/12/2026\", \"riferimento_ordine\": \"26-0553\", \"righe\": [{\"codice\": \"GNT-L-NIT\", \"descrizione\": \"Guanti nitrile taglia L (100 pz)\", \"quantita\": \"36\", \"prezzo_unitario\": \"8,90\", \"importo\": \"320,40\"}, {\"codice\": \"OCC-PRO2\", \"descrizione\": \"Occhiali protettivi\", \"quantita\": \"15\", \"prezzo_unitario\": \"6,35\", \"importo\": \"95,25\"}, {\"codice\": \"CUF-SNR31\", \"descrizione\": \"Cuffie antirumore SNR 31\", \"quantita\": \"8\", \"prezzo_unitario\": \"17,60\", \"importo\": \"140,80\"}], \"imponibile\": \"556,45\", \"aliquota_iva\": \"22\", \"iva\": \"122,42\", \"totale\": \"678,87\"}",
+ "trascrizione": "Antinfortunistica Sasso Snc\nVia dei Campi 7, 00000 Borgo Finto (RM)\nSpett.le\nOfficine Bellandi Srl\nFattura n. 884/26\nData: 10/12/2026\nVostro ordine n. 26-0553\nCodice | Descrizione | Q.tà | Prezzo | Importo\nGNT-L-NIT | Guanti nitrile taglia L (100 pz) | 36 | 8,90 | 320,40\nOCC-PRO2 | Occhiali protettivi | 15 | 6,35 | 95,25\nCUF-SNR31 | Cuffie antirumore SNR 31 | 8 | 17,60 | 140,80\nImponibile | 556,45\nIVA 22% | 122,42\nTotale fattura | € 678,87",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 3.97,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

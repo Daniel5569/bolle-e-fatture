@@ -1,0 +1,11 @@
+UTENSILERIA BISENZIO SRL
+Fattura n. 1904 del 15/12/2026
+Cliente: Officine Bellandi Srl
+Vostro ordine 2217 - DDT 5521
+
+PNT-HSS-8   Punta HSS diametro 8          PZ   12   3,20    38,40
+DSC-125     Disco da taglio 125 mm        PZ   25   1,10    27,50
+
+Imponibile 65,90
+IVA 22% 14,50
+Totale 80,40

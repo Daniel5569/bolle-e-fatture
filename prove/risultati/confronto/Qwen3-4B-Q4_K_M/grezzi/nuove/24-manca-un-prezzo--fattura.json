@@ -1,0 +1,29 @@
+{
+ "pratica": "24-manca-un-prezzo",
+ "tipo": "fattura",
+ "impronta": "9d1c13eb5404c915a1e0",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:46:49+01:00",
+ "risposta": "{\"fornitore\": \"Guarnizioni Casentino Snc\", \"numero\": \"702\", \"data\": \"18/12/2026\", \"riferimento_ordine\": \"OD-519\", \"righe\": [{\"codice\": \"GP-DN50\", \"descrizione\": \"guarnizione piana DN50\", \"quantita\": \"150\", \"prezzo_unitario\": \"0,62\", \"importo\": \"93,00\"}, {\"codice\": \"GP-DN80\", \"descrizione\": \"guarnizione piana DN80\", \"quantita\": \"90\", \"prezzo_unitario\": \"[macchia]\", \"importo\": \"79,20\"}], \"imponibile\": \"172,20\", \"aliquota_iva\": \"22\", \"iva\": \"37,88\", \"totale\": \"210,08\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 17.74,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 17.736035099995206,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1108,
+   "output_tokens": 217
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Guarnizioni Casentino Snc\", \"numero\": \"702\", \"data\": \"18/12/2026\", \"riferimento_ordine\": \"OD-519\", \"righe\": [{\"codice\": \"GP-DN50\", \"descrizione\": \"guarnizione piana DN50\", \"quantita\": \"150\", \"prezzo_unitario\": \"0,62\", \"importo\": \"93,00\"}, {\"codice\": \"GP-DN80\", \"descrizione\": \"guarnizione piana DN80\", \"quantita\": \"90\", \"prezzo_unitario\": \"[macchia]\", \"importo\": \"79,20\"}], \"imponibile\": \"172,20\", \"aliquota_iva\": \"22\", \"iva\": \"37,88\", \"totale\": \"210,08\"}"
+  ]
+ }
+}

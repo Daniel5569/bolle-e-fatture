@@ -1,0 +1,12 @@
+{
+ "foto": "pag-38.jpg",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:18:47+01:00",
+ "trascrizione": "Ecco la trascrizione della pagina, dall'alto in basso (prima la colonna di sinistra, poi quella di destra).\n\nBREZZALTA 125 CRINALE | CATALOGO RICAMBI ED. 1988\nSospensioni e sterzo\n44.0587 | Stelo forcella | Ø 35x580 | anno 1987\n44.0588 | Paraolio forcella | 35x47x10 | anno 1981\n44.0591 | Raschiapolvere forcella | 35x48x13 | anno 1987-88\n44.0594 | Molla forcella | L 412 mm | anno 1982\n44.0594/B | Ammortizzatore | int. 330 mm | anno 1985\n44.0597 | Ammortizzatore a gas | int. 340 mm | anno 1985-87\n44.0598 | Boccola forcellone | 18x24x30 | anno 1987\n44.0608 | Perno forcellone | M14x245 | anno 1983\n44.0611 | Serie sterzo | 30x48x12 | anno 1986\n44.0621 | Manubrio | Ø 22x760 | anno 1982-84\n44.0621/B | Manopola destra | Ø 24x118 | anno 1981-84\n44.0622 | Manopola sinistra | Ø 22x118 | anno 1984-86\n— 38 —",
+ "grezzo": "{\"pagina\": \"38\", \"articoli\": [{\"codice\": \"44.0587\", \"nome\": \"Stelo forcella\", \"misure\": \"Ø 35x580\", \"anno\": \"1987\"}, {\"codice\": \"44.0588\", \"nome\": \"Paraolio forcella\", \"misure\": \"35x47x10\", \"anno\": \"1981\"}, {\"codice\": \"44.0591\", \"nome\": \"Raschiapolvere forcella\", \"misure\": \"35x48x13\", \"anno\": \"1987-88\"}, {\"codice\": \"44.0594\", \"nome\": \"Molla forcella\", \"misure\": \"L 412 mm\", \"anno\": \"1982\"}, {\"codice\": \"44.0594/B\", \"nome\": \"Ammortizzatore\", \"misure\": \"int. 330 mm\", \"anno\": \"1985\"}, {\"codice\": \"44.0597\", \"nome\": \"Ammortizzatore a gas\", \"misure\": \"int. 340 mm\", \"anno\": \"1985-87\"}, {\"codice\": \"44.0598\", \"nome\": \"Boccola forcellone\", \"misure\": \"18x24x30\", \"anno\": \"1987\"}, {\"codice\": \"44.0608\", \"nome\": \"Perno forcellone\", \"misure\": \"M14x245\", \"anno\": \"1983\"}, {\"codice\": \"44.0611\", \"nome\": \"Serie sterzo\", \"misure\": \"30x48x12\", \"anno\": \"1986\"}, {\"codice\": \"44.0621\", \"nome\": \"Manubrio\", \"misure\": \"Ø 22x760\", \"anno\": \"1982-84\"}, {\"codice\": \"44.0621/B\", \"nome\": \"Manopola destra\", \"misure\": \"Ø 24x118\", \"anno\": \"1981-84\"}, {\"codice\": \"44.0622\", \"nome\": \"Manopola sinistra\", \"misure\": \"Ø 22x118\", \"anno\": \"1984-86\"}]}",
+ "errore": null,
+ "secondi": 3.79,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

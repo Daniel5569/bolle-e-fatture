@@ -1,0 +1,263 @@
+{
+  "id": "bolleEFatture001",
+  "name": "Bolle e fatture: controllo e approvazione",
+  "nodes": [
+    {
+      "id": "a1",
+      "name": "Arrivano i documenti",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "bolle-e-fatture",
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "bolle-e-fatture",
+        "responseMode": "onReceived",
+        "options": {}
+      }
+    },
+    {
+      "id": "a2",
+      "name": "Leggi e confronta",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        260,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8010/api/pratiche",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ nome: $json.body.nome || 'Pratica da n8n', ordine: $json.body.ordine || '', ddt: $json.body.ddt || '', fattura: $json.body.fattura || '' }) }}",
+        "options": {
+          "timeout": 300000
+        }
+      }
+    },
+    {
+      "id": "a3",
+      "name": "Riassumi il risultato",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        520,
+        0
+      ],
+      "parameters": {
+        "mode": "manual",
+        "assignments": {
+          "assignments": [
+            {
+              "id": "c1",
+              "name": "id",
+              "type": "number",
+              "value": "={{ $json.id }}"
+            },
+            {
+              "id": "c2",
+              "name": "oggetto",
+              "type": "string",
+              "value": "=Pratica {{ $json.id }}: {{ $json.nome }}"
+            },
+            {
+              "id": "c3",
+              "name": "riassunto",
+              "type": "string",
+              "value": "={{ $json.esito === 'ok' ? 'Tutto torna: nessuna differenza da segnalare.' : 'Da vedere:\\n' + $json.differenze.filter(d => d.livello !== 'nota').map(d => '- ' + d.titolo + (d.euro !== null ? ' (' + d.euro.replace('.', ',') + ' euro)' : '') + '. ' + d.spiegazione).join('\\n') }}"
+            },
+            {
+              "id": "c4",
+              "name": "mail_fornitore",
+              "type": "string",
+              "value": "={{ $json.mail || 'nessuna, non serve scrivere al fornitore' }}"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "a4",
+      "name": "Chiedi a una persona",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        780,
+        0
+      ],
+      "webhookId": "bolle-e-fatture-approvazione",
+      "parameters": {
+        "operation": "sendAndWait",
+        "fromEmail": "programma@example.com",
+        "toEmail": "chi-approva@example.com",
+        "subject": "={{ $json.oggetto }}",
+        "message": "={{ $json.riassunto }}\n\nMail pronta per il fornitore (non inviata):\n{{ $json.mail_fornitore }}",
+        "responseType": "approval",
+        "approvalOptions": {
+          "values": {
+            "approvalType": "double",
+            "approveLabel": "Approva",
+            "disapproveLabel": "Rifiuta"
+          }
+        },
+        "options": {
+          "appendAttribution": false
+        }
+      }
+    },
+    {
+      "id": "a5",
+      "name": "Scrivi nel registro",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1040,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://127.0.0.1:8010/api/pratiche/{{ $('Riassumi il risultato').item.json.id }}/decisione",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ azione: $json.data.approved ? 'approva' : 'rifiuta', chi: 'chi-approva@example.com (via n8n)', nota: 'Risposta alla mail di approvazione' }) }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "n1",
+      "name": "Nota 1",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -60,
+        -250
+      ],
+      "parameters": {
+        "content": "### 1. Entrano\nIl testo di ordine, DDT e fattura arriva a questo indirizzo.\n\nPrima di esporlo: aggiungere una password.",
+        "width": 240,
+        "height": 200,
+        "color": 7
+      }
+    },
+    {
+      "id": "n2",
+      "name": "Nota 2",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        200,
+        -250
+      ],
+      "parameters": {
+        "content": "### 2. Il programma lavora\nL'IA copia i dati, il codice fa i conti. Qui dentro n8n non decide niente.",
+        "width": 240,
+        "height": 200,
+        "color": 4
+      }
+    },
+    {
+      "id": "n3",
+      "name": "Nota 3",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        460,
+        -250
+      ],
+      "parameters": {
+        "content": "### 3. Il risultato\nCosa non torna, quanti euro, e la mail già pronta per il fornitore.",
+        "width": 240,
+        "height": 200,
+        "color": 4
+      }
+    },
+    {
+      "id": "n4",
+      "name": "Nota 4",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        720,
+        -250
+      ],
+      "parameters": {
+        "content": "### 4. Decide una persona\nMail con due pulsanti: Approva e Rifiuta. Il flusso resta fermo finché non risponde.",
+        "width": 240,
+        "height": 200,
+        "color": 3
+      }
+    },
+    {
+      "id": "n5",
+      "name": "Nota 5",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        980,
+        -250
+      ],
+      "parameters": {
+        "content": "### 5. Resta scritto\nLa decisione va nel registro. Al fornitore non parte niente da solo.",
+        "width": 240,
+        "height": 200,
+        "color": 5
+      }
+    }
+  ],
+  "connections": {
+    "Arrivano i documenti": {
+      "main": [
+        [
+          {
+            "node": "Leggi e confronta",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Leggi e confronta": {
+      "main": [
+        [
+          {
+            "node": "Riassumi il risultato",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Riassumi il risultato": {
+      "main": [
+        [
+          {
+            "node": "Chiedi a una persona",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chiedi a una persona": {
+      "main": [
+        [
+          {
+            "node": "Scrivi nel registro",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false,
+  "pinData": {}
+}

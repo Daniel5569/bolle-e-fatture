@@ -1,0 +1,29 @@
+{
+ "pratica": "11-totale-che-non-torna",
+ "tipo": "fattura",
+ "impronta": "f5faaf966c7d00081bd9",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:42:25+01:00",
+ "risposta": "{\"fornitore\": \"Gomma e Plastica Ticino Srl\", \"numero\": \"7718\", \"data\": \"18/12/2026\", \"riferimento_ordine\": \"OA-2026/130\", \"righe\": [{\"codice\": \"OR-3218\", \"descrizione\": \"Anello OR 32x1,8 NBR PZ\", \"quantita\": \"300\", \"prezzo_unitario\": \"0,22\", \"importo\": \"66,00\"}, {\"codice\": \"TP-PVC20\", \"descrizione\": \"Tubo PVC 20 mm rotolo\", \"quantita\": \"50\", \"prezzo_unitario\": \"33,00\", \"importo\": \"297,00\"}], \"imponibile\": \"363,00\", \"aliquota_iva\": \"22\", \"iva\": \"79,86\", \"totale\": \"462,86\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 19.26,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 19.258139199999277,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1214,
+   "output_tokens": 238
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Gomma e Plastica Ticino Srl\", \"numero\": \"7718\", \"data\": \"18/12/2026\", \"riferimento_ordine\": \"OA-2026/130\", \"righe\": [{\"codice\": \"OR-3218\", \"descrizione\": \"Anello OR 32x1,8 NBR PZ\", \"quantita\": \"300\", \"prezzo_unitario\": \"0,22\", \"importo\": \"66,00\"}, {\"codice\": \"TP-PVC20\", \"descrizione\": \"Tubo PVC 20 mm rotolo\", \"quantita\": \"50\", \"prezzo_unitario\": \"33,00\", \"importo\": \"297,00\"}], \"imponibile\": \"363,00\", \"aliquota_iva\": \"22\", \"iva\": \"79,86\", \"totale\": \"462,86\"}"
+  ]
+ }
+}

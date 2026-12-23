@@ -1,0 +1,50 @@
+{
+ "pratica": "03-ordine-via-email",
+ "tipo": "ordine",
+ "impronta": "e3a4d44e1ce6ad3d8866",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T16:50:01+01:00",
+ "risposta": "{\"fornitore\": \"Carta & Ufficio Tevere Srl\", \"numero\": \"OA-2026/109\", \"data\": \"4 dicembre 2026\", \"riferimento_ordine\": null, \"righe\": [{\"codice\": \"A4-80\", \"descrizione\": \"Carta A4 80 g, risma\", \"quantita\": \"60\", \"prezzo_unitario\": \"4,10\", \"importo\": null}, {\"codice\": \"TN-1550\", \"descrizione\": \"Toner nero compatibile 1550\", \"quantita\": \"4\", \"prezzo_unitario\": \"38,90\", \"importo\": null}, {\"codice\": \"RC-DL\", \"descrizione\": \"Raccoglitore dorso largo\", \"quantita\": \"24\", \"prezzo_unitario\": \"2,75\", \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": null, \"iva\": null, \"totale\": null}",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 5.04,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1195,
+   "cache_read_input_tokens": 1366,
+   "output_tokens": 935,
+   "output_tokens_details": {
+    "thinking_tokens": 648
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1195,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 935,
+     "cache_read_input_tokens": 1366,
+     "cache_creation_input_tokens": 1195,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1195
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "pratica": "43-sfocate",
+ "tipo": "ordine",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:14:29+01:00",
+ "grezzo": "{\"fornitore\": \"Elettroforniture Pieve Srl\", \"numero\": \"OF/1183\", \"data\": \"03/12/2026\", \"riferimento_ordine\": null, \"righe\": [{\"codice\": \"LMP-E27-9\", \"descrizione\": \"Lampadina LED E27 9 W\", \"quantita\": \"60\", \"prezzo_unitario\": \"1,95\", \"importo\": null}, {\"codice\": \"PLF-60N\", \"descrizione\": \"Plafoniera 60 cm neutra\", \"quantita\": \"12\", \"prezzo_unitario\": \"23,40\", \"importo\": null}, {\"codice\": \"CVO-3G15\", \"descrizione\": \"Cavo 3G1,5 matassa 100 m\", \"quantita\": \"5\", \"prezzo_unitario\": \"48,75\", \"importo\": null}, {\"codice\": \"SCT-503\", \"descrizione\": \"Scatola incasso 503\", \"quantita\": \"120\", \"prezzo_unitario\": \"0,38\", \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": \"22\", \"iva\": null, \"totale\": null}",
+ "trascrizione": "Officine Bellandi Srl\nVia dei Campi 7, 00000 Borgo Finto (RM)\nAi fornitore\nElettroforniture Pieve Srl\nOrdine di acquisto n. OF/1183\nData: 03/12/2026\nCodice | Descrizione | Q.tà | Prezzo\nLMP-E27-9 | Lampadina LED E27 9 W | 60 | 1,95\nPLF-60N | Plafoniera 60 cm neutra | 12 | 23,40\nCVO-3G15 | Cavo 3G1,5 matassa 100 m | 5 | 48,75\nSCT-503 | Scatola incasso 503 | 120 | 0,38\nPrezzi in euro, IVA 22% esclusa.",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 4.77,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

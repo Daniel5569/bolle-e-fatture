@@ -1,0 +1,50 @@
+{
+ "pratica": "36-elenco-misto",
+ "tipo": "ordine",
+ "impronta": "57de0651e45647fef468",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T17:03:01+01:00",
+ "risposta": "{\"fornitore\": \"Imballaggi Elsa Srl\", \"numero\": \"0042/B\", \"data\": \"16/12/2026\", \"riferimento_ordine\": null, \"righe\": [{\"codice\": \"SCT-40\", \"descrizione\": \"scatole 40x30x30\", \"quantita\": \"150\", \"prezzo_unitario\": \"0,80\", \"importo\": null}, {\"codice\": \"PLB-50\", \"descrizione\": \"pluriball rotolo 50 m\", \"quantita\": \"tre\", \"prezzo_unitario\": \"18,00\", \"importo\": null}, {\"codice\": \"NST-66\", \"descrizione\": \"nastro avana\", \"quantita\": \"due dozzine\", \"prezzo_unitario\": \"1,50\", \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": null, \"iva\": null, \"totale\": null}",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 4.87,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1097,
+   "cache_read_input_tokens": 1479,
+   "output_tokens": 823,
+   "output_tokens_details": {
+    "thinking_tokens": 550
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1097,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 823,
+     "cache_read_input_tokens": 1479,
+     "cache_creation_input_tokens": 1097,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1097
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

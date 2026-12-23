@@ -1,0 +1,51 @@
+{
+ "n8n": "2.50.18",
+ "node": "26.14.0",
+ "nota": "La 13 non ha una decisione: il clic dello script e' stato scartato da n8n come robot.",
+ "pratiche": [
+  {
+   "id": 13,
+   "nome": "Elettroforniture Lario, materiale elettrico",
+   "motore": "claude -p (haiku)",
+   "stato": "in_attesa",
+   "quando": null,
+   "chi": null,
+   "azione": null,
+   "prima": null,
+   "dopo": null
+  },
+  {
+   "id": 14,
+   "nome": "Elettroforniture Lario, materiale elettrico",
+   "motore": "claude -p (haiku)",
+   "stato": "approvata",
+   "quando": "2026-12-22T17:32:53+01:00",
+   "chi": "chi-approva@example.com (via n8n)",
+   "azione": "approva",
+   "prima": "in_attesa",
+   "dopo": "approvata"
+  },
+  {
+   "id": 15,
+   "nome": "Tubi Bientina, mail formale con numero in fondo",
+   "motore": "claude -p (haiku)",
+   "stato": "rifiutata",
+   "quando": "2026-12-22T17:33:05+01:00",
+   "chi": "chi-approva@example.com (via n8n)",
+   "azione": "rifiuta",
+   "prima": "in_attesa",
+   "dopo": "rifiutata"
+  },
+  {
+   "id": 16,
+   "nome": "Lubrificanti Pesa, ordine normale",
+   "motore": "claude -p (haiku)",
+   "stato": "approvata",
+   "quando": "2026-12-22T17:33:22+01:00",
+   "chi": "chi-approva@example.com (via n8n)",
+   "azione": "approva",
+   "prima": "in_attesa",
+   "dopo": "approvata"
+  }
+ ]
+}

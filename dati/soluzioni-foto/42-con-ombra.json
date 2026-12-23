@@ -1,0 +1,143 @@
+{
+ "errori": [
+  {
+   "tipo": "quantita",
+   "documento": "fattura",
+   "euro": "106.80"
+  }
+ ],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Antinfortunistica Sasso Snc",
+   "numero": "26-0553",
+   "data": "30/11/2026",
+   "riferimento_ordine": null,
+   "righe": [
+    {
+     "codice": "GNT-L-NIT",
+     "descrizione": "Guanti nitrile taglia L (100 pz)",
+     "quantita": "36",
+     "prezzo_unitario": "8,90",
+     "importo": null
+    },
+    {
+     "codice": "OCC-PRO2",
+     "descrizione": "Occhiali protettivi",
+     "quantita": "15",
+     "prezzo_unitario": "6,35",
+     "importo": null
+    },
+    {
+     "codice": "CUF-SNR31",
+     "descrizione": "Cuffie antirumore SNR 31",
+     "quantita": "8",
+     "prezzo_unitario": "17,60",
+     "importo": null
+    }
+   ],
+   "imponibile": null,
+   "aliquota_iva": "22",
+   "iva": null,
+   "totale": null
+  },
+  "ddt": {
+   "fornitore": "Antinfortunistica Sasso Snc",
+   "numero": "3071",
+   "data": "07/12/2026",
+   "riferimento_ordine": "26-0553",
+   "righe": [
+    {
+     "codice": "GNT-L-NIT",
+     "descrizione": "Guanti nitrile taglia L (100 pz)",
+     "quantita": "24",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "OCC-PRO2",
+     "descrizione": "Occhiali protettivi",
+     "quantita": "15",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "CUF-SNR31",
+     "descrizione": "Cuffie antirumore SNR 31",
+     "quantita": "8",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ],
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null
+  },
+  "fattura": {
+   "fornitore": "Antinfortunistica Sasso Snc",
+   "numero": "884/26",
+   "data": "10/12/2026",
+   "riferimento_ordine": "26-0553",
+   "righe": [
+    {
+     "codice": "GNT-L-NIT",
+     "descrizione": "Guanti nitrile taglia L (100 pz)",
+     "quantita": "36",
+     "prezzo_unitario": "8,90",
+     "importo": "320,40"
+    },
+    {
+     "codice": "OCC-PRO2",
+     "descrizione": "Occhiali protettivi",
+     "quantita": "15",
+     "prezzo_unitario": "6,35",
+     "importo": "95,25"
+    },
+    {
+     "codice": "CUF-SNR31",
+     "descrizione": "Cuffie antirumore SNR 31",
+     "quantita": "8",
+     "prezzo_unitario": "17,60",
+     "importo": "140,80"
+    }
+   ],
+   "imponibile": "556,45",
+   "aliquota_iva": "22",
+   "iva": "122,42",
+   "totale": "678,87"
+  }
+ },
+ "danni": {
+  "ordine": [
+   [
+    "ombra",
+    0.5,
+    20
+   ]
+  ],
+  "ddt": [
+   [
+    "ombra",
+    0.65,
+    60
+   ],
+   [
+    "storta",
+    2,
+    0.03,
+    2
+   ]
+  ],
+  "fattura": [
+   [
+    "ombra",
+    0.6,
+    -30
+   ],
+   [
+    "rumore",
+    6
+   ]
+  ]
+ }
+}

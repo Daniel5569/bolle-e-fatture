@@ -1,0 +1,89 @@
+{
+ "errori": [
+  {
+   "tipo": "campo_mancante",
+   "documento": "fattura",
+   "euro": null
+  }
+ ],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Guarnizioni Casentino Snc",
+   "numero": "OD-519",
+   "data": "16/12/2026",
+   "riferimento_ordine": null,
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "GP-DN50",
+     "descrizione": "guarnizione piana DN50",
+     "quantita": "150",
+     "prezzo_unitario": "0,62",
+     "importo": null
+    },
+    {
+     "codice": "GP-DN80",
+     "descrizione": "guarnizione piana DN80",
+     "quantita": "90",
+     "prezzo_unitario": "0,88",
+     "importo": null
+    }
+   ]
+  },
+  "ddt": {
+   "fornitore": "Guarnizioni Casentino Snc",
+   "numero": "311",
+   "data": "18/12/2026",
+   "riferimento_ordine": "OD-519",
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "GP-DN50",
+     "descrizione": "guarnizione piana DN50",
+     "quantita": "150",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "GP-DN80",
+     "descrizione": "guarnizione piana DN80",
+     "quantita": "90",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ]
+  },
+  "fattura": {
+   "fornitore": "Guarnizioni Casentino Snc",
+   "numero": "702",
+   "data": "18/12/2026",
+   "riferimento_ordine": "OD-519",
+   "imponibile": "172,20",
+   "aliquota_iva": "22",
+   "iva": "37,88",
+   "totale": "210,08",
+   "righe": [
+    {
+     "codice": "GP-DN50",
+     "descrizione": "guarnizione piana DN50",
+     "quantita": "150",
+     "prezzo_unitario": "0,62",
+     "importo": "93,00"
+    },
+    {
+     "codice": "GP-DN80",
+     "descrizione": "guarnizione piana DN80",
+     "quantita": "90",
+     "prezzo_unitario": null,
+     "importo": "79,20"
+    }
+   ]
+  }
+ }
+}

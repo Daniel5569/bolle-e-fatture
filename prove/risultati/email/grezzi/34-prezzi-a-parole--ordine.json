@@ -1,0 +1,50 @@
+{
+ "pratica": "34-prezzi-a-parole",
+ "tipo": "ordine",
+ "impronta": "3298b3a0b76d8bd4e3f2",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T17:02:51+01:00",
+ "risposta": "{\"fornitore\":\"Vernici Orcia Snc\",\"numero\":\"903\",\"data\":\"14/12/2026\",\"riferimento_ordine\":null,\"righe\":[{\"codice\":\"BRT-05\",\"descrizione\":\"barattoli\",\"quantita\":\"duecento\",\"prezzo_unitario\":\"due e cinquanta\",\"importo\":null},{\"codice\":\"PNL-50\",\"descrizione\":\"pennelli\",\"quantita\":\"sei\",\"prezzo_unitario\":\"quattro\",\"importo\":null}],\"imponibile\":null,\"aliquota_iva\":null,\"iva\":null,\"totale\":null}",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 5.68,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1061,
+   "cache_read_input_tokens": 1479,
+   "output_tokens": 870,
+   "output_tokens_details": {
+    "thinking_tokens": 679
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1061,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 870,
+     "cache_read_input_tokens": 1479,
+     "cache_creation_input_tokens": 1061,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1061
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "pratica": "25-codici-quasi-uguali",
+ "tipo": "ordine",
+ "impronta": "312b3375e5bef98fc278",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:48:11+01:00",
+ "risposta": "{\"fornitore\": \"RACCORDERIA MUGELLO SRL\", \"numero\": \"C-2094\", \"data\": \"11/12/2026\", \"riferimento_ordine\": \"Officine Bellandi Srl\", \"righe\": [{\"codice\": \"RG-3412M\", \"descrizione\": \"Raccordo gomito 3/4 x 1/2 maschio\", \"quantita\": \"50\", \"prezzo_unitario\": \"2,10\", \"importo\": \"105,00\"}, {\"codice\": \"RG-3412F\", \"descrizione\": \"Raccordo gomito 3/4 x 1/2 femmina\", \"quantita\": \"60\", \"prezzo_unitario\": \"2,10\", \"importo\": \"126,00\"}, {\"codice\": \"RG-1212M\", \"descrizione\": \"Raccordo gomito 1/2 x 1/2 maschio\", \"quantita\": \"40\", \"prezzo_unitario\": \"1,75\", \"importo\": \"70,00\"}], \"imponibile\": \"299,00\", \"aliquota_iva\": \"22,0\", \"iva\": \"65,78\", \"totale\": \"364,78\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 23.61,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 23.60572680000041,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1182,
+   "output_tokens": 318
+  },
+  "ricevute": [
+   "{\"fornitore\": \"RACCORDERIA MUGELLO SRL\", \"numero\": \"C-2094\", \"data\": \"11/12/2026\", \"riferimento_ordine\": \"Officine Bellandi Srl\", \"righe\": [{\"codice\": \"RG-3412M\", \"descrizione\": \"Raccordo gomito 3/4 x 1/2 maschio\", \"quantita\": \"50\", \"prezzo_unitario\": \"2,10\", \"importo\": \"105,00\"}, {\"codice\": \"RG-3412F\", \"descrizione\": \"Raccordo gomito 3/4 x 1/2 femmina\", \"quantita\": \"60\", \"prezzo_unitario\": \"2,10\", \"importo\": \"126,00\"}, {\"codice\": \"RG-1212M\", \"descrizione\": \"Raccordo gomito 1/2 x 1/2 maschio\", \"quantita\": \"40\", \"prezzo_unitario\": \"1,75\", \"importo\": \"70,00\"}], \"imponibile\": \"299,00\", \"aliquota_iva\": \"22,0\", \"iva\": \"65,78\", \"totale\": \"364,78\"}"
+  ]
+ }
+}

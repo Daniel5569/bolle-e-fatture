@@ -1,0 +1,50 @@
+{
+ "pratica": "32-mail-formale",
+ "tipo": "fattura",
+ "impronta": "3e428cd3f0c7de94ad09",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T17:02:39+01:00",
+ "risposta": "{\"fornitore\":\"Tubi Bientina Spa\",\"numero\":\"2026/4471\",\"data\":\"15/12/2026\",\"riferimento_ordine\":\"OBS/2026/318\",\"righe\":[{\"codice\":\"TZ-100\",\"descrizione\":\"Tubo zincato 1\\\"\",\"quantita\":\"33\",\"prezzo_unitario\":\"15,00\",\"importo\":\"495,00\"},{\"codice\":\"CV90-1\",\"descrizione\":\"Curva 90 gradi 1\\\"\",\"quantita\":\"18\",\"prezzo_unitario\":\"2,80\",\"importo\":\"50,40\"}],\"imponibile\":\"545,40\",\"aliquota_iva\":\"22\",\"iva\":\"119,99\",\"totale\":\"665,39\"}",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 3.14,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1082,
+   "cache_read_input_tokens": 1395,
+   "output_tokens": 482,
+   "output_tokens_details": {
+    "thinking_tokens": 255
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1082,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 482,
+     "cache_read_input_tokens": 1395,
+     "cache_creation_input_tokens": 1082,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1082
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

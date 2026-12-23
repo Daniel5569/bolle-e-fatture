@@ -1,0 +1,29 @@
+{
+ "pratica": "38-ordine-normale-totale-sbagliato",
+ "tipo": "ddt",
+ "impronta": "2cfc73895b894e16748c",
+ "modello": "Qwen3-4B-Q4_K_M",
+ "quando": "2026-12-22T19:56:00+01:00",
+ "risposta": "{\"fornitore\": \"Idraulica Greve Srl\", \"numero\": \"2290\", \"data\": \"16/12/2026\", \"riferimento_ordine\": \"7/2026-C\", \"righe\": [{\"codice\": \"VLV-34\", \"descrizione\": \"Valvola a sfera 3/4\", \"quantita\": \"20\", \"prezzo_unitario\": \"5\", \"importo\": \"100\"}, {\"codice\": \"FLT-Y1\", \"descrizione\": \"Filtro a Y 1 pollice\", \"quantita\": \"5\", \"prezzo_unitario\": \"5\", \"importo\": \"25\"}], \"imponibile\": \"125\", \"aliquota_iva\": \"22\", \"iva\": \"27,5\", \"totale\": \"152,5\"}",
+ "tentativi": 1,
+ "errore": null,
+ "errore_servizio": false,
+ "secondi": 16.68,
+ "dettagli": {
+  "modelli": [
+   "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "chiamate": 1,
+  "riprove": 0,
+  "secondi_attesa": 0.0,
+  "secondi_risposta": 16.683154400001513,
+  "senza_consumi": 0,
+  "uso": {
+   "input_tokens": 1065,
+   "output_tokens": 205
+  },
+  "ricevute": [
+   "{\"fornitore\": \"Idraulica Greve Srl\", \"numero\": \"2290\", \"data\": \"16/12/2026\", \"riferimento_ordine\": \"7/2026-C\", \"righe\": [{\"codice\": \"VLV-34\", \"descrizione\": \"Valvola a sfera 3/4\", \"quantita\": \"20\", \"prezzo_unitario\": \"5\", \"importo\": \"100\"}, {\"codice\": \"FLT-Y1\", \"descrizione\": \"Filtro a Y 1 pollice\", \"quantita\": \"5\", \"prezzo_unitario\": \"5\", \"importo\": \"25\"}], \"imponibile\": \"125\", \"aliquota_iva\": \"22\", \"iva\": \"27,5\", \"totale\": \"152,5\"}"
+  ]
+ }
+}

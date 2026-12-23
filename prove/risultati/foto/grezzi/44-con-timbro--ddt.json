@@ -1,0 +1,14 @@
+{
+ "pratica": "44-con-timbro",
+ "tipo": "ddt",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:14:31+01:00",
+ "grezzo": "{\"fornitore\": \"Cancelleria Torre Srl\", \"numero\": \"2264\", \"data\": \"04/12/2026\", \"riferimento_ordine\": \"UA-0916\", \"righe\": [{\"codice\": \"CRT-A4-80\", \"descrizione\": \"Carta A4 80 g (risma)\", \"quantita\": \"50\", \"prezzo_unitario\": null, \"importo\": null}, {\"codice\": \"TNR-HX12\", \"descrizione\": \"Toner nero HX12\", \"quantita\": \"4\", \"prezzo_unitario\": null, \"importo\": null}, {\"codice\": \"ETC-7037\", \"descrizione\": \"Etichette 70x37 (100 fg)\", \"quantita\": \"10\", \"prezzo_unitario\": null, \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": null, \"iva\": null, \"totale\": null}",
+ "trascrizione": "Cancelleria Torre Srl\nVia dei Campi 7, 00000 Borgo Finto (RM)\nSpett.le\nOfficine Bellandi Srl\nDocumento di trasporto n. 2264\nData: 04/12/2026\nVostro ordine n. UA-0916\nCodice | Descrizione | Q.tà\nCRT-A4-80 | Carta A4 80 g (risma) | 50\nTNR-HX12 | Toner nero HX12 | 4\nETC-7037 | Etichette 70x37 (100 fg) | 10\n[timbro: MERCE RICEVUTA MAGAZZINO]",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 2.41,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

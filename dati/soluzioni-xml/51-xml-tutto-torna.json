@@ -1,0 +1,49 @@
+{
+ "segnalazioni": [],
+ "fattura": {
+  "fornitore": "Ferramenta Monteverde Srl",
+  "partita_iva": "IT00000000000",
+  "numero": "2026/876",
+  "data": "11/12/2026",
+  "riferimento_ordine": "OA-2026/101",
+  "ddt": [
+   "1187"
+  ],
+  "imponibile": "165,00",
+  "aliquota_iva": "22",
+  "iva": "36,30",
+  "totale": "201,30",
+  "righe": [
+   {
+    "codice": "VT-0830",
+    "descrizione": "Vite testa esagonale 8x30",
+    "quantita": "500",
+    "unita": "PZ",
+    "prezzo_unitario": "0,18",
+    "sconti": null,
+    "importo": "90,00",
+    "aliquota_iva": "22"
+   },
+   {
+    "codice": "DD-0008",
+    "descrizione": "Dado autobloccante M8",
+    "quantita": "500",
+    "unita": "PZ",
+    "prezzo_unitario": "0,09",
+    "sconti": null,
+    "importo": "45,00",
+    "aliquota_iva": "22"
+   },
+   {
+    "codice": "RN-0816",
+    "descrizione": "Rondella piana 8x16",
+    "quantita": "1000",
+    "unita": "PZ",
+    "prezzo_unitario": "0,03",
+    "sconti": null,
+    "importo": "30,00",
+    "aliquota_iva": "22"
+   }
+  ]
+ }
+}

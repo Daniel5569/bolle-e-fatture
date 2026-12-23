@@ -1,0 +1,12 @@
+{
+ "foto": "pag-34.jpg",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:18:39+01:00",
+ "trascrizione": "Trasmissione\nBREZZALTA 125 CRINALE | CATALOGO RICAMBI ED. 1988\n21.0217\nPignone catena\n13 denti | anno 1982-85\n21.0220\nPignone catena\n14 denti | anno 1981-84\n21.0221\nPignone catena\n15 denti | anno 1986-89\n21.0221/B\nCorona posteriore\n44 denti | anno 1982\n21.0231\nCorona posteriore\n46 denti | anno 1982-84\n21.0231/B\nCorona posteriore\n48 denti | anno 1984-85\n21.0233\nCatena\n428 118 maglie | anno 1984\n21.0243\nCatena rinforzata\n428 122 maglie | anno 1987\n21.0253\nGiunto catena\n428 | anno 1983-86\n21.0263\nPattino forcellone\nL 210 mm | anno 1986-88\n21.0265\nTendicatena destro\nM8x62 | anno 1980\n21.0275\nTendicatena sinistro\nM8x62 | anno 1982\n21.0277\nParastrappi\nØ 38x24 | anno 1981-82\n— 34 —",
+ "grezzo": "{\"pagina\": \"34\", \"articoli\": [{\"codice\": \"21.0217\", \"nome\": \"Pignone catena\", \"misure\": \"13 denti\", \"anno\": \"1982-85\"}, {\"codice\": \"21.0220\", \"nome\": \"Pignone catena\", \"misure\": \"14 denti\", \"anno\": \"1981-84\"}, {\"codice\": \"21.0221\", \"nome\": \"Pignone catena\", \"misure\": \"15 denti\", \"anno\": \"1986-89\"}, {\"codice\": \"21.0221/B\", \"nome\": \"Corona posteriore\", \"misure\": \"44 denti\", \"anno\": \"1982\"}, {\"codice\": \"21.0231\", \"nome\": \"Corona posteriore\", \"misure\": \"46 denti\", \"anno\": \"1982-84\"}, {\"codice\": \"21.0231/B\", \"nome\": \"Corona posteriore\", \"misure\": \"48 denti\", \"anno\": \"1984-85\"}, {\"codice\": \"21.0233\", \"nome\": \"Catena\", \"misure\": \"428 118 maglie\", \"anno\": \"1984\"}, {\"codice\": \"21.0243\", \"nome\": \"Catena rinforzata\", \"misure\": \"428 122 maglie\", \"anno\": \"1987\"}, {\"codice\": \"21.0253\", \"nome\": \"Giunto catena\", \"misure\": \"428\", \"anno\": \"1983-86\"}, {\"codice\": \"21.0263\", \"nome\": \"Pattino forcellone\", \"misure\": \"L 210 mm\", \"anno\": \"1986-88\"}, {\"codice\": \"21.0265\", \"nome\": \"Tendicatena destro\", \"misure\": \"M8x62\", \"anno\": \"1980\"}, {\"codice\": \"21.0275\", \"nome\": \"Tendicatena sinistro\", \"misure\": \"M8x62\", \"anno\": \"1982\"}, {\"codice\": \"21.0277\", \"nome\": \"Parastrappi\", \"misure\": \"Ø 38x24\", \"anno\": \"1981-82\"}]}",
+ "errore": null,
+ "secondi": 4.63,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

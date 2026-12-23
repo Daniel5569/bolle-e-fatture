@@ -1,0 +1,13 @@
+Ferramenta Monteverde Srl
+Via dei Campi 7 - 00000 Borgo Finto (RM)   P.IVA 00000000000
+
+DOCUMENTO DI TRASPORTO N. 1187   DEL 09/12/2026
+Spett.le Officine Bellandi Srl, Via della Prova 12, 00000 Borgo Finto (RM)
+Rif. vostro ordine OA-2026/101
+
+CODICE        DESCRIZIONE                         UM     QTA
+VT-0830       Vite testa esagonale 8x30           PZ     500
+DD-0008       Dado autobloccante M8               PZ     500
+RN-0816       Rondella piana 8x16                 PZ    1000
+
+Colli 3   Peso kg 24,5   Porto franco

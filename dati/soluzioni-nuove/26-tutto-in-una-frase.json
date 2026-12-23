@@ -1,0 +1,83 @@
+{
+ "errori": [],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Pneumatica Valdarno Srl",
+   "numero": "1206",
+   "data": "17/12/2026",
+   "riferimento_ordine": null,
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "CIL-32-100",
+     "descrizione": "cilindri",
+     "quantita": "quindici",
+     "prezzo_unitario": "42",
+     "importo": null
+    },
+    {
+     "codice": "GF-14",
+     "descrizione": "gruppi filtro",
+     "quantita": "due",
+     "prezzo_unitario": "68,50",
+     "importo": null
+    }
+   ]
+  },
+  "ddt": {
+   "fornitore": "Pneumatica Valdarno Srl",
+   "numero": "0713",
+   "data": "21/12/2026",
+   "riferimento_ordine": "1206",
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "CIL-32-100",
+     "descrizione": "cilindro 32x100",
+     "quantita": "15",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "GF-14",
+     "descrizione": "gruppo filtro 1/4",
+     "quantita": "2",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ]
+  },
+  "fattura": {
+   "fornitore": "Pneumatica Valdarno Srl",
+   "numero": "0890",
+   "data": "21/12/2026",
+   "riferimento_ordine": "1206",
+   "imponibile": "767,00",
+   "aliquota_iva": "22",
+   "iva": "168,74",
+   "totale": "935,74",
+   "righe": [
+    {
+     "codice": "CIL-32-100",
+     "descrizione": "cilindro 32x100",
+     "quantita": "15",
+     "prezzo_unitario": "42,00",
+     "importo": "630,00"
+    },
+    {
+     "codice": "GF-14",
+     "descrizione": "gruppo filtro 1/4",
+     "quantita": "2",
+     "prezzo_unitario": "68,50",
+     "importo": "137,00"
+    }
+   ]
+  }
+ }
+}

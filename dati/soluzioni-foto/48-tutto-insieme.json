@@ -1,0 +1,208 @@
+{
+ "errori": [],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Colorificio Rupe Srl",
+   "numero": "PO-6618",
+   "data": "05/12/2026",
+   "riferimento_ordine": null,
+   "righe": [
+    {
+     "codice": "SMT-RAL9010",
+     "descrizione": "Smalto bianco RAL 9010 2,5 L",
+     "quantita": "14",
+     "prezzo_unitario": "26,80",
+     "importo": null
+    },
+    {
+     "codice": "RLL-25",
+     "descrizione": "Rullo pelo corto 25 cm",
+     "quantita": "18",
+     "prezzo_unitario": "5,45",
+     "importo": null
+    },
+    {
+     "codice": "NST-50M",
+     "descrizione": "Nastro carta 50 mm",
+     "quantita": "72",
+     "prezzo_unitario": "1,65",
+     "importo": null
+    },
+    {
+     "codice": "PNN-06",
+     "descrizione": "Pennello piatto 60 mm",
+     "quantita": "20",
+     "prezzo_unitario": "3,15",
+     "importo": null
+    }
+   ],
+   "imponibile": null,
+   "aliquota_iva": "22",
+   "iva": null,
+   "totale": null
+  },
+  "ddt": {
+   "fornitore": "Colorificio Rupe Srl",
+   "numero": "DDT/808",
+   "data": "12/12/2026",
+   "riferimento_ordine": "PO-6618",
+   "righe": [
+    {
+     "codice": "SMT-RAL9010",
+     "descrizione": "Smalto bianco RAL 9010 2,5 L",
+     "quantita": "14",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "RLL-25",
+     "descrizione": "Rullo pelo corto 25 cm",
+     "quantita": "18",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "NST-50M",
+     "descrizione": "Nastro carta 50 mm",
+     "quantita": "72",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "PNN-06",
+     "descrizione": "Pennello piatto 60 mm",
+     "quantita": "20",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ],
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null
+  },
+  "fattura": {
+   "fornitore": "Colorificio Rupe Srl",
+   "numero": "2026-0390",
+   "data": "16/12/2026",
+   "riferimento_ordine": "PO-6618",
+   "righe": [
+    {
+     "codice": "SMT-RAL9010",
+     "descrizione": "Smalto bianco RAL 9010 2,5 L",
+     "quantita": "14",
+     "prezzo_unitario": "26,80",
+     "importo": "375,20"
+    },
+    {
+     "codice": "RLL-25",
+     "descrizione": "Rullo pelo corto 25 cm",
+     "quantita": "18",
+     "prezzo_unitario": "5,45",
+     "importo": "98,10"
+    },
+    {
+     "codice": "NST-50M",
+     "descrizione": "Nastro carta 50 mm",
+     "quantita": "72",
+     "prezzo_unitario": "1,65",
+     "importo": "118,80"
+    },
+    {
+     "codice": "PNN-06",
+     "descrizione": "Pennello piatto 60 mm",
+     "quantita": "20",
+     "prezzo_unitario": "3,15",
+     "importo": "63,00"
+    }
+   ],
+   "imponibile": "655,10",
+   "aliquota_iva": "22",
+   "iva": "144,12",
+   "totale": "799,22"
+  }
+ },
+ "danni": {
+  "ordine": [
+   [
+    "penna",
+    "chiamare Paolo",
+    700,
+    1180,
+    48
+   ],
+   [
+    "storta",
+    4,
+    0.04,
+    12
+   ],
+   [
+    "ombra",
+    0.5,
+    30
+   ],
+   [
+    "sfoca",
+    2.2
+   ]
+  ],
+  "ddt": [
+   [
+    "timbro",
+    "RICEVUTO",
+    900,
+    560,
+    9
+   ],
+   [
+    "piega",
+    850,
+    0.4,
+    6
+   ],
+   [
+    "storta",
+    -5,
+    0.05,
+    13
+   ],
+   [
+    "ombra",
+    0.55,
+    100
+   ],
+   [
+    "sfoca",
+    2.3
+   ]
+  ],
+  "fattura": [
+   [
+    "piega",
+    900,
+    0.4,
+    -5
+   ],
+   [
+    "storta",
+    5,
+    0.05,
+    14
+   ],
+   [
+    "ombra",
+    0.6,
+    -40
+   ],
+   [
+    "sfoca",
+    2.4
+   ],
+   [
+    "rumore",
+    6
+   ]
+  ]
+ }
+}

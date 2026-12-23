@@ -1,0 +1,16 @@
+FATTURA
+Numero: FA/3300
+Data: 18/12/2026
+Mittente: Utensileria Pratomagno Srl
+Destinatario: Officine Bellandi Srl
+Vs. ordine n. OA-2026/133
+
+1) Punta HSS 10 mm - art. PU-HSS10
+   Q.tà 25 pz   Prezzo unit. € 4,40   Importo € 110,00
+2) Disco taglio 125 mm - art. DT-125
+   Q.tà 100 pz   Prezzo unit. € 1,05   Importo € 105,00
+
+Imponibile € 215,00
+IVA 22% € 47,30
+Totale da pagare € 262,30
+

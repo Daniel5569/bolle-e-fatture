@@ -1,0 +1,10 @@
+Elettronica Cecina Srl
+Fattura n. 2119 - 17/12/2026
+Cliente: Officine Bellandi Srl - ordine 26-1187 - DDT 3307
+
+SNS-PT100  Sonda PT100 cavo 2 m    40 pz   9,50   380,00
+CNT-M12    Connettore M12 4 poli   40 pz   3,75   150,00
+
+Imponibile 530,00
+IVA 22% 116,60
+Totale 646,60

@@ -1,0 +1,10 @@
+Tubi Bientina Spa                         FATTURA 2026/4471 del 15/12/2026
+Spett.le Officine Bellandi Srl              Rif. OBS/2026/318
+
+Codice     Descrizione                      Quantità   Prezzo    Importo
+TZ-100     Tubo zincato 1"                  33         15,00     495,00
+CV90-1     Curva 90 gradi 1"                18         2,80      50,40
+
+Imponibile                                                       545,40
+IVA 22%                                                          119,99
+Totale                                                           665,39

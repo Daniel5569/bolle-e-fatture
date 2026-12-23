@@ -1,0 +1,83 @@
+{
+ "errori": [],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Cuscinetti Merse Srl",
+   "numero": "PO-5540",
+   "data": "15 dicembre 2026",
+   "riferimento_ordine": null,
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "6204-2RS",
+     "descrizione": "cuscinetti",
+     "quantita": "sessanta",
+     "prezzo_unitario": "4,35",
+     "importo": null
+    },
+    {
+     "codice": "UCP-205",
+     "descrizione": "supporti",
+     "quantita": "otto",
+     "prezzo_unitario": "11,90",
+     "importo": null
+    }
+   ]
+  },
+  "ddt": {
+   "fornitore": "CUSCINETTI MERSE SRL",
+   "numero": "12044",
+   "data": "17/12/2026",
+   "riferimento_ordine": "PO-5540",
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null,
+   "righe": [
+    {
+     "codice": "6204-2RS",
+     "descrizione": "Cuscinetto a sfere 20x47x14",
+     "quantita": "60",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "UCP-205",
+     "descrizione": "Supporto ritto albero 25",
+     "quantita": "8",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ]
+  },
+  "fattura": {
+   "fornitore": "CUSCINETTI MERSE SRL",
+   "numero": "8816",
+   "data": "18/12/2026",
+   "riferimento_ordine": "PO-5540",
+   "imponibile": "356,20",
+   "aliquota_iva": "22",
+   "iva": "78,36",
+   "totale": "434,56",
+   "righe": [
+    {
+     "codice": "6204-2RS",
+     "descrizione": "Cuscinetto a sfere 20x47x14",
+     "quantita": "60",
+     "prezzo_unitario": "4,35",
+     "importo": "261,00"
+    },
+    {
+     "codice": "UCP-205",
+     "descrizione": "Supporto ritto albero 25",
+     "quantita": "8",
+     "prezzo_unitario": "11,90",
+     "importo": "95,20"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "foto": "pag-37.jpg",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:18:45+01:00",
+ "trascrizione": "BREZZALTA 125 CRINALE | CATALOGO RICAMBI ED. 1988\nFreni\nN. codice | Denominazione | Misure | Anno\n41.0368 | Disco freno anteriore | Ø 240x4,0 | 1986-88\n41.0368/B | Disco freno posteriore | Ø 220x4,0 | ″\n41.0371 | Pastiglie anteriori | 61x42x9,5 | ″\n41.0372 | Pastiglie posteriori | 52x40x8,0 | ″\n41.0375 | Ganasce freno | Ø 130x28 | 1980\n41.0385 | Molla ganasce | L 47 mm | ″\n41.0388 | Pompa freno anteriore | Ø 12,7 mm | ″\n41.0388/B | Tubo freno anteriore | L 890 mm | ″\n41.0390 | Tubo freno posteriore | L 470 mm | 1980-83\n41.0391 | Pistoncino pinza | Ø 30x26 | ″\n41.0393 | Serie guarnizioni pinza | Ø 30 mm | ″\n41.0403 | Vite di spurgo | M8x1,25 | ″\n41.0404 | Cavo freno anteriore | L 1145 mm | ″\n— 37 —",
+ "grezzo": "{\"pagina\": \"37\", \"articoli\": [{\"codice\": \"41.0368\", \"nome\": \"Disco freno anteriore\", \"misure\": \"Ø 240x4,0\", \"anno\": \"1986-88\"}, {\"codice\": \"41.0368/B\", \"nome\": \"Disco freno posteriore\", \"misure\": \"Ø 220x4,0\", \"anno\": \"1986-88\"}, {\"codice\": \"41.0371\", \"nome\": \"Pastiglie anteriori\", \"misure\": \"61x42x9,5\", \"anno\": \"1986-88\"}, {\"codice\": \"41.0372\", \"nome\": \"Pastiglie posteriori\", \"misure\": \"52x40x8,0\", \"anno\": \"1986-88\"}, {\"codice\": \"41.0375\", \"nome\": \"Ganasce freno\", \"misure\": \"Ø 130x28\", \"anno\": \"1980\"}, {\"codice\": \"41.0385\", \"nome\": \"Molla ganasce\", \"misure\": \"L 47 mm\", \"anno\": \"1980\"}, {\"codice\": \"41.0388\", \"nome\": \"Pompa freno anteriore\", \"misure\": \"Ø 12,7 mm\", \"anno\": \"1980\"}, {\"codice\": \"41.0388/B\", \"nome\": \"Tubo freno anteriore\", \"misure\": \"L 890 mm\", \"anno\": \"1980\"}, {\"codice\": \"41.0390\", \"nome\": \"Tubo freno posteriore\", \"misure\": \"L 470 mm\", \"anno\": \"1980-83\"}, {\"codice\": \"41.0391\", \"nome\": \"Pistoncino pinza\", \"misure\": \"Ø 30x26\", \"anno\": \"1980-83\"}, {\"codice\": \"41.0393\", \"nome\": \"Serie guarnizioni pinza\", \"misure\": \"Ø 30 mm\", \"anno\": \"1980-83\"}, {\"codice\": \"41.0403\", \"nome\": \"Vite di spurgo\", \"misure\": \"M8x1,25\", \"anno\": \"1980-83\"}, {\"codice\": \"41.0404\", \"nome\": \"Cavo freno anteriore\", \"misure\": \"L 1145 mm\", \"anno\": \"1980-83\"}]}",
+ "errore": null,
+ "secondi": 4.24,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

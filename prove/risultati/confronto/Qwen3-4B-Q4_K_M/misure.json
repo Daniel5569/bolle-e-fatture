@@ -1,0 +1,5473 @@
+{
+ "impostazioni": {
+  "base_url": "http://127.0.0.1:8091/v1",
+  "modello": "Qwen3-4B-Q4_K_M",
+  "extra": {
+   "max_tokens": 2000,
+   "chat_template_kwargs": {
+    "enable_thinking": false
+   }
+  },
+  "istruzioni": "b9e6cd8898935127906b",
+  "formato": "json_schema",
+  "iniziata": "2026-12-22T19:32:13+01:00"
+ },
+ "totale": {
+  "documenti": 77,
+  "documenti_non_letti": 0,
+  "documenti_mancanti": 0,
+  "campi_giusti": 946,
+  "campi_totali": 1288,
+  "errori_trovati": 16,
+  "errori_attesi": 18,
+  "importi_errore_giusti": 15,
+  "falsi_allarmi": 306,
+  "valori_scritti_dal_modello": 1435,
+  "valori_non_presenti_nel_testo": 254,
+  "campi_vuoti_riempiti_dal_modello": 319,
+  "campi_sbagliati_passati_per_buoni": 83,
+  "token_entrata": 90201,
+  "token_uscita": 18371,
+  "riletture": 0,
+  "riprove": 0,
+  "senza_consumi": 0,
+  "persi_per_il_servizio": 0,
+  "secondi_mediana": 18.8,
+  "secondi_medi": 19.1,
+  "secondi_max": 23.6
+ },
+ "gruppi": {
+  "base": {
+   "data": "2026-12-22T19:56:53+01:00",
+   "modelli": [
+    "Qwen3-4B-Q4_K_M.gguf"
+   ],
+   "documenti": 35,
+   "documenti_non_letti": 0,
+   "documenti_mancanti": 0,
+   "campi_giusti": 469,
+   "campi_totali": 588,
+   "errori_trovati": 7,
+   "errori_attesi": 8,
+   "importi_errore_giusti": 7,
+   "falsi_allarmi": 113,
+   "valori_scritti_dal_modello": 656,
+   "valori_non_presenti_nel_testo": 88,
+   "valori_lontani_dal_loro_articolo": 0,
+   "campi_vuoti_riempiti_dal_modello": 115,
+   "campi_sbagliati_passati_per_buoni": 31,
+   "secondi_medi_per_documento": 19.6,
+   "secondi_max_per_documento": 23.32,
+   "campi_sbagliati": [
+    {
+     "pratica": "01-tutto-torna",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "null",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "01-tutto-torna",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "null",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "01-tutto-torna",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "null",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "01-tutto-torna",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "null",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "01-tutto-torna",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "01-tutto-torna",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "01-tutto-torna",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "01-tutto-torna",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "01-tutto-torna",
+     "documento": "ddt",
+     "campo": "righe.2.prezzo_unitario",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "01-tutto-torna",
+     "documento": "ddt",
+     "campo": "righe.2.importo",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "02-consegna-parziale",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "1512,50",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "02-consegna-parziale",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "02-consegna-parziale",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "332,75",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "02-consegna-parziale",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "1845,25",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "02-consegna-parziale",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "12,50",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "02-consegna-parziale",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "312,50",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "02-consegna-parziale",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "10,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "02-consegna-parziale",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "1200,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "03-ordine-via-email",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "684,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "03-ordine-via-email",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "03-ordine-via-email",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "150,48",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "03-ordine-via-email",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "834,48",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "03-ordine-via-email",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "12,50",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "03-ordine-via-email",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "300,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "03-ordine-via-email",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "5,20",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "03-ordine-via-email",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "312,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "03-ordine-via-email",
+     "documento": "ddt",
+     "campo": "righe.2.prezzo_unitario",
+     "letto": "18,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "03-ordine-via-email",
+     "documento": "ddt",
+     "campo": "righe.2.importo",
+     "letto": "72,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "03-ordine-via-email",
+     "documento": "ordine",
+     "campo": "imponibile",
+     "letto": "467,60",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "03-ordine-via-email",
+     "documento": "ordine",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "03-ordine-via-email",
+     "documento": "ordine",
+     "campo": "iva",
+     "letto": "102,87",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "03-ordine-via-email",
+     "documento": "ordine",
+     "campo": "totale",
+     "letto": "570,47",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "03-ordine-via-email",
+     "documento": "ordine",
+     "campo": "righe.0.importo",
+     "letto": "246,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "03-ordine-via-email",
+     "documento": "ordine",
+     "campo": "righe.1.importo",
+     "letto": "155,60",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "03-ordine-via-email",
+     "documento": "ordine",
+     "campo": "righe.2.importo",
+     "letto": "66,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "04-importi-grandi",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "4.180",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "04-importi-grandi",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "20",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "04-importi-grandi",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "836",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "04-importi-grandi",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "5016",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "04-importi-grandi",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "04-importi-grandi",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "04-importi-grandi",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "04-importi-grandi",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "05-prezzo-cambiato",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "null",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "05-prezzo-cambiato",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "null",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "05-prezzo-cambiato",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "null",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "05-prezzo-cambiato",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "null",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "05-prezzo-cambiato",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "05-prezzo-cambiato",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "05-prezzo-cambiato",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "05-prezzo-cambiato",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "06-quantita-diversa",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "Bancali 2",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "06-quantita-diversa",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "Peso kg 210",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "06-quantita-diversa",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "Bancali 2",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "06-quantita-diversa",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "Peso kg 210",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "06-quantita-diversa",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "06-quantita-diversa",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "06-quantita-diversa",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "06-quantita-diversa",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "06-quantita-diversa",
+     "documento": "ordine",
+     "campo": "numero",
+     "letto": "null",
+     "atteso": "OA-2026/115",
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "06-quantita-diversa",
+     "documento": "ordine",
+     "campo": "riferimento_ordine",
+     "letto": "null",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "06-quantita-diversa",
+     "documento": "ordine",
+     "campo": "imponibile",
+     "letto": "486,80",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "06-quantita-diversa",
+     "documento": "ordine",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "06-quantita-diversa",
+     "documento": "ordine",
+     "campo": "iva",
+     "letto": "107,09",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "06-quantita-diversa",
+     "documento": "ordine",
+     "campo": "totale",
+     "letto": "593,89",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "06-quantita-diversa",
+     "documento": "ordine",
+     "campo": "righe.0.importo",
+     "letto": "368,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "06-quantita-diversa",
+     "documento": "ordine",
+     "campo": "righe.1.importo",
+     "letto": "118,80",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "07-riga-in-piu",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "0",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "07-riga-in-piu",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "0",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "07-riga-in-piu",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "0",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "07-riga-in-piu",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "0",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "07-riga-in-piu",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "0",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "07-riga-in-piu",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "0",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "07-riga-in-piu",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "0",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "07-riga-in-piu",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "0",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "07-riga-in-piu",
+     "documento": "ordine",
+     "campo": "riferimento_ordine",
+     "letto": "null",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "08-iva-sbagliata",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "305,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "08-iva-sbagliata",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "08-iva-sbagliata",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "67,10",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "08-iva-sbagliata",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "372,10",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "08-iva-sbagliata",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "12,50",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "08-iva-sbagliata",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "225,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "08-iva-sbagliata",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "8,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "08-iva-sbagliata",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "80,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "09-codice-scritto-male",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "887,50",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "09-codice-scritto-male",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "09-codice-scritto-male",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "195,25",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "09-codice-scritto-male",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "1082,75",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "09-codice-scritto-male",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "12,50",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "09-codice-scritto-male",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "625,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "09-codice-scritto-male",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "8,75",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "09-codice-scritto-male",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "262,50",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "10-data-mancante",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "0",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "10-data-mancante",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "10-data-mancante",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "0",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "10-data-mancante",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "0",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "10-data-mancante",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "10-data-mancante",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "10-data-mancante",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "10-data-mancante",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "10-data-mancante",
+     "documento": "fattura",
+     "campo": "data",
+     "letto": "15/12/2026",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "10-data-mancante",
+     "documento": "ordine",
+     "campo": "fornitore",
+     "letto": "Officine Bellandi Srl",
+     "atteso": "Tessuti da Lavoro Ombrone Srl",
+     "stato": "ok"
+    },
+    {
+     "pratica": "11-totale-che-non-torna",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "6000,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "11-totale-che-non-torna",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "11-totale-che-non-torna",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "1320,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "11-totale-che-non-torna",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "7320,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "11-totale-che-non-torna",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "12,50",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "11-totale-che-non-torna",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "3750,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "11-totale-che-non-torna",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "250,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "11-totale-che-non-torna",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "2250,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "11-totale-che-non-torna",
+     "documento": "fattura",
+     "campo": "righe.1.quantita",
+     "letto": "50",
+     "atteso": "9",
+     "stato": "ok"
+    },
+    {
+     "pratica": "11-totale-che-non-torna",
+     "documento": "ordine",
+     "campo": "numero",
+     "letto": "null",
+     "atteso": "OA-2026/130",
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "11-totale-che-non-torna",
+     "documento": "ordine",
+     "campo": "riferimento_ordine",
+     "letto": "null",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "11-totale-che-non-torna",
+     "documento": "ordine",
+     "campo": "imponibile",
+     "letto": "363,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "11-totale-che-non-torna",
+     "documento": "ordine",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "11-totale-che-non-torna",
+     "documento": "ordine",
+     "campo": "iva",
+     "letto": "79,86",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "11-totale-che-non-torna",
+     "documento": "ordine",
+     "campo": "totale",
+     "letto": "442,86",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "11-totale-che-non-torna",
+     "documento": "ordine",
+     "campo": "righe.0.importo",
+     "letto": "66,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "11-totale-che-non-torna",
+     "documento": "ordine",
+     "campo": "righe.1.importo",
+     "letto": "297,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    }
+   ],
+   "casi": [
+    {
+     "pratica": "01-tutto-torna",
+     "attesi": [],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)"
+     ]
+    },
+    {
+     "pratica": "02-consegna-parziale",
+     "attesi": [],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)"
+     ]
+    },
+    {
+     "pratica": "03-ordine-via-email",
+     "attesi": [],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: imponibile (ordine)",
+      "Da controllare: aliquota IVA (ordine)",
+      "Da controllare: importo IVA (ordine)",
+      "Da controllare: totale (ordine)",
+      "Da controllare: importo (ordine)",
+      "Da controllare: importo (ordine)",
+      "Da controllare: importo (ordine)"
+     ]
+    },
+    {
+     "pratica": "04-importi-grandi",
+     "attesi": [],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)"
+     ]
+    },
+    {
+     "pratica": "05-prezzo-cambiato",
+     "attesi": [
+      {
+       "tipo": "prezzo",
+       "documento": "fattura",
+       "euro": "60.00"
+      }
+     ],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "prezzo",
+       "titolo": "Prezzo diverso: CV-3G25",
+       "euro": "60.00",
+       "livello": "errore"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)"
+     ]
+    },
+    {
+     "pratica": "06-quantita-diversa",
+     "attesi": [
+      {
+       "tipo": "quantita",
+       "documento": "fattura",
+       "euro": "46.00"
+      }
+     ],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: numero (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: riferimento all'ordine (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "quantita",
+       "titolo": "Quantità diversa: SC-403030",
+       "euro": "46.00",
+       "livello": "errore"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: numero (ordine)",
+      "Da controllare: riferimento all'ordine (ordine)",
+      "Da controllare: imponibile (ordine)",
+      "Da controllare: aliquota IVA (ordine)",
+      "Da controllare: importo IVA (ordine)",
+      "Da controllare: totale (ordine)",
+      "Da controllare: importo (ordine)",
+      "Da controllare: importo (ordine)"
+     ]
+    },
+    {
+     "pratica": "07-riga-in-piu",
+     "attesi": [
+      {
+       "tipo": "riga_in_piu",
+       "documento": "fattura",
+       "euro": "87.00"
+      }
+     ],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: riferimento all'ordine (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "riga_in_piu",
+       "titolo": "Riga in più in fattura: DS-SAP",
+       "euro": "87.00",
+       "livello": "errore"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: riferimento all'ordine (ordine)"
+     ]
+    },
+    {
+     "pratica": "08-iva-sbagliata",
+     "attesi": [
+      {
+       "tipo": "iva",
+       "documento": "fattura",
+       "euro": "18.25"
+      }
+     ],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "iva",
+       "titolo": "IVA calcolata male",
+       "euro": "18.25",
+       "livello": "errore"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)"
+     ]
+    },
+    {
+     "pratica": "09-codice-scritto-male",
+     "attesi": [
+      {
+       "tipo": "codice_diverso",
+       "documento": "fattura",
+       "euro": "0.00"
+      }
+     ],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "codice_diverso",
+       "titolo": "Codice scritto diverso: CU-6240-2RS",
+       "euro": "0.00",
+       "livello": "errore"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)"
+     ]
+    },
+    {
+     "pratica": "10-data-mancante",
+     "attesi": [
+      {
+       "tipo": "campo_mancante",
+       "documento": "fattura",
+       "euro": null
+      }
+     ],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "fornitore_diverso",
+       "titolo": "Il fornitore non è lo stesso in tutti i documenti",
+       "euro": null,
+       "livello": "errore"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Il fornitore non è lo stesso in tutti i documenti"
+     ]
+    },
+    {
+     "pratica": "11-totale-che-non-torna",
+     "attesi": [
+      {
+       "tipo": "totale",
+       "documento": "fattura",
+       "euro": "20.00"
+      }
+     ],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: numero (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: riferimento all'ordine (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "quantita",
+       "titolo": "Quantità diversa: TP-PVC20",
+       "euro": "1353.00",
+       "livello": "errore"
+      },
+      {
+       "tipo": "importo_riga",
+       "titolo": "Importo di riga sbagliato: TP-PVC20",
+       "euro": "-1353.00",
+       "livello": "errore"
+      },
+      {
+       "tipo": "totale",
+       "titolo": "Il totale non torna",
+       "euro": "20.00",
+       "livello": "errore"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: numero (ordine)",
+      "Da controllare: riferimento all'ordine (ordine)",
+      "Da controllare: imponibile (ordine)",
+      "Da controllare: aliquota IVA (ordine)",
+      "Da controllare: importo IVA (ordine)",
+      "Da controllare: totale (ordine)",
+      "Da controllare: importo (ordine)",
+      "Da controllare: importo (ordine)",
+      "Quantità diversa: TP-PVC20",
+      "Importo di riga sbagliato: TP-PVC20"
+     ]
+    },
+    {
+     "pratica": "12-ddt-mancante",
+     "attesi": [
+      {
+       "tipo": "documento_mancante",
+       "documento": "ddt",
+       "euro": null
+      }
+     ],
+     "segnalati": [
+      {
+       "tipo": "documento_mancante",
+       "titolo": "Manca il DDT",
+       "euro": null,
+       "livello": "errore"
+      }
+     ],
+     "falsi_allarmi": []
+    }
+   ],
+   "token_entrata": 42565,
+   "token_uscita": 8570,
+   "riletture": 0,
+   "riprove": 0,
+   "senza_consumi": 0,
+   "persi_per_il_servizio": 0
+  },
+  "nuove": {
+   "data": "2026-12-22T19:56:53+01:00",
+   "modelli": [
+    "Qwen3-4B-Q4_K_M.gguf"
+   ],
+   "documenti": 18,
+   "documenti_non_letti": 0,
+   "documenti_mancanti": 0,
+   "campi_giusti": 205,
+   "campi_totali": 300,
+   "errori_trovati": 4,
+   "errori_attesi": 5,
+   "importi_errore_giusti": 3,
+   "falsi_allarmi": 78,
+   "valori_scritti_dal_modello": 334,
+   "valori_non_presenti_nel_testo": 65,
+   "valori_lontani_dal_loro_articolo": 0,
+   "campi_vuoti_riempiti_dal_modello": 88,
+   "campi_sbagliati_passati_per_buoni": 30,
+   "secondi_medi_per_documento": 19.1,
+   "secondi_max_per_documento": 23.61,
+   "campi_sbagliati": [
+    {
+     "pratica": "21-due-errori-insieme",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "NR",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "21-due-errori-insieme",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "NR",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "21-due-errori-insieme",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "NR",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "21-due-errori-insieme",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "NR",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "21-due-errori-insieme",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "NR",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "21-due-errori-insieme",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "NR",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "21-due-errori-insieme",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "NR",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "21-due-errori-insieme",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "NR",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "21-due-errori-insieme",
+     "documento": "ordine",
+     "campo": "imponibile",
+     "letto": "0,35",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "21-due-errori-insieme",
+     "documento": "ordine",
+     "campo": "iva",
+     "letto": "0",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "21-due-errori-insieme",
+     "documento": "ordine",
+     "campo": "totale",
+     "letto": "0",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "21-due-errori-insieme",
+     "documento": "ordine",
+     "campo": "righe.0.importo",
+     "letto": "0,35",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "21-due-errori-insieme",
+     "documento": "ordine",
+     "campo": "righe.1.importo",
+     "letto": "5,00",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "22-decimali-e-chili",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "1.562,5",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "22-decimali-e-chili",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "22-decimali-e-chili",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "343,75",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "22-decimali-e-chili",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "1.906,25",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "22-decimali-e-chili",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "KG",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "22-decimali-e-chili",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "1.250,5",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "22-decimali-e-chili",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "KG",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "22-decimali-e-chili",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "312,0",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "22-decimali-e-chili",
+     "documento": "fattura",
+     "campo": "riferimento_ordine",
+     "letto": "448-26 - DDT 12-0098",
+     "atteso": "448-26",
+     "stato": "ok"
+    },
+    {
+     "pratica": "22-decimali-e-chili",
+     "documento": "ordine",
+     "campo": "imponibile",
+     "letto": "1.845,33",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "22-decimali-e-chili",
+     "documento": "ordine",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "22-decimali-e-chili",
+     "documento": "ordine",
+     "campo": "iva",
+     "letto": "405,97",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "22-decimali-e-chili",
+     "documento": "ordine",
+     "campo": "totale",
+     "letto": "2.251,30",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "22-decimali-e-chili",
+     "documento": "ordine",
+     "campo": "righe.0.importo",
+     "letto": "1.331,25",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "22-decimali-e-chili",
+     "documento": "ordine",
+     "campo": "righe.1.importo",
+     "letto": "514,08",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "23-ordini-nel-documento",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "86",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "23-ordini-nel-documento",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "23-ordini-nel-documento",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "19",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "23-ordini-nel-documento",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "86",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "23-ordini-nel-documento",
+     "documento": "ddt",
+     "campo": "righe.0.quantita",
+     "letto": "400",
+     "atteso": "80",
+     "stato": "ok"
+    },
+    {
+     "pratica": "23-ordini-nel-documento",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "80",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "23-ordini-nel-documento",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "80",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "23-ordini-nel-documento",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "6",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "23-ordini-nel-documento",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "6",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "23-ordini-nel-documento",
+     "documento": "fattura",
+     "campo": "righe.0.quantita",
+     "letto": "400",
+     "atteso": "80",
+     "stato": "ok"
+    },
+    {
+     "pratica": "23-ordini-nel-documento",
+     "documento": "ordine",
+     "campo": "imponibile",
+     "letto": "1886,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "23-ordini-nel-documento",
+     "documento": "ordine",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "23-ordini-nel-documento",
+     "documento": "ordine",
+     "campo": "iva",
+     "letto": "414,92",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "23-ordini-nel-documento",
+     "documento": "ordine",
+     "campo": "totale",
+     "letto": "2300,92}",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "23-ordini-nel-documento",
+     "documento": "ordine",
+     "campo": "righe.0.quantita",
+     "letto": "400",
+     "atteso": "80",
+     "stato": "ok"
+    },
+    {
+     "pratica": "23-ordini-nel-documento",
+     "documento": "ordine",
+     "campo": "righe.0.importo",
+     "letto": "1800,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "23-ordini-nel-documento",
+     "documento": "ordine",
+     "campo": "righe.1.quantita",
+     "letto": "5",
+     "atteso": "6",
+     "stato": "ok"
+    },
+    {
+     "pratica": "23-ordini-nel-documento",
+     "documento": "ordine",
+     "campo": "righe.1.importo",
+     "letto": "86,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "24-manca-un-prezzo",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "3000,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "24-manca-un-prezzo",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "24-manca-un-prezzo",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "660,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "24-manca-un-prezzo",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "3660,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "24-manca-un-prezzo",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "12,50",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "24-manca-un-prezzo",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "1875,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "24-manca-un-prezzo",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "12,50",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "24-manca-un-prezzo",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "1125,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "24-manca-un-prezzo",
+     "documento": "fattura",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "[macchia]",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "24-manca-un-prezzo",
+     "documento": "ordine",
+     "campo": "imponibile",
+     "letto": "172.2",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "24-manca-un-prezzo",
+     "documento": "ordine",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "24-manca-un-prezzo",
+     "documento": "ordine",
+     "campo": "iva",
+     "letto": "37.884",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "24-manca-un-prezzo",
+     "documento": "ordine",
+     "campo": "totale",
+     "letto": "210.084",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "24-manca-un-prezzo",
+     "documento": "ordine",
+     "campo": "righe.0.importo",
+     "letto": "93",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "24-manca-un-prezzo",
+     "documento": "ordine",
+     "campo": "righe.1.importo",
+     "letto": "79.2",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "25-codici-quasi-uguali",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "1750,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "25-codici-quasi-uguali",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "25-codici-quasi-uguali",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "385,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "25-codici-quasi-uguali",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "2135,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "25-codici-quasi-uguali",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "12,50",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "25-codici-quasi-uguali",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "625,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "25-codici-quasi-uguali",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "12,50",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "25-codici-quasi-uguali",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "625,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "25-codici-quasi-uguali",
+     "documento": "ddt",
+     "campo": "righe.2.prezzo_unitario",
+     "letto": "12,50",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "25-codici-quasi-uguali",
+     "documento": "ddt",
+     "campo": "righe.2.importo",
+     "letto": "500,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "25-codici-quasi-uguali",
+     "documento": "ordine",
+     "campo": "riferimento_ordine",
+     "letto": "Officine Bellandi Srl",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "25-codici-quasi-uguali",
+     "documento": "ordine",
+     "campo": "imponibile",
+     "letto": "299,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "25-codici-quasi-uguali",
+     "documento": "ordine",
+     "campo": "aliquota_iva",
+     "letto": "22,0",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "25-codici-quasi-uguali",
+     "documento": "ordine",
+     "campo": "iva",
+     "letto": "65,78",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "25-codici-quasi-uguali",
+     "documento": "ordine",
+     "campo": "totale",
+     "letto": "364,78",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "25-codici-quasi-uguali",
+     "documento": "ordine",
+     "campo": "righe.0.importo",
+     "letto": "105,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "25-codici-quasi-uguali",
+     "documento": "ordine",
+     "campo": "righe.1.importo",
+     "letto": "126,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "25-codici-quasi-uguali",
+     "documento": "ordine",
+     "campo": "righe.2.importo",
+     "letto": "70,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "26-tutto-in-una-frase",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "17",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "26-tutto-in-una-frase",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "26-tutto-in-una-frase",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "3,74",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "26-tutto-in-una-frase",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "20,74",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "26-tutto-in-una-frase",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "15",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "26-tutto-in-una-frase",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "15",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "26-tutto-in-una-frase",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "2",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "26-tutto-in-una-frase",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "2",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "26-tutto-in-una-frase",
+     "documento": "ordine",
+     "campo": "imponibile",
+     "letto": "767,5",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "26-tutto-in-una-frase",
+     "documento": "ordine",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "26-tutto-in-una-frase",
+     "documento": "ordine",
+     "campo": "iva",
+     "letto": "168,85",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "26-tutto-in-una-frase",
+     "documento": "ordine",
+     "campo": "totale",
+     "letto": "936,35",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "26-tutto-in-una-frase",
+     "documento": "ordine",
+     "campo": "righe.0.quantita",
+     "letto": "15",
+     "atteso": "quindici",
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "26-tutto-in-una-frase",
+     "documento": "ordine",
+     "campo": "righe.0.importo",
+     "letto": "630",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "26-tutto-in-una-frase",
+     "documento": "ordine",
+     "campo": "righe.1.quantita",
+     "letto": "2",
+     "atteso": "due",
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "26-tutto-in-una-frase",
+     "documento": "ordine",
+     "campo": "righe.1.importo",
+     "letto": "137",
+     "atteso": null,
+     "stato": "non_trovato"
+    }
+   ],
+   "casi": [
+    {
+     "pratica": "21-due-errori-insieme",
+     "attesi": [
+      {
+       "tipo": "prezzo",
+       "documento": "fattura",
+       "euro": "12.00"
+      },
+      {
+       "tipo": "quantita",
+       "documento": "fattura",
+       "euro": "30.00"
+      }
+     ],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "prezzo",
+       "titolo": "Prezzo diverso: BLZ-1260",
+       "euro": "12.00",
+       "livello": "errore"
+      },
+      {
+       "tipo": "quantita",
+       "titolo": "Quantità diversa: BRG-M16",
+       "euro": "30.00",
+       "livello": "errore"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: importo IVA (ordine)",
+      "Da controllare: totale (ordine)"
+     ]
+    },
+    {
+     "pratica": "22-decimali-e-chili",
+     "attesi": [],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: imponibile (ordine)",
+      "Da controllare: aliquota IVA (ordine)",
+      "Da controllare: importo IVA (ordine)",
+      "Da controllare: totale (ordine)",
+      "Da controllare: importo (ordine)",
+      "Da controllare: importo (ordine)"
+     ]
+    },
+    {
+     "pratica": "23-ordini-nel-documento",
+     "attesi": [
+      {
+       "tipo": "prezzo",
+       "documento": "fattura",
+       "euro": "40.00"
+      }
+     ],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "prezzo",
+       "titolo": "Prezzo diverso: RAL7016-1",
+       "euro": "200.00",
+       "livello": "errore"
+      },
+      {
+       "tipo": "quantita",
+       "titolo": "Quantità diversa: DIL-5",
+       "euro": "17.20",
+       "livello": "errore"
+      },
+      {
+       "tipo": "importo_riga",
+       "titolo": "Importo di riga sbagliato: RAL7016-1",
+       "euro": "-1600.00",
+       "livello": "errore"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: imponibile (ordine)",
+      "Da controllare: aliquota IVA (ordine)",
+      "Da controllare: importo IVA (ordine)",
+      "Da controllare: totale (ordine)",
+      "Da controllare: importo (ordine)",
+      "Da controllare: importo (ordine)",
+      "Quantità diversa: DIL-5",
+      "Importo di riga sbagliato: RAL7016-1"
+     ]
+    },
+    {
+     "pratica": "24-manca-un-prezzo",
+     "attesi": [
+      {
+       "tipo": "campo_mancante",
+       "documento": "fattura",
+       "euro": null
+      }
+     ],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (fattura)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (fattura)",
+      "Da controllare: imponibile (ordine)",
+      "Da controllare: aliquota IVA (ordine)",
+      "Da controllare: importo IVA (ordine)",
+      "Da controllare: totale (ordine)",
+      "Da controllare: importo (ordine)",
+      "Da controllare: importo (ordine)"
+     ]
+    },
+    {
+     "pratica": "25-codici-quasi-uguali",
+     "attesi": [
+      {
+       "tipo": "quantita",
+       "documento": "fattura",
+       "euro": "21.00"
+      }
+     ],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "quantita",
+       "titolo": "Quantità diversa: RG-3412F",
+       "euro": "21.00",
+       "livello": "errore"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: imponibile (ordine)",
+      "Da controllare: aliquota IVA (ordine)",
+      "Da controllare: importo IVA (ordine)",
+      "Da controllare: totale (ordine)",
+      "Da controllare: importo (ordine)",
+      "Da controllare: importo (ordine)",
+      "Da controllare: importo (ordine)"
+     ]
+    },
+    {
+     "pratica": "26-tutto-in-una-frase",
+     "attesi": [],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: quantità (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: quantità (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: imponibile (ordine)",
+      "Da controllare: aliquota IVA (ordine)",
+      "Da controllare: importo IVA (ordine)",
+      "Da controllare: totale (ordine)",
+      "Da controllare: quantità (ordine)",
+      "Da controllare: importo (ordine)",
+      "Da controllare: quantità (ordine)",
+      "Da controllare: importo (ordine)"
+     ]
+    }
+   ],
+   "token_entrata": 20541,
+   "token_uscita": 4311,
+   "riletture": 0,
+   "riprove": 0,
+   "senza_consumi": 0,
+   "persi_per_il_servizio": 0
+  },
+  "email": {
+   "data": "2026-12-22T19:56:53+01:00",
+   "modelli": [
+    "Qwen3-4B-Q4_K_M.gguf"
+   ],
+   "documenti": 24,
+   "documenti_non_letti": 0,
+   "documenti_mancanti": 0,
+   "campi_giusti": 272,
+   "campi_totali": 400,
+   "errori_trovati": 5,
+   "errori_attesi": 5,
+   "importi_errore_giusti": 5,
+   "falsi_allarmi": 115,
+   "valori_scritti_dal_modello": 445,
+   "valori_non_presenti_nel_testo": 101,
+   "valori_lontani_dal_loro_articolo": 9,
+   "campi_vuoti_riempiti_dal_modello": 116,
+   "campi_sbagliati_passati_per_buoni": 22,
+   "secondi_medi_per_documento": 18.4,
+   "secondi_max_per_documento": 21.16,
+   "campi_sbagliati": [
+    {
+     "pratica": "31-ordine-dal-telefono",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "null",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "31-ordine-dal-telefono",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "null",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "31-ordine-dal-telefono",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "null",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "31-ordine-dal-telefono",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "null",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "31-ordine-dal-telefono",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "31-ordine-dal-telefono",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "31-ordine-dal-telefono",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "31-ordine-dal-telefono",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "PZ",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "31-ordine-dal-telefono",
+     "documento": "ordine",
+     "campo": "imponibile",
+     "letto": "65,90",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "31-ordine-dal-telefono",
+     "documento": "ordine",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "31-ordine-dal-telefono",
+     "documento": "ordine",
+     "campo": "iva",
+     "letto": "14,49",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "31-ordine-dal-telefono",
+     "documento": "ordine",
+     "campo": "totale",
+     "letto": "80,39",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "31-ordine-dal-telefono",
+     "documento": "ordine",
+     "campo": "righe.0.importo",
+     "letto": "38,40",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "31-ordine-dal-telefono",
+     "documento": "ordine",
+     "campo": "righe.1.importo",
+     "letto": "27,50",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "32-mail-formale",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "682,50",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "32-mail-formale",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "32-mail-formale",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "149,95",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "32-mail-formale",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "832,45",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "32-mail-formale",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "12,50",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "32-mail-formale",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "412,50",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "32-mail-formale",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "15,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "32-mail-formale",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "270,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "32-mail-formale",
+     "documento": "ordine",
+     "campo": "imponibile",
+     "letto": "528,90",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "32-mail-formale",
+     "documento": "ordine",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "32-mail-formale",
+     "documento": "ordine",
+     "campo": "iva",
+     "letto": "116,36",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "32-mail-formale",
+     "documento": "ordine",
+     "campo": "totale",
+     "letto": "645,26",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "32-mail-formale",
+     "documento": "ordine",
+     "campo": "righe.0.quantita",
+     "letto": "33",
+     "atteso": "trentatré",
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "32-mail-formale",
+     "documento": "ordine",
+     "campo": "righe.0.importo",
+     "letto": "478,50",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "32-mail-formale",
+     "documento": "ordine",
+     "campo": "righe.1.quantita",
+     "letto": "18",
+     "atteso": "diciotto",
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "32-mail-formale",
+     "documento": "ordine",
+     "campo": "righe.1.importo",
+     "letto": "50,40",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "33-risposta-con-mail-vecchia",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "1145,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "33-risposta-con-mail-vecchia",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "33-risposta-con-mail-vecchia",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "251,90",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "33-risposta-con-mail-vecchia",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "1396,90",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "33-risposta-con-mail-vecchia",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "12,50",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "33-risposta-con-mail-vecchia",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "425,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "33-risposta-con-mail-vecchia",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "18,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "33-risposta-con-mail-vecchia",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "720,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "33-risposta-con-mail-vecchia",
+     "documento": "ordine",
+     "campo": "riferimento_ordine",
+     "letto": "7731",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "33-risposta-con-mail-vecchia",
+     "documento": "ordine",
+     "campo": "imponibile",
+     "letto": "530,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "33-risposta-con-mail-vecchia",
+     "documento": "ordine",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "33-risposta-con-mail-vecchia",
+     "documento": "ordine",
+     "campo": "iva",
+     "letto": "116,60",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "33-risposta-con-mail-vecchia",
+     "documento": "ordine",
+     "campo": "totale",
+     "letto": "646,60",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "33-risposta-con-mail-vecchia",
+     "documento": "ordine",
+     "campo": "righe.0.quantita",
+     "letto": "40",
+     "atteso": "quaranta",
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "33-risposta-con-mail-vecchia",
+     "documento": "ordine",
+     "campo": "righe.0.importo",
+     "letto": "380,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "33-risposta-con-mail-vecchia",
+     "documento": "ordine",
+     "campo": "righe.1.quantita",
+     "letto": "40",
+     "atteso": "quaranta",
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "33-risposta-con-mail-vecchia",
+     "documento": "ordine",
+     "campo": "righe.1.importo",
+     "letto": "150,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "1300",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "286",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "1586",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "documento": "ddt",
+     "campo": "righe.0.quantita",
+     "letto": "0,5",
+     "atteso": "200",
+     "stato": "ok"
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "200",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "100",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "documento": "ddt",
+     "campo": "righe.1.quantita",
+     "letto": "50",
+     "atteso": "6",
+     "stato": "ok"
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "6",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "300",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "documento": "ordine",
+     "campo": "imponibile",
+     "letto": "524,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "documento": "ordine",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "documento": "ordine",
+     "campo": "iva",
+     "letto": "115,28",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "documento": "ordine",
+     "campo": "totale",
+     "letto": "639,28}",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "documento": "ordine",
+     "campo": "righe.0.quantita",
+     "letto": "200",
+     "atteso": "duecento",
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "documento": "ordine",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "2,50",
+     "atteso": "due euro e cinquanta",
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "documento": "ordine",
+     "campo": "righe.0.importo",
+     "letto": "500,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "documento": "ordine",
+     "campo": "righe.1.quantita",
+     "letto": "6",
+     "atteso": "sei",
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "documento": "ordine",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "4,00",
+     "atteso": "quattro",
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "documento": "ordine",
+     "campo": "righe.1.importo",
+     "letto": "24,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "35-testo-a-capo",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "UCP-205",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "35-testo-a-capo",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "UCP-205",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "35-testo-a-capo",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "Supporto ritto albero 25",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "35-testo-a-capo",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "Supporto ritto albero 25",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "35-testo-a-capo",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "UCP-205",
+     "atteso": null,
+     "stato": "fuori_riga"
+    },
+    {
+     "pratica": "35-testo-a-capo",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "Supporto ritto albero 25",
+     "atteso": null,
+     "stato": "fuori_riga"
+    },
+    {
+     "pratica": "35-testo-a-capo",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "UCP-205",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "35-testo-a-capo",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "Supporto ritto albero 25",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "35-testo-a-capo",
+     "documento": "ordine",
+     "campo": "imponibile",
+     "letto": "57,80",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "35-testo-a-capo",
+     "documento": "ordine",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "35-testo-a-capo",
+     "documento": "ordine",
+     "campo": "iva",
+     "letto": "12,71",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "35-testo-a-capo",
+     "documento": "ordine",
+     "campo": "totale",
+     "letto": "70,51",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "35-testo-a-capo",
+     "documento": "ordine",
+     "campo": "righe.0.importo",
+     "letto": "4,35",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "35-testo-a-capo",
+     "documento": "ordine",
+     "campo": "righe.1.importo",
+     "letto": "11,90",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "36-elenco-misto",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "594",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "36-elenco-misto",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "36-elenco-misto",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "129",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "36-elenco-misto",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "723",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "36-elenco-misto",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "3",
+     "atteso": null,
+     "stato": "fuori_riga"
+    },
+    {
+     "pratica": "36-elenco-misto",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "450",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "36-elenco-misto",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "24",
+     "atteso": null,
+     "stato": "fuori_riga"
+    },
+    {
+     "pratica": "36-elenco-misto",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "72",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "36-elenco-misto",
+     "documento": "ddt",
+     "campo": "righe.2.prezzo_unitario",
+     "letto": "3",
+     "atteso": null,
+     "stato": "fuori_riga"
+    },
+    {
+     "pratica": "36-elenco-misto",
+     "documento": "ddt",
+     "campo": "righe.2.importo",
+     "letto": "72",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "36-elenco-misto",
+     "documento": "ordine",
+     "campo": "imponibile",
+     "letto": "210,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "36-elenco-misto",
+     "documento": "ordine",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "36-elenco-misto",
+     "documento": "ordine",
+     "campo": "iva",
+     "letto": "46,20",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "36-elenco-misto",
+     "documento": "ordine",
+     "campo": "totale",
+     "letto": "256,20",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "36-elenco-misto",
+     "documento": "ordine",
+     "campo": "righe.0.importo",
+     "letto": "120,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "36-elenco-misto",
+     "documento": "ordine",
+     "campo": "righe.1.quantita",
+     "letto": "3",
+     "atteso": "tre",
+     "stato": "fuori_riga"
+    },
+    {
+     "pratica": "36-elenco-misto",
+     "documento": "ordine",
+     "campo": "righe.1.importo",
+     "letto": "54,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "36-elenco-misto",
+     "documento": "ordine",
+     "campo": "righe.2.quantita",
+     "letto": "24",
+     "atteso": "due dozzine",
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "36-elenco-misto",
+     "documento": "ordine",
+     "campo": "righe.2.importo",
+     "letto": "36,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "37-ordine-normale-giusto",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "26",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "37-ordine-normale-giusto",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "37-ordine-normale-giusto",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "5,72",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "37-ordine-normale-giusto",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "31,72",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "37-ordine-normale-giusto",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "16",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "37-ordine-normale-giusto",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "16",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "37-ordine-normale-giusto",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "10",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "37-ordine-normale-giusto",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "10",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "37-ordine-normale-giusto",
+     "documento": "ordine",
+     "campo": "imponibile",
+     "letto": "418,40",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "37-ordine-normale-giusto",
+     "documento": "ordine",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "37-ordine-normale-giusto",
+     "documento": "ordine",
+     "campo": "iva",
+     "letto": "92,05",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "37-ordine-normale-giusto",
+     "documento": "ordine",
+     "campo": "totale",
+     "letto": "510,45",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "37-ordine-normale-giusto",
+     "documento": "ordine",
+     "campo": "righe.0.importo",
+     "letto": "342,40",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "37-ordine-normale-giusto",
+     "documento": "ordine",
+     "campo": "righe.1.importo",
+     "letto": "76,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "38-ordine-normale-totale-sbagliato",
+     "documento": "ddt",
+     "campo": "imponibile",
+     "letto": "125",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "38-ordine-normale-totale-sbagliato",
+     "documento": "ddt",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "38-ordine-normale-totale-sbagliato",
+     "documento": "ddt",
+     "campo": "iva",
+     "letto": "27,5",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "38-ordine-normale-totale-sbagliato",
+     "documento": "ddt",
+     "campo": "totale",
+     "letto": "152,5",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "38-ordine-normale-totale-sbagliato",
+     "documento": "ddt",
+     "campo": "righe.0.prezzo_unitario",
+     "letto": "5",
+     "atteso": null,
+     "stato": "fuori_riga"
+    },
+    {
+     "pratica": "38-ordine-normale-totale-sbagliato",
+     "documento": "ddt",
+     "campo": "righe.0.importo",
+     "letto": "100",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "38-ordine-normale-totale-sbagliato",
+     "documento": "ddt",
+     "campo": "righe.1.prezzo_unitario",
+     "letto": "5",
+     "atteso": null,
+     "stato": "ok"
+    },
+    {
+     "pratica": "38-ordine-normale-totale-sbagliato",
+     "documento": "ddt",
+     "campo": "righe.1.importo",
+     "letto": "25",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "38-ordine-normale-totale-sbagliato",
+     "documento": "ordine",
+     "campo": "imponibile",
+     "letto": "244,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "38-ordine-normale-totale-sbagliato",
+     "documento": "ordine",
+     "campo": "aliquota_iva",
+     "letto": "22",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "38-ordine-normale-totale-sbagliato",
+     "documento": "ordine",
+     "campo": "iva",
+     "letto": "53,68",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "38-ordine-normale-totale-sbagliato",
+     "documento": "ordine",
+     "campo": "totale",
+     "letto": "297,68",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "38-ordine-normale-totale-sbagliato",
+     "documento": "ordine",
+     "campo": "righe.0.importo",
+     "letto": "178,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    },
+    {
+     "pratica": "38-ordine-normale-totale-sbagliato",
+     "documento": "ordine",
+     "campo": "righe.1.importo",
+     "letto": "66,00",
+     "atteso": null,
+     "stato": "non_trovato"
+    }
+   ],
+   "casi": [
+    {
+     "pratica": "31-ordine-dal-telefono",
+     "attesi": [],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: quantità (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: imponibile (ordine)",
+      "Da controllare: aliquota IVA (ordine)",
+      "Da controllare: importo IVA (ordine)",
+      "Da controllare: totale (ordine)",
+      "Da controllare: quantità (ordine)",
+      "Da controllare: importo (ordine)",
+      "Da controllare: importo (ordine)"
+     ]
+    },
+    {
+     "pratica": "32-mail-formale",
+     "attesi": [
+      {
+       "tipo": "prezzo",
+       "documento": "fattura",
+       "euro": "16.50"
+      }
+     ],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: quantità (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: quantità (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "prezzo",
+       "titolo": "Prezzo diverso: TZ-100",
+       "euro": "16.50",
+       "livello": "errore"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: imponibile (ordine)",
+      "Da controllare: aliquota IVA (ordine)",
+      "Da controllare: importo IVA (ordine)",
+      "Da controllare: totale (ordine)",
+      "Da controllare: quantità (ordine)",
+      "Da controllare: importo (ordine)",
+      "Da controllare: quantità (ordine)",
+      "Da controllare: importo (ordine)"
+     ]
+    },
+    {
+     "pratica": "33-risposta-con-mail-vecchia",
+     "attesi": [
+      {
+       "tipo": "quantita",
+       "documento": "fattura",
+       "euro": "57.00"
+      }
+     ],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: quantità (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: quantità (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "quantita",
+       "titolo": "Quantità diversa: SNS-PT100",
+       "euro": "57.00",
+       "livello": "errore"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: imponibile (ordine)",
+      "Da controllare: aliquota IVA (ordine)",
+      "Da controllare: importo IVA (ordine)",
+      "Da controllare: totale (ordine)",
+      "Da controllare: quantità (ordine)",
+      "Da controllare: importo (ordine)",
+      "Da controllare: quantità (ordine)",
+      "Da controllare: importo (ordine)"
+     ]
+    },
+    {
+     "pratica": "34-prezzi-a-parole",
+     "attesi": [
+      {
+       "tipo": "riga_in_piu",
+       "documento": "fattura",
+       "euro": "35.00"
+      }
+     ],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: quantità (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: quantità (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "quantita",
+       "titolo": "Quantità diversa: BRT-05",
+       "euro": "498.75",
+       "livello": "errore"
+      },
+      {
+       "tipo": "quantita",
+       "titolo": "Quantità diversa: PNL-50",
+       "euro": "-176.00",
+       "livello": "errore"
+      },
+      {
+       "tipo": "riga_in_piu",
+       "titolo": "Riga in più in fattura: TRS-01",
+       "euro": "35.00",
+       "livello": "errore"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: imponibile (ordine)",
+      "Da controllare: aliquota IVA (ordine)",
+      "Da controllare: importo IVA (ordine)",
+      "Da controllare: totale (ordine)",
+      "Da controllare: quantità (ordine)",
+      "Da controllare: prezzo unitario (ordine)",
+      "Da controllare: importo (ordine)",
+      "Da controllare: quantità (ordine)",
+      "Da controllare: prezzo unitario (ordine)",
+      "Da controllare: importo (ordine)",
+      "Quantità diversa: BRT-05",
+      "Quantità diversa: PNL-50"
+     ]
+    },
+    {
+     "pratica": "35-testo-a-capo",
+     "attesi": [],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: quantità (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: quantità (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: imponibile (ordine)",
+      "Da controllare: aliquota IVA (ordine)",
+      "Da controllare: importo IVA (ordine)",
+      "Da controllare: totale (ordine)",
+      "Da controllare: quantità (ordine)",
+      "Da controllare: quantità (ordine)"
+     ]
+    },
+    {
+     "pratica": "36-elenco-misto",
+     "attesi": [
+      {
+       "tipo": "iva",
+       "documento": "fattura",
+       "euro": "9.00"
+      }
+     ],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: quantità (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: quantità (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "iva",
+       "titolo": "IVA calcolata male",
+       "euro": "9.00",
+       "livello": "errore"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: imponibile (ordine)",
+      "Da controllare: aliquota IVA (ordine)",
+      "Da controllare: importo IVA (ordine)",
+      "Da controllare: totale (ordine)",
+      "Da controllare: importo (ordine)",
+      "Da controllare: quantità (ordine)",
+      "Da controllare: importo (ordine)",
+      "Da controllare: quantità (ordine)",
+      "Da controllare: importo (ordine)"
+     ]
+    },
+    {
+     "pratica": "37-ordine-normale-giusto",
+     "attesi": [],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: imponibile (ordine)",
+      "Da controllare: aliquota IVA (ordine)",
+      "Da controllare: importo IVA (ordine)",
+      "Da controllare: totale (ordine)",
+      "Da controllare: importo (ordine)",
+      "Da controllare: importo (ordine)"
+     ]
+    },
+    {
+     "pratica": "38-ordine-normale-totale-sbagliato",
+     "attesi": [
+      {
+       "tipo": "totale",
+       "documento": "fattura",
+       "euro": "10.00"
+      }
+     ],
+     "segnalati": [
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: prezzo unitario (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (DDT)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: imponibile (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: aliquota IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo IVA (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: totale (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "valore_non_verificato",
+       "titolo": "Da controllare: importo (ordine)",
+       "euro": null,
+       "livello": "controllare"
+      },
+      {
+       "tipo": "totale",
+       "titolo": "Il totale non torna",
+       "euro": "10.00",
+       "livello": "errore"
+      }
+     ],
+     "falsi_allarmi": [
+      "Da controllare: imponibile (DDT)",
+      "Da controllare: aliquota IVA (DDT)",
+      "Da controllare: importo IVA (DDT)",
+      "Da controllare: totale (DDT)",
+      "Da controllare: prezzo unitario (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: importo (DDT)",
+      "Da controllare: imponibile (ordine)",
+      "Da controllare: aliquota IVA (ordine)",
+      "Da controllare: importo IVA (ordine)",
+      "Da controllare: totale (ordine)",
+      "Da controllare: importo (ordine)",
+      "Da controllare: importo (ordine)"
+     ]
+    }
+   ],
+   "token_entrata": 27095,
+   "token_uscita": 5490,
+   "riletture": 0,
+   "riprove": 0,
+   "senza_consumi": 0,
+   "persi_per_il_servizio": 0
+  }
+ },
+ "haiku_stesso_programma": {
+  "documenti": 77,
+  "documenti_non_letti": 0,
+  "documenti_mancanti": 0,
+  "campi_giusti": 1287,
+  "campi_totali": 1288,
+  "errori_trovati": 18,
+  "errori_attesi": 18,
+  "importi_errore_giusti": 18,
+  "falsi_allarmi": 3,
+  "valori_scritti_dal_modello": 1114,
+  "valori_non_presenti_nel_testo": 1,
+  "campi_vuoti_riempiti_dal_modello": 0,
+  "campi_sbagliati_passati_per_buoni": 0,
+  "token_entrata": 194869,
+  "token_uscita": 42727,
+  "riletture": 0,
+  "riprove": 0,
+  "senza_consumi": 0,
+  "persi_per_il_servizio": 0,
+  "secondi_mediana": 3.7,
+  "secondi_medi": 3.7,
+  "secondi_max": 5.9
+ },
+ "haiku_prima_lettura": {
+  "documenti": 77,
+  "documenti_non_letti": 0,
+  "documenti_mancanti": 0,
+  "campi_giusti": 1282,
+  "campi_totali": 1288,
+  "errori_trovati": 18,
+  "errori_attesi": 18,
+  "importi_errore_giusti": 18,
+  "falsi_allarmi": 11,
+  "valori_scritti_dal_modello": 1113,
+  "valori_non_presenti_nel_testo": 1,
+  "campi_vuoti_riempiti_dal_modello": 1,
+  "campi_sbagliati_passati_per_buoni": 2,
+  "token_entrata": 190578,
+  "token_uscita": 44670,
+  "riletture": 0,
+  "riprove": 0,
+  "senza_consumi": 0,
+  "persi_per_il_servizio": 0,
+  "secondi_mediana": 3.8,
+  "secondi_medi": 3.9,
+  "secondi_max": 6.8
+ }
+}

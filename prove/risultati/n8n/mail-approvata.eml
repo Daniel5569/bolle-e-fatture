@@ -1,0 +1,97 @@
+From: programma@example.com
+To: chi-approva@example.com
+Subject: Pratica 14: Elettroforniture Lario, materiale elettrico
+Message-ID: <eab6e0cb-e086-9969-da12-80b5024a7385@example.com>
+Content-Transfer-Encoding: quoted-printable
+Date: Tue, 22 Dec 2026 16:32:46 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+
+<!DOCTYPE html>
+<html lang=3D'en'>
+
+<head>
+	<meta charset=3D"UTF-8">
+	<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1=
+.0">
+	<title>My form</title>
+</head>
+
+<body
+	style=3D"font-family: Arial, =
+sans-serif; font-size: 12px; background-color: #fbfcfe; margin: 0; padding:=
+ 0;">
+	<table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0"
+		style=3D"background-color:#fbfcfe; border: 1px solid #dbdfe7; =
+border-radius: 8px;">
+		<tr>
+			<td align=3D"center" style=3D"padding: 24px=
+ 0;">
+				<table width=3D"448" cellpadding=3D"0" cellspacing=3D"0" =
+border=3D"0"
+					style=3D"width: 100%; max-width: 448px; background-color:=
+ #ffffff; border: 1px solid #dbdfe7; border-radius: 8px; padding: 24px; =
+box-shadow: 0px 4px 16px rgba(99, 77, 255, 0.06);">
+					<tr>
+						<td
+							style=3D"text-align: center; padding-top: 8px; font-family: Arial, =
+sans-serif; font-size: 14px; color: #7e8186;">
+							<p =
+style=3D"white-space: pre-line;">Da vedere:
+- Prezzo diverso: CV-3G25 (60,=
+00 euro). Ordinato a 79,00 =E2=82=AC, fatturato a 86,50 =E2=82=AC, =
+quantit=C3=A0 8.
+
+Mail pronta per il fornitore (non inviata):
+Oggetto: Fattura 1533/2026 del 14/12/2026: verifica
+
+Buongiorno,
+
+controllando la vostra fattura 1533/2026 del 14/12/2026, riferita al nostro=
+ ordine OA-2026/112, abbiamo trovato quanto segue:
+
+1. Prezzo diverso: CV-3G25. Ordinato a 79,00 =E2=82=AC, fatturato a 86,50 =
+=E2=82=AC, quantit=C3=A0 8. Differenza: 60,00 =E2=82=AC.
+
+Potete verificare e farci sapere, o inviarci il documento corretto?
+
+Grazie, cordiali saluti</p>
+						</td>
+					</tr>
+					<tr>
+						<td align=3D"center" style=3D"padding-top: 12px;">
+								<a href=3D"http://127.0.0.1:5690/webhook-waiting/2/a4?=
+approved=3Dfalse&signature=3D5754a9f72449d2fea2cb1e5a9b0901969128ee4944e12d=
+26c7e0e620beb95fe2" target=3D"_blank" style=3D"display:inline-block; =
+text-decoration:none; background-color:#fff; color:#4a4a4a; padding:12px =
+24px; font-family: Arial,sans-serif; font-size:14px;font-weight:600; =
+border:1px solid #d1d1d1; border-radius:6px; min-width:120px; margin: 12px =
+6px 0 6px;">Rifiuta</a>
+<a href=3D"http://127.0.0.1:5690/webhook-waiting/2/=
+a4?approved=3Dtrue&signature=3D235da5c5cc4c65edadc04e64327f1168955b1449336f=
+b9e39acb2f3af30dcd7e" target=3D"_blank" style=3D"display:inline-block; =
+text-decoration:none; background-color:#ff6d5a; color: #fff; padding:12px =
+24px; font-family: Arial,sans-serif; font-size:14px;font-weight:600; =
+border-radius:6px; min-width:120px; margin: 12px 2px 0 2px;">Approva</a>
+						</td>
+					</tr>
+				</table>
+
+				<!-- Divider -->
+				<table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0" =
+style=3D"margin-bottom: 24px;">
+					<tr>
+						<td style=3D"border-top: =
+0px solid #dbdfe7;"></td>
+					</tr>
+				</table>
+
+
+			</td>
+		</tr>
+	</table>
+</body>
+
+</html>
+=09

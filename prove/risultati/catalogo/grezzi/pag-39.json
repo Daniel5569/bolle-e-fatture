@@ -1,0 +1,12 @@
+{
+ "foto": "pag-39.jpg",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:18:49+01:00",
+ "trascrizione": "BREZZALTA 125 CRINALE | CATALOGO RICAMBI ED. 1988\nRuote\nN. codice | Denominazione | Misure | Anno\n46.0663 | Cerchio anteriore | 1,60x21 | 1981-82\n46.0666 | Cerchio posteriore | 2,15x18 | 1984-85\n46.0669 | Raggio anteriore | 3,5x232 | 1986-89\n46.0671 | Raggio posteriore | 4x198 | [?]\n46.0681 | Nippolo raggio | M4x12 | 1986-88\n46.0683 | Camera d'aria anteriore | 2,75-21 | 1980\n46.0684 | Camera d'aria posteriore | 4,10-18 | 1980-81\n46.0694 | Cuscinetto ruota anteriore | 12x37x12 | 1980-82\n46.0695 | Cuscinetto ruota posteriore | 15x42x13 | 1982-85\n46.0697 | Paraolio ruota | 22x37x7 | 1983-84\n46.0699 | Perno ruota anteriore | M12x212 | 1982-83\n46.0709 | Perno ruota posteriore | M14x258 | 1982\n46.0711 | Rinvio contachilometri | 18 denti | —\n— 39 —",
+ "grezzo": "{\"pagina\":\"39\",\"articoli\":[{\"codice\":\"46.0663\",\"nome\":\"Cerchio anteriore\",\"misure\":\"1,60x21\",\"anno\":\"1981-82\"},{\"codice\":\"46.0666\",\"nome\":\"Cerchio posteriore\",\"misure\":\"2,15x18\",\"anno\":\"1984-85\"},{\"codice\":\"46.0669\",\"nome\":\"Raggio anteriore\",\"misure\":\"3,5x232\",\"anno\":\"1986-89\"},{\"codice\":\"46.0671\",\"nome\":\"Raggio posteriore\",\"misure\":\"4x198\",\"anno\":null},{\"codice\":\"46.0681\",\"nome\":\"Nippolo raggio\",\"misure\":\"M4x12\",\"anno\":\"1986-88\"},{\"codice\":\"46.0683\",\"nome\":\"Camera d'aria anteriore\",\"misure\":\"2,75-21\",\"anno\":\"1980\"},{\"codice\":\"46.0684\",\"nome\":\"Camera d'aria posteriore\",\"misure\":\"4,10-18\",\"anno\":\"1980-81\"},{\"codice\":\"46.0694\",\"nome\":\"Cuscinetto ruota anteriore\",\"misure\":\"12x37x12\",\"anno\":\"1980-82\"},{\"codice\":\"46.0695\",\"nome\":\"Cuscinetto ruota posteriore\",\"misure\":\"15x42x13\",\"anno\":\"1982-85\"},{\"codice\":\"46.0697\",\"nome\":\"Paraolio ruota\",\"misure\":\"22x37x7\",\"anno\":\"1983-84\"},{\"codice\":\"46.0699\",\"nome\":\"Perno ruota anteriore\",\"misure\":\"M12x212\",\"anno\":\"1982-83\"},{\"codice\":\"46.0709\",\"nome\":\"Perno ruota posteriore\",\"misure\":null,\"anno\":\"1982\"},{\"codice\":\"46.0711\",\"nome\":\"Rinvio contachilometri\",\"misure\":\"18 denti\",\"anno\":null}]}",
+ "errore": null,
+ "secondi": 7.1,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "pratica": "42-con-ombra",
+ "tipo": "ddt",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:14:21+01:00",
+ "grezzo": "{\"fornitore\": \"Antinfortunistica Sasso Snc\", \"numero\": \"3071\", \"data\": \"07/12/2026\", \"riferimento_ordine\": \"26-0553\", \"righe\": [{\"codice\": \"GNT-L-NIT\", \"descrizione\": \"Guanti nitrile taglia L (100 pz)\", \"quantita\": \"24\", \"prezzo_unitario\": null, \"importo\": null}, {\"codice\": \"OCC-PRO2\", \"descrizione\": \"Occhiali protettivi\", \"quantita\": \"15\", \"prezzo_unitario\": null, \"importo\": null}, {\"codice\": \"CUF-SNR31\", \"descrizione\": \"Cuffie antirumore SNR 31\", \"quantita\": \"8\", \"prezzo_unitario\": null, \"importo\": null}], \"imponibile\": null, \"aliquota_iva\": null, \"iva\": null, \"totale\": null}",
+ "trascrizione": "Antinfortunistica Sasso Snc\nVia dei Campi 7, 00000 Borgo Finto (RM)\nSpett.le\nOfficine Bellandi Srl\nDocumento di trasporto n. 3071\nData: 07/12/2026\nVostro ordine n. 26-0553\nCodice | Descrizione | Q.tà\nGNT-L-NIT | Guanti nitrile taglia L (100 pz) | 24\nOCC-PRO2 | Occhiali protettivi | 15\nCUF-SNR31 | Cuffie antirumore SNR 31 | 8",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 4.12,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

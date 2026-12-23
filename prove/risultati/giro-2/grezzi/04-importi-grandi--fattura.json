@@ -1,0 +1,50 @@
+{
+ "pratica": "04-importi-grandi",
+ "tipo": "fattura",
+ "impronta": "7f04bb17894bc878af6b",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T16:50:04+01:00",
+ "risposta": "```json\n{\n  \"fornitore\": \"Legnami Alta Valle Spa\",\n  \"numero\": \"V1/2290\",\n  \"data\": \"15/12/2026\",\n  \"riferimento_ordine\": \"2026-0115\",\n  \"righe\": [\n    {\n      \"codice\": \"PN-MULT18\",\n      \"descrizione\": \"Pannello multistrato 18 mm\",\n      \"quantita\": \"75\",\n      \"prezzo_unitario\": \"46,80\",\n      \"importo\": \"3.510,00\"\n    },\n    {\n      \"codice\": \"TR-ABE100\",\n      \"descrizione\": \"Trave abete 100x100x4000\",\n      \"quantita\": \"110\",\n      \"prezzo_unitario\": \"28,00\",\n      \"importo\": \"3.080,00\"\n    }\n  ],\n  \"imponibile\": \"6.590,00\",\n  \"aliquota_iva\": \"22\",\n  \"iva\": \"1.449,80\",\n  \"totale\": \"8.039,80\"\n}\n```",
+ "tentativi": 1,
+ "errore": null,
+ "secondi": 4.3,
+ "dettagli": {
+  "modelli": [
+   "claude-haiku-5-5"
+  ],
+  "uso": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 1185,
+   "cache_read_input_tokens": 1361,
+   "output_tokens": 709,
+   "output_tokens_details": {
+    "thinking_tokens": 398
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1185,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 709,
+     "cache_read_input_tokens": 1361,
+     "cache_creation_input_tokens": 1185,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1185
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ }
+}

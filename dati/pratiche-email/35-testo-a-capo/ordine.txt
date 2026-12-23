@@ -1,0 +1,14 @@
+Da: acquisti@bellandi.example
+A: info@merse.example
+Data: 15 dicembre 2026
+Oggetto: richiesta urgente
+
+Gentile Cuscinetti Merse Srl,
+per l'ordine PO-5540 avremmo bisogno di sessanta
+cuscinetti 6204-2RS al prezzo di
+4,35 euro ciascuno, e poi di otto
+supporti UCP-205 al prezzo di 11,90
+euro ciascuno.
+
+Cordialmente,
+Officine Bellandi Srl

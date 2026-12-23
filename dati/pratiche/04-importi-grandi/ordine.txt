@@ -1,0 +1,15 @@
+Legnami Alta Valle Spa
+Via dei Campi 7 - 00000 Borgo Finto (RM)   P.IVA 00000000000
+
+CONFERMA D'ORDINE N. 2026-0115   DEL 01/12/2026
+Spett.le Officine Bellandi Srl, Via della Prova 12, 00000 Borgo Finto (RM)
+
+CODICE        DESCRIZIONE                         UM     QTA      PREZZO       IMPORTO
+PN-MULT18     Pannello multistrato 18 mm          PZ      75       46,80      3.510,00
+TR-ABE100     Trave abete 100x100x4000            PZ     110       28,00      3.080,00
+
+Totale imponibile                   6.590,00
+IVA 22%                             1.449,80
+TOTALE DOCUMENTO              EUR   8.039,80
+
+Sconto già compreso nei prezzi.

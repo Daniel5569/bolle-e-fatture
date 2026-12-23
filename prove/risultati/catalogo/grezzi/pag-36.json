@@ -1,0 +1,12 @@
+{
+ "foto": "pag-36.jpg",
+ "modello": "claude -p (haiku)",
+ "quando": "2026-12-22T19:18:45+01:00",
+ "trascrizione": "BREZZALTA 125 CRINALE | CATALOGO RICAMBI ED. 1988\nImpianto elettrico\nN. codice | Denominazione | Misure\nModelli 1980-82\n31.0516 | Candela | 14x1,25x19\n31.0526 | Cappuccio candela | 5 kohm\n31.0528 | Bobina alta tensione | 12V\n31.0530 | Centralina accensione | 6 poli\nModelli 1983-86\n31.0533 | Regolatore di tensione | 12V 150W\n31.0533/B | Lampada faro | 12V 35/35W\n31.0536 | Lampada posizione | 12V 4W\n31.0539 | Lampada stop | 12V 21/5W\nModelli 1985-87\n31.0539/B | Intermittenza | 12V 2x10W\n31.0539/C | Interruttore stop | M10x1\n31.0549 | Batteria | 12V 5Ah\n31.0559 | Fusibile | 15A\n— 36 —",
+ "grezzo": "{\"pagina\":\"36\",\"articoli\":[{\"codice\":\"31.0516\",\"nome\":\"Candela\",\"misure\":\"14x1,25x19\",\"anno\":\"1980-82\"},{\"codice\":\"31.0526\",\"nome\":\"Cappuccio candela\",\"misure\":\"5 kohm\",\"anno\":\"1980-82\"},{\"codice\":\"31.0528\",\"nome\":\"Bobina alta tensione\",\"misure\":\"12V\",\"anno\":\"1980-82\"},{\"codice\":\"31.0530\",\"nome\":\"Centralina accensione\",\"misure\":\"6 poli\",\"anno\":\"1980-82\"},{\"codice\":\"31.0533\",\"nome\":\"Regolatore di tensione\",\"misure\":\"12V 150W\",\"anno\":\"1983-86\"},{\"codice\":\"31.0533/B\",\"nome\":\"Lampada faro\",\"misure\":\"12V 35/35W\",\"anno\":\"1983-86\"},{\"codice\":\"31.0536\",\"nome\":\"Lampada posizione\",\"misure\":\"12V 4W\",\"anno\":\"1983-86\"},{\"codice\":\"31.0539\",\"nome\":\"Lampada stop\",\"misure\":\"12V 21/5W\",\"anno\":\"1983-86\"},{\"codice\":\"31.0539/B\",\"nome\":\"Intermittenza\",\"misure\":\"12V 2x10W\",\"anno\":\"1985-87\"},{\"codice\":\"31.0539/C\",\"nome\":\"Interruttore stop\",\"misure\":\"M10x1\",\"anno\":\"1985-87\"},{\"codice\":\"31.0549\",\"nome\":\"Batteria\",\"misure\":\"12V 5Ah\",\"anno\":\"1985-87\"},{\"codice\":\"31.0559\",\"nome\":\"Fusibile\",\"misure\":\"15A\",\"anno\":\"1985-87\"}]}",
+ "errore": null,
+ "secondi": 7.14,
+ "modelli": [
+  "claude-haiku-5-5"
+ ]
+}

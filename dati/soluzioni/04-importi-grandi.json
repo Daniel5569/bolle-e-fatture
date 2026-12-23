@@ -1,0 +1,83 @@
+{
+ "errori": [],
+ "documenti": {
+  "ordine": {
+   "fornitore": "Legnami Alta Valle Spa",
+   "numero": "2026-0115",
+   "data": "01/12/2026",
+   "riferimento_ordine": null,
+   "righe": [
+    {
+     "codice": "PN-MULT18",
+     "descrizione": "Pannello multistrato 18 mm",
+     "quantita": "75",
+     "prezzo_unitario": "46,80",
+     "importo": "3.510,00"
+    },
+    {
+     "codice": "TR-ABE100",
+     "descrizione": "Trave abete 100x100x4000",
+     "quantita": "110",
+     "prezzo_unitario": "28,00",
+     "importo": "3.080,00"
+    }
+   ],
+   "imponibile": "6.590,00",
+   "aliquota_iva": "22",
+   "iva": "1.449,80",
+   "totale": "8.039,80"
+  },
+  "ddt": {
+   "fornitore": "Legnami Alta Valle Spa",
+   "numero": "3021",
+   "data": "12/12/2026",
+   "riferimento_ordine": "2026-0115",
+   "righe": [
+    {
+     "codice": "PN-MULT18",
+     "descrizione": "Pannello multistrato 18 mm",
+     "quantita": "75",
+     "prezzo_unitario": null,
+     "importo": null
+    },
+    {
+     "codice": "TR-ABE100",
+     "descrizione": "Trave abete 100x100x4000",
+     "quantita": "110",
+     "prezzo_unitario": null,
+     "importo": null
+    }
+   ],
+   "imponibile": null,
+   "aliquota_iva": null,
+   "iva": null,
+   "totale": null
+  },
+  "fattura": {
+   "fornitore": "Legnami Alta Valle Spa",
+   "numero": "V1/2290",
+   "data": "15/12/2026",
+   "riferimento_ordine": "2026-0115",
+   "righe": [
+    {
+     "codice": "PN-MULT18",
+     "descrizione": "Pannello multistrato 18 mm",
+     "quantita": "75",
+     "prezzo_unitario": "46,80",
+     "importo": "3.510,00"
+    },
+    {
+     "codice": "TR-ABE100",
+     "descrizione": "Trave abete 100x100x4000",
+     "quantita": "110",
+     "prezzo_unitario": "28,00",
+     "importo": "3.080,00"
+    }
+   ],
+   "imponibile": "6.590,00",
+   "aliquota_iva": "22",
+   "iva": "1.449,80",
+   "totale": "8.039,80"
+  }
+ }
+}
