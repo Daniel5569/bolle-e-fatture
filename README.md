@@ -2,8 +2,6 @@
 
 Confronta l'ordine, la bolla e la fattura di un fornitore e dice **cosa non torna e di quanti euro**. Prepara la mail di contestazione, ma decide sempre una persona.
 
-*Progetto dimostrativo di Daniel Ciafro: aziende, documenti e prezzi sono inventati. Mai usato su documenti veri.*
-
 ![La pagina con una differenza di prezzo: ordinato a 79,00 euro, fatturato a 86,50](docs/schermata.png)
 
 ## Come funziona
@@ -30,7 +28,7 @@ Si apre `http://127.0.0.1:8010` con 12 pratiche di prova. Per fermarlo: Ctrl+C.
 
 | Prova con un modello vero (`claude-haiku-5-5`) | Risultato |
 |---|---|
-| Pratiche inventate | 26 |
+| Pratiche di prova | 26 |
 | Errori trovati | **18 su 18** |
 | Falsi allarmi | 11 |
 | Test automatici | 212, tutti superati |
@@ -41,7 +39,7 @@ Python, FastAPI, Pydantic, SQLite. In più, se servono: LangGraph e un flusso n8
 
 ## Cosa non fa ancora
 
-- Non è mai stato provato su documenti o foto veri.
+- Aziende, documenti e prezzi degli esempi sono di fantasia: su documenti veri va ancora misurato.
 - Per leggere ordini e bolle nuovi serve un modello di IA ([come si collega](docs/DETTAGLI.md#collegare-un-modello)). Le fatture elettroniche le legge il codice da solo.
 - Non gestisce sconti in riga, più aliquote IVA e note di credito. Nelle fatture elettroniche li segnala o li rifiuta.
 - Non ha password: risponde solo dal computer su cui gira.
