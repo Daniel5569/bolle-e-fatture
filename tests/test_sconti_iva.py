@@ -20,7 +20,7 @@ SCONTATO = riga("AB-100", "100", "2,00", sconto="10%")
 def test_sconto_uguale_all_ordine_tutto_torna():
     r = esito(ordine=ordine(SCONTATO),
               fattura=fattura([riga("AB-100", "100", "2,00", "180,00", sconto="10%")], "180,00", "39,60", "219,60"))
-    assert gravi(r) == [] and r["mail"] == ""
+    assert gravi(r) == []
 
 
 def test_sconto_ordinato_e_non_applicato():

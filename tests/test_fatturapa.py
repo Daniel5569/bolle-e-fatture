@@ -103,10 +103,12 @@ def test_sconti_come_nelle_regole_sdi(blocchi, totale):
     assert avvisi("40000.00") == ["sconto_in_riga", "importo_riga"]
 
 
-def test_sconto_mai_ignorato_e_nessun_euro_inventato():
+def test_sconto_confrontato_sul_prezzo_netto():
     r = esito(sconto(("SC", "<Percentuale>10.00</Percentuale>"), totale="45000.00"))
-    assert "sconto_in_riga" in tipi(r, "controllare") and "prezzo" not in tipi(r)
-    assert next(d for d in r["differenze"] if d["tipo"] == "quantita")["euro"] is None
+    assert "sconto_in_riga" in tipi(r, "controllare")  # l'ordine non ne parla: l'avviso resta
+    euro = {d["tipo"]: d["euro"] for d in r["differenze"]}
+    assert euro["prezzo"] == "44982.00"  # (450 netti - 0,18 ordinati) x 100
+    assert euro["quantita"] == "-72.00"  # 400 pezzi in meno, al prezzo ordinato
 
 
 # ---- cose che il confronto non sa fare: sempre dette ----

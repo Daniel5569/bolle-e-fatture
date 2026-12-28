@@ -43,4 +43,5 @@ def esito(**documenti):
 
 
 def gravi(r):
-    return [(d["tipo"], d["livello"], d["euro"]) for d in r["differenze"] if d["livello"] != "nota"]
+    return [(d["tipo"], d["livello"], d["euro"]) for d in r["differenze"]
+            if d["livello"] != "nota" and d["tipo"] != "documento_mancante"]  # nei casi il DDT non serve

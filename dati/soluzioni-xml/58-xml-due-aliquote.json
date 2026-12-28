@@ -1,7 +1,7 @@
 {
  "segnalazioni": [
   {
-   "tipo": "piu_aliquote",
+   "tipo": "iva_riga",
    "livello": "controllare",
    "euro": null
   }
