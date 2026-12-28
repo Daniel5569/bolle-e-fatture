@@ -21,11 +21,13 @@ from tests.casi import Finto, doc, esito, gravi, riga
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "prove"))
 from crea_fatture_xml import CASI  # noqa: E402
-from prova_xml import PRATICHE, testi_di  # noqa: E402
+from prova_xml import PRATICHE  # noqa: E402
+from prova_xml import testi_di as documenti_di  # noqa: E402  (pytest non lo prenda per un test)
 
 # Ordinati 100 pezzi a 2,00, fatturati a 2,60: 60,00 di troppo.
 ORDINE = doc("OA-1", [riga("AB-100", "100", "2,00")], aliquota="22")
 FATTURA = doc("F-9", [riga("AB-100", "100", "2,60", "260,00")], "260,00", "22", "57,20", "317,20", ordine="OA-1")
+DDT = doc("D-5", [riga("AB-100", "100")], ordine="OA-1")
 
 
 def nota(importo="60,00", prezzo="0,60", quantita="100", codice="AB-100", fattura="F-9", imponibile=None,
@@ -35,7 +37,7 @@ def nota(importo="60,00", prezzo="0,60", quantita="100", codice="AB-100", fattur
 
 
 def caso(n, **altri):
-    return esito(**{"ordine": ORDINE, "fattura": FATTURA, "nota": n, **altri})
+    return esito(**{"ordine": ORDINE, "ddt": DDT, "fattura": FATTURA, "nota": n, **altri})
 
 
 def per_tipo(r):
@@ -114,18 +116,19 @@ def test_importo_accreditato_non_verificato_non_si_toglie():
 
 
 # ---- nota di credito elettronica (TD04) ----
-def xml_nota(fattura="2026/877"):
+def xml_nota(fattura="2026/876"):
     x = CASI["51-xml-tutto-torna"][2].replace("TD24", "TD04")
     return x.replace("<DatiDDT>", f"<DatiFattureCollegate><IdDocumento>{fattura}</IdDocumento></DatiFattureCollegate><DatiDDT>")
 
 
 def test_nota_elettronica_letta_dal_codice():
     f = leggi_file("nota.xml", xml_nota().encode(), "nota")
-    assert f.letto["tipo"] == "nota" and f.letto["dati"]["riferimento_fattura"] == "2026/877"
+    assert f.letto["tipo"] == "nota" and f.letto["dati"]["riferimento_fattura"] == "2026/876"
     assert re.search(r"NOTA DI CREDITO .*TD04", f.testo)
     fattura = next(c for c in PRATICHE if c.name.startswith("51"))
-    r = elabora(crea_motore("esempi"), {**testi_di(fattura), "nota": f})
-    assert per_tipo(r)["nota_oltre"]["euro"] == "165.00"  # tutta la fattura stornata, senza differenze
+    r = elabora(crea_motore("esempi"), {**documenti_di(fattura), "nota": f})
+    oltre = [d["euro"] for d in r["differenze"] if d["tipo"] == "nota_oltre"]
+    assert oltre == ["90.00", "45.00", "30.00"]  # tutta la fattura stornata, senza differenze: articolo per articolo
 
 
 def test_ogni_tipo_di_documento_al_suo_posto():
@@ -137,7 +140,7 @@ def test_ogni_tipo_di_documento_al_suo_posto():
 
 # ---- pagina e Excel ----
 def test_dalla_pagina_fino_a_excel(tmp_path):
-    documenti = {"ordine": ORDINE, "fattura": FATTURA, "nota": nota()}
+    documenti = {"ordine": ORDINE, "ddt": DDT, "fattura": FATTURA, "nota": nota()}
     app = crea_app(Archivio(tmp_path / "a.db"), Finto(documenti), esempi=False)
     with TestClient(app) as web:
         r = web.post("/api/pratiche/file", data={"nome": "con nota"},
