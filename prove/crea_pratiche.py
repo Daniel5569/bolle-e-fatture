@@ -69,7 +69,7 @@ def schede(titolo, x, extra=()):
 
 def email(x, extra=()):
     """Ordine incollato da una e-mail: senza importi di riga e senza totali."""
-    t = [f"Da: acquisti@bellandi.example", f"A: vendite@fornitore.example", f"Data: {x['data']}",
+    t = ["Da: acquisti@bellandi.example", "A: vendite@fornitore.example", f"Data: {x['data']}",
          f"Oggetto: Ordine {x['numero']}", "", f"Buongiorno {x['fornitore']},", "vi confermiamo l'ordine:", ""]
     for r in x["righe"]:
         t.append(f"- {r['quantita']} pezzi di {r['descrizione']} (cod. {r['codice']}) a {r['prezzo_unitario']} euro l'uno")

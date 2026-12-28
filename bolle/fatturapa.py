@@ -14,7 +14,7 @@ from datetime import date
 from decimal import ROUND_HALF_UP, Decimal
 from xml.parsers import expat
 
-from .numeri import euro, quantita
+from .numeri import euro
 from .schema import CAMPI_RIGA, CAMPI_TESTATA
 
 MASSIMO = 5 * 1024 * 1024  # lo stesso limite del Sistema di Interscambio
