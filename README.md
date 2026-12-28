@@ -61,7 +61,7 @@ Read these numbers with their limits:
 - Photos are a weaker check, because there is no source text to search: the model reads twice and code compares. In one test of 8 photo cases, 7 false alarms, and one wrong order number got through.
 - A small local model (Qwen3 4B) on the same 26 cases gave 306 false alarms. It is not usable.
 
-245 automated tests run on Linux and Windows.
+247 automated tests run on Linux and Windows.
 
 ## What it does not do yet
 
@@ -73,7 +73,7 @@ Read these numbers with their limits:
 
 ## How it is built
 
-With an AI coding assistant in the terminal (Claude Code). I decide what to build and set the rules (the model reads, code calculates, a person decides); the agent writes code and tests; automated tests and measured runs are what I trust, not the agent's word. Commits written this way carry a `Co-Authored-By` line.
+With an AI coding assistant in the terminal (Claude Code). I decide what to build and set the rules (the model reads, code calculates, a person decides); the agent writes code and tests; automated tests and measured runs check it. Commits written this way carry a `Co-Authored-By` line.
 
 Stack: Python, FastAPI, Pydantic, SQLite. Optional: the same flow in [LangGraph](LANGGRAPH.md) and an n8n workflow.
 

@@ -33,7 +33,7 @@ Si apre `http://127.0.0.1:8010` con 12 pratiche di prova. Per fermarlo: Ctrl+C.
 | Pratiche di prova | 26 |
 | Errori trovati | **18 su 18** |
 | Falsi allarmi | 11 |
-| Test automatici | 245, su Linux e Windows |
+| Test automatici | 247, su Linux e Windows |
 
 La prova col modello vero è del 22/12/2026, prima di sconti, aliquote per riga e note di credito: dopo, le istruzioni al modello sono cambiate e non è stata rifatta.
 

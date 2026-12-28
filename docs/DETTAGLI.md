@@ -195,7 +195,7 @@ Ogni colonna è la prima e unica lettura di pratiche mai viste prima dal program
 - Un documento conteneva istruzioni per ingannare il programma: il modello le ha ignorate. È un caso solo.
 - Risposte grezze, misure e campi sbagliati sono in `prove/risultati/`.
 
-**Test automatici**: `python -m pytest`, 245 superati su 245 (23 richiedono `requirements-langgraph.txt`, senza si saltano). Usano un modello finto e un server API finto.
+**Test automatici**: `python -m pytest`, 247 superati su 247 (23 richiedono `requirements-langgraph.txt`, senza si saltano). Usano un modello finto e un server API finto.
 
 **A mano, nel browser**: approvazione, correzione, registro, errore senza nome, vista da telefono, una pratica
 nuova caricata da file e letta dal modello.
