@@ -149,3 +149,20 @@ def test_dalla_pagina_fino_a_excel(tmp_path):
         web.post(f"/api/pratiche/{r.json()['id']}/decisione", json={"azione": "approva", "chi": "Prova"})
         ws = load_workbook(io.BytesIO(web.get("/api/approvate.xlsx").content))["Note di credito"]
         assert ws.max_row == 2 and ws.cell(2, 9).value == "AB-100" and ws.cell(2, 15).value == 60
+
+
+def test_copertura_parziale_con_due_problemi_nessuno_sparisce():
+    # Prezzo (+0,60 x 110 = 66,00) e quantità (+10 x 2,00 = 20,00): 86,00 di troppo, la nota ne rende 40,00.
+    fattura = doc("F-9", [riga("AB-100", "110", "2,60", "286,00")], "286,00", "22", "62,92", "348,92", ordine="OA-1")
+    r = caso(nota("40,00", "0,40", iva="8,80", totale="48,80"), fattura=fattura)
+    assert gravi(r) == [("prezzo", "errore", "46.00"), ("quantita", "errore", None)]
+    assert "Quantità diversa" in r["mail"] and "Prezzo diverso" in r["mail"]
+
+
+def test_la_nota_elettronica_non_si_chiama_fattura_nei_suoi_avvisi():
+    x = xml_nota().replace("<PrezzoTotale>90.00</PrezzoTotale>", "<PrezzoTotale>90.00</PrezzoTotale>", 1)
+    x = x.replace("<ImportoTotaleDocumento>201.30</ImportoTotaleDocumento>", "")
+    fattura = next(c for c in PRATICHE if c.name.startswith("51"))
+    r = elabora(crea_motore("esempi"), {**documenti_di(fattura), "nota": leggi_file("nota.xml", x.encode(), "nota")})
+    testi = [d["spiegazione"] for d in r["differenze"] if d["tipo"] == "totale_non_scritto"]
+    assert testi and "Nella nota di credito elettronica" in testi[0]

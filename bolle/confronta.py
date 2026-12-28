@@ -512,8 +512,10 @@ def _nota(nota, fattura, out, diff):
         if troppo > 0:
             prima = max(sue, key=lambda d: Decimal(d["euro"]))
             for d in sue:
-                if d is not prima or resto <= TOLLERANZA:
+                if resto <= TOLLERANZA:
                     d["livello"] = "nota"
+                elif d is not prima:
+                    d["euro"] = None  # resta aperto, ma quello che manca e' contato una volta sola
             prima["spiegazione"] += (
                 f" Coperto dalla nota di credito {numero_nota}." if resto <= TOLLERANZA else
                 f" La nota di credito {numero_nota} ne copre {euro(accredito)}, restano {euro(resto)}.")

@@ -519,6 +519,11 @@ def controlli(letture: dict, f: dict, tipo="fattura") -> list[dict]:
     for a in f["xml"]["avvisi"]:
         d = {"euro": None, **{k: v for k, v in a.items() if k not in ("righe", "riga_articolo")},
              "fonti": [punto(n) for n in a["righe"]]}
+        if tipo == "nota":  # gli avvisi della lettura sono scritti per la fattura
+            for k in ("titolo", "spiegazione"):
+                d[k] = (d[k].replace("Nella fattura elettronica", "Nella nota di credito elettronica")
+                        .replace("in fattura", "nella nota").replace("In fattura", "Nella nota")
+                        .replace("Dentro la fattura", "Dentro la nota").replace("La fattura", "La nota"))
         if a.get("riga_articolo") in risolti or (a["tipo"] == "piu_aliquote" and aliquote):
             d["livello"] = "nota"
         out.append(d)
