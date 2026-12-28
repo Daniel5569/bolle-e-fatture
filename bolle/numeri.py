@@ -73,6 +73,17 @@ def _intero(p: str) -> Optional[int]:
     return None if m is None or r is None else m * 1000 + r
 
 
+def netto(prezzo: Decimal, sconto: str) -> Optional[Decimal]:
+    """'10%' o 'sconto 10+5' applicati al prezzo, uno dopo l'altro. None se non e' una percentuale chiara:
+    uno sconto in euro, per esempio, puo' essere per pezzo o per tutta la riga."""
+    t = re.sub(r"sconto|sc\.|\s|%", "", sconto.lower()).lstrip("-")
+    if not re.fullmatch(r"\d{1,2}([.,]\d+)?(\+\d{1,2}([.,]\d+)?)*", t):
+        return None
+    for p in t.split("+"):
+        prezzo = prezzo * (100 - Decimal(p.replace(",", "."))) / 100
+    return prezzo
+
+
 def in_parole(testo: Optional[str]) -> Optional[Decimal]:
     """'quindici' -> 15, 'due dozzine' -> 24, 'tre euro e cinquanta' -> 3.50.
 

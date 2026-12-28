@@ -6,7 +6,7 @@ testo originale il campo diventa "da controllare" e non entra nei conti.
 import re
 from typing import Optional
 
-from .schema import CAMPI_RIGA, CAMPI_TESTATA, Documento
+from .schema import CAMPI_RIGA, CAMPI_RIGA_IN_PIU, CAMPI_TESTATA, Documento
 
 
 def _schema(valore: str) -> Optional[re.Pattern]:
@@ -32,7 +32,8 @@ def controlla(doc: Documento, testo: str) -> dict:
     non e' nel testo) | fuori_riga (il valore c'e', ma lontano dal suo articolo).
     """
     esito = {}
-    for campo in CAMPI_TESTATA:
+    # Il riferimento alla fattura c'e' solo nelle note di credito.
+    for campo in CAMPI_TESTATA + (("riferimento_fattura",) if doc.riferimento_fattura else ()):
         v = getattr(doc, campo)
         pos = posizioni(v, testo) if v else []
         esito[campo] = {"valore": v, "riga": pos[0] if pos else None,
@@ -55,12 +56,14 @@ def controlla(doc: Documento, testo: str) -> dict:
         ancora = ancore[i]
         # I valori di un articolo stanno dalla sua riga a quella dell'articolo dopo, al massimo 2 sotto.
         dopo = min((a for a in ancore if a and ancora and a > ancora), default=10**9)
-        for campo in CAMPI_RIGA:
+        for campo in CAMPI_RIGA + CAMPI_RIGA_IN_PIU:
             v = getattr(r, campo)
             pos = posizioni(v, testo) if v else []
             vicine = [p for p in pos if ancora and ancora <= p < min(dopo, ancora + 3)]
             stato = ("assente" if not v else "non_trovato" if not pos
                      else "ok" if vicine else "fuori_riga")
+            if campo == "aliquota_iva" and stato == "fuori_riga" and v == doc.aliquota_iva:
+                v, stato, pos = None, "assente", []  # il modello ha ripetuto l'aliquota di fondo pagina
             esito[f"righe.{i}.{campo}"] = {"valore": v, "stato": stato,
                                            "riga": vicine[0] if vicine else pos[0] if pos else None}
     return esito

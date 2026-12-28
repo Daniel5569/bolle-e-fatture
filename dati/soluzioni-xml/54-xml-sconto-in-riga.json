@@ -1,11 +1,5 @@
 {
- "segnalazioni": [
-  {
-   "tipo": "sconto_in_riga",
-   "livello": "controllare",
-   "euro": null
-  }
- ],
+ "segnalazioni": [],
  "fattura": {
   "fornitore": "Cuscinetti Meridiana Srl",
   "partita_iva": "IT00000000000",

@@ -13,15 +13,14 @@ from openpyxl.utils import get_column_letter
 from .confronta import ETICHETTE
 from .numeri import data, in_parole, numero
 
-FOGLI = (("fattura", "Fatture"), ("ordine", "Ordini"), ("ddt", "DDT"))
+FOGLI = (("fattura", "Fatture"), ("ordine", "Ordini"), ("ddt", "DDT"), ("nota", "Note di credito"))
 COLONNE = (("Pratica", 34), ("Fornitore", 30), ("Partita IVA", 17), ("Numero documento", 18), ("Data documento", 16),
            ("Ordine citato", 18), ("DDT citato", 14), ("Riga", 7), ("Codice articolo", 18), ("Descrizione", 38),
            ("Unità di misura", 16), ("Quantità", 11), ("Prezzo unitario", 15), ("Sconti", 18), ("Importo riga", 14),
            ("Aliquota IVA %", 14), ("Dati da controllare", 34), ("Punti segnalati nella pratica", 50),
            ("Approvata da", 22), ("Approvata il", 18))
 NUMERI = {"quantita", "prezzo_unitario", "importo", "aliquota_iva"}
-# "scontato": il prezzo e' quello scritto, lo sconto sta nella colonna accanto.
-BUONI = ("ok", "scontato", "facoltativo", "assente")
+BUONI = ("ok", "facoltativo", "assente")
 CONTROLLO = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\ufffe\uffff]")
 
 
@@ -50,11 +49,16 @@ def _righe(p, tipo):
         dubbi, x = [], xml["righe"][i] if xml else {}
         testata = [leggi(c, dubbi) for c in ("fornitore", "numero", "data", "riferimento_ordine")]
         riga = {c: leggi(f"righe.{i}.{c}", dubbi) for c in ("codice", "descrizione", "quantita", "prezzo_unitario", "importo")}
-        iva = numero(x["aliquota_iva"]) if xml else leggi("aliquota_iva", dubbi)
+        if xml:
+            sconti, iva = x.get("sconti"), numero(x["aliquota_iva"])
+        else:
+            sconti = leggi(f"righe.{i}.sconto", dubbi) if f"righe.{i}.sconto" in fonte else None
+            sua = f"righe.{i}.aliquota_iva"
+            iva = leggi(sua if fonte.get(sua, {}).get("valore") else "aliquota_iva", dubbi)
         yield [p["nome"], testata[0], xml and xml["partita_iva"], *testata[1:],
                xml and ("; ".join(d["numero"] for d in xml["ddt"]) or None),
                int(x["linea"]) if x.get("linea", "").isdigit() else i + 1, riga["codice"], riga["descrizione"], x.get("unita"),
-               riga["quantita"], riga["prezzo_unitario"], x.get("sconti"), riga["importo"], iva,
+               riga["quantita"], riga["prezzo_unitario"], sconti, riga["importo"], iva,
                ", ".join(dict.fromkeys(dubbi)) or None, aperti or None, ultima["chi"],
                datetime.fromisoformat(ultima["quando"]).replace(tzinfo=None)]
 
@@ -91,7 +95,7 @@ def scrivi(pratiche: list[dict]) -> bytes:
               "Approvare una pratica non corregge il documento: se la fattura ha un prezzo sbagliato, qui c'è il prezzo sbagliato. "
               "La colonna \"Punti segnalati nella pratica\" dice che cosa non tornava.",
               "\"Dati da controllare\": valori che il programma non ha potuto confermare. La cella è lasciata vuota.",
-              "Partita IVA, unità di misura, sconti e DDT citato ci sono solo per le fatture elettroniche.",
+              "Partita IVA, unità di misura e DDT citato ci sono solo per le fatture elettroniche.",
               "Il prezzo unitario è quello scritto nel documento, prima degli sconti. L'importo di riga è dopo gli sconti.",
               "Il file non è stato provato con un gestionale: prima di importarlo controllare colonne e formati."):
         wi.append([t])

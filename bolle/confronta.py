@@ -1,4 +1,4 @@
-"""Confronto fra ordine, DDT e fattura. Solo codice: qui il modello non entra.
+"""Confronto fra ordine, DDT, fattura e nota di credito. Solo codice: qui il modello non entra.
 
 Livelli delle differenze:
   errore       qualcosa non torna
@@ -6,19 +6,20 @@ Livelli delle differenze:
   nota         informazione utile, non blocca (es. consegna parziale fatturata giusta)
 """
 import re
-from decimal import Decimal
+from decimal import ROUND_HALF_UP, Decimal
 from difflib import SequenceMatcher
 
 from .foto import a_mano
-from .numeri import data, euro, in_parole, numero, prezzo_euro, quantita
+from .numeri import data, euro, in_parole, netto, numero, prezzo_euro, quantita
 from .schema import OBBLIGATORI, OBBLIGATORI_RIGA
 
 TOLLERANZA = Decimal("0.02")
-NOMI = {"ordine": "ordine", "ddt": "DDT", "fattura": "fattura"}
+NOMI = {"ordine": "ordine", "ddt": "DDT", "fattura": "fattura", "nota": "nota di credito"}
 ETICHETTE = {"fornitore": "fornitore", "numero": "numero", "data": "data", "imponibile": "imponibile",
              "aliquota_iva": "aliquota IVA", "iva": "importo IVA", "totale": "totale",
              "riferimento_ordine": "riferimento all'ordine", "codice": "codice", "quantita": "quantità",
-             "prezzo_unitario": "prezzo unitario", "importo": "importo", "descrizione": "descrizione"}
+             "prezzo_unitario": "prezzo unitario", "importo": "importo", "descrizione": "descrizione",
+             "sconto": "sconto", "riferimento_fattura": "riferimento alla fattura"}
 
 
 def _piatto(t):
@@ -40,8 +41,8 @@ class Lettura:
         self.linee = testo.split("\n")
 
     def val(self, percorso):
-        f = self.fonte[percorso]
-        return f["valore"] if f["stato"] == "ok" else None
+        f = self.fonte.get(percorso)
+        return f["valore"] if f and f["stato"] == "ok" else None
 
     def num(self, percorso):
         """Il numero, scritto in cifre o in parole. Lo converte il codice, mai il modello."""
@@ -56,12 +57,35 @@ class Lettura:
                 "testo": self.linee[n - 1].strip() if n else None}
 
     def righe(self):
-        return [{"i": i, "codice": self.val(f"righe.{i}.codice"),
-                 "descrizione": r["descrizione"],
-                 "quantita": self.num(f"righe.{i}.quantita"),
-                 "prezzo": self.num(f"righe.{i}.prezzo_unitario"),
-                 "scontata": self.fonte[f"righe.{i}.prezzo_unitario"]["stato"] == "scontato",
-                 "importo": self.num(f"righe.{i}.importo")} for i, r in enumerate(self.dati["righe"])]
+        """Il prezzo e' quello netto: se c'e' uno sconto che non si capisce, resta vuoto."""
+        extra = self.xml["righe"] if self.xml else None
+        out = []
+        for i, r in enumerate(self.dati["righe"]):
+            listino = self.num(f"righe.{i}.prezzo_unitario")
+            prezzo, sconto = listino, None
+            f = self.fonte.get(f"righe.{i}.sconto")
+            if extra and extra[i].get("netto"):
+                sconto, prezzo = extra[i]["sconti"], Decimal(extra[i]["netto"])
+            elif f and f["valore"]:
+                sconto = f["valore"]
+                prezzo = netto(listino, sconto) if f["stato"] == "ok" and listino is not None else None
+            out.append({"i": i, "codice": self.val(f"righe.{i}.codice"), "descrizione": r["descrizione"],
+                        "quantita": self.num(f"righe.{i}.quantita"), "listino": listino, "prezzo": prezzo,
+                        "sconto": sconto, "importo": self.num(f"righe.{i}.importo")})
+        return out
+
+    def aliquote(self):
+        """L'aliquota di ogni riga. Senza quella di riga vale quella di fondo pagina, ma solo se e' l'unica."""
+        if self.xml:
+            return [numero(r["aliquota_iva"]) for r in self.xml["righe"]]
+        sue = [self.num(f"righe.{i}.aliquota_iva") if f"righe.{i}.aliquota_iva" in self.fonte else None
+               for i in range(len(self.dati["righe"]))]
+        scritte = {a for a in sue if a is not None}
+        fondo = self.num("aliquota_iva")
+        unica = fondo if not scritte or scritte == {fondo} else None
+        if fondo is None and len(scritte) == 1 and None not in sue:
+            unica = scritte.pop()
+        return [unica if a is None else a for a in sue]
 
 
 def _raggruppa(lettura):
@@ -82,8 +106,8 @@ def confronta(letture: dict) -> list[dict]:
     """letture: {tipo: Lettura}, il DDT o l'ordine possono mancare."""
     out = []
 
-    def diff(tipo, titolo, spiegazione, valore=None, livello="errore", fonti=()):
-        out.append({"tipo": tipo, "titolo": titolo, "spiegazione": spiegazione, "livello": livello,
+    def diff(tipo, titolo, spiegazione, valore=None, livello="errore", fonti=(), articolo=None):
+        out.append({**({"articolo": articolo} if articolo else {}),"tipo": tipo, "titolo": titolo, "spiegazione": spiegazione, "livello": livello,
                     "euro": str(valore.quantize(Decimal("0.01"))) if valore is not None else None,
                     "fonti": [f for f in fonti if f]})
 
@@ -108,7 +132,14 @@ def confronta(letture: dict) -> list[dict]:
             if len(parti) == 3:
                 r = l.dati["righe"][int(parti[1])]
                 di_chi = f" dell'articolo {r['codice'] or r['descrizione'] or int(parti[1]) + 1}"
-            if f["stato"] == "assente" and obbl and l.foto:
+            if (tipo, percorso) == ("fattura", "aliquota_iva") and l.aliquote() and None not in l.aliquote():
+                if f["stato"] == "assente":
+                    continue  # le aliquote sono scritte riga per riga
+            if campo == "sconto" and f["stato"] == "ok" and netto(Decimal(1), f["valore"]) is None:
+                diff("valore_non_verificato", f"Da controllare: sconto ({NOMI[tipo]})",
+                     f"\"{f['valore']}\"{di_chi} non è una percentuale chiara: il prezzo di quella riga non è stato confrontato.",
+                     livello="controllare", fonti=[l.dove(percorso)])
+            elif f["stato"] == "assente" and obbl and l.foto:
                 # In una foto "non c'e'" e "non si legge" non si distinguono: niente richiesta al fornitore.
                 diff("campo_non_letto", f"Non letto: {ETICHETTE[campo]} ({NOMI[tipo]})",
                      f"Nella foto manca o non si legge: {ETICHETTE[campo]}{di_chi}. Guardare la foto.",
@@ -175,7 +206,12 @@ def confronta(letture: dict) -> list[dict]:
     # 3. Articoli.
     if fattura:
         _articoli(ordine, ddt, fattura, diff)
+        _aliquote_di_riga(ordine, fattura, diff)
         _conti(ordine, fattura, diff)
+    if "nota" in letture:
+        _nota(letture["nota"], fattura, out, diff)
+    for d in out:
+        d.pop("articolo", None)  # serve solo per togliere quello che la nota accredita
     return out
 
 
@@ -233,19 +269,36 @@ def _articoli(ordine, ddt, fattura, diff):
             consegna = "" if d is None else (" Nel DDT c'è." if rd else " Non c'è nemmeno nel DDT.")
             diff("riga_in_piu", f"Riga in più in fattura: {nome}",
                  f"\"{rf[0]['descrizione'] or nome}\" è in fattura ma non nell'ordine.{consegna}",
-                 tot, fonti=[punto(fattura, rf, "importo")])
+                 tot, fonti=[punto(fattura, rf, "importo")], articolo=_piatto(rf[0]["codice"]))
             continue
 
-        # Prezzo: fattura contro ordine, riga per riga.
+        # Prezzo netto: fattura contro ordine, riga per riga.
         po = ro[0]["prezzo"] if ro else None
+
+        def come(listino_netto, r):
+            testo = prezzo_euro(listino_netto)
+            return testo + (f" netti ({prezzo_euro(r['listino'])}, sconto {r['sconto'].removeprefix('sconto ')})"
+                            if r["sconto"] and r["listino"] is not None else "")
+
         for r in rf:
-            if po is not None and r["prezzo"] is not None and r["prezzo"] != po:
+            if po is None or r["prezzo"] is None:
+                continue
+            diverso = abs(r["prezzo"] - po) >= Decimal("0.005") if r["sconto"] or ro[0]["sconto"] else r["prezzo"] != po
+            if diverso and r["sconto"] and not ro[0]["sconto"] and r["prezzo"] < po:
+                # L'ordine non parla di sconti: non si sa se il suo prezzo era gia' scontato. Niente euro inventati.
+                if not fattura.xml:  # la fattura elettronica ha gia' il suo avviso
+                    diff("sconto_in_riga", f"Sconto che l'ordine non riporta: {nome}",
+                         f"Ordinato a {prezzo_euro(po)}, fatturato a {come(r['prezzo'], r)}. Va confermato a mano.",
+                         livello="controllare",
+                         fonti=[punto(ordine, ro, "prezzo_unitario"), fattura.dove(f"righe.{r['i']}.prezzo_unitario")])
+                continue
+            if diverso:
                 delta = (r["prezzo"] - po) * r["quantita"] if r["quantita"] is not None else None
                 diff("prezzo", f"Prezzo diverso: {nome}",
-                     f"Ordinato a {prezzo_euro(po)}, fatturato a {prezzo_euro(r['prezzo'])}"
+                     f"Ordinato a {come(po, ro[0])}, fatturato a {come(r['prezzo'], r)}"
                      + (f", quantità {quantita(r['quantita'])}." if r["quantita"] is not None else "."),
                      delta, fonti=[punto(ordine, ro, "prezzo_unitario"),
-                                   fattura.dove(f"righe.{r['i']}.prezzo_unitario")])
+                                   fattura.dove(f"righe.{r['i']}.prezzo_unitario")], articolo=_piatto(r["codice"]))
 
         # Quantita': si paga al massimo quello che e' stato ordinato e consegnato.
         qo = _somma(ro) if ro else None
@@ -262,10 +315,9 @@ def _articoli(ordine, ddt, fattura, diff):
             f"fatturati {quantita(qf)}") if x)
         if atteso is not None and qf != atteso:
             verso = "Fatturato più del dovuto" if qf > atteso else "Fatturato meno del consegnato"
-            scontata = any(r["scontata"] for r in rf)  # con uno sconto gli euro precisi non si sanno
             diff("quantita", f"Quantità diversa: {nome}", f"{racconto[0].upper()}{racconto[1:]}. {verso}.",
-                 None if scontata else (qf - atteso) * (po if po is not None else prezzo)
-                 if (po is not None or prezzo is not None) else None, fonti=fonti)
+                 (qf - atteso) * (po if po is not None else prezzo)
+                 if (po is not None or prezzo is not None) else None, fonti=fonti, articolo=_piatto(rf[0]["codice"]))
         elif qo is not None and qd is not None and qd != qo:
             diff("consegna_parziale", f"Consegna diversa dall'ordine: {nome}",
                  f"{racconto[0].upper()}{racconto[1:]}. La fattura segue la consegna: è corretta.",
@@ -286,38 +338,194 @@ def _articoli(ordine, ddt, fattura, diff):
                  livello="nota", fonti=[punto(l, r, "codice")])
 
 
+def _aliquote_di_riga(ordine, fattura, diff):
+    """Serve quando le aliquote cambiano da riga a riga. Con una sola per documento basta il confronto in `_conti`."""
+    if not ordine:
+        return
+    qui, la = fattura.aliquote(), ordine.aliquote()
+    scritte_nell_ordine = [ordine.val(f"righe.{i}.aliquota_iva") if f"righe.{i}.aliquota_iva" in ordine.fonte else None
+                           for i in range(len(la))]
+    if len(set(qui)) < 2 and not any(scritte_nell_ordine):
+        return
+    righe_ordine = {_piatto(r["codice"]): r["i"] for r in ordine.righe() if r["codice"]}
+    for r in fattura.righe():
+        i = righe_ordine.get(_piatto(r["codice"]))
+        natura = fattura.xml and fattura.xml["righe"][r["i"]]["natura"]
+        if i is None or natura or None in (qui[r["i"]], la[i]) or qui[r["i"]] == la[i]:
+            continue
+        di_riga = scritte_nell_ordine[i]
+        delta = r["importo"] * (qui[r["i"]] - la[i]) / 100 if di_riga and r["importo"] is not None else None
+        campo = f"righe.{r['i']}.aliquota_iva"
+        diff("iva_riga", f"Aliquota IVA diversa dall'ordine: {r['codice']}",
+             f"Nell'ordine è {quantita(la[i])}%, in fattura {quantita(qui[r['i']])}%."
+             + ("" if di_riga else " L'ordine scrive una sola aliquota per tutto: decide chi tiene la contabilità."),
+             delta, "errore" if di_riga else "controllare",
+             fonti=[ordine.dove(f"righe.{i}.aliquota_iva" if di_riga else "aliquota_iva"),
+                    fattura.dove(campo if campo in fattura.fonte else f"righe.{r['i']}.codice")])
+
+
 def _conti(ordine, fattura, diff):
     righe = fattura.righe()
     for r in righe:
         if None not in (r["quantita"], r["prezzo"], r["importo"]):
             giusto = r["quantita"] * r["prezzo"]
-            if abs(r["importo"] - giusto) > TOLLERANZA:
+            # Chi sconta puo' arrotondare il prezzo netto ai centesimi prima di moltiplicare: vale anche quello.
+            arrotondato = r["quantita"] * r["prezzo"].quantize(Decimal("0.01")) if r["sconto"] else giusto
+            if min(abs(r["importo"] - giusto), abs(r["importo"] - arrotondato)) > TOLLERANZA:
+                if fattura.xml and r["sconto"]:
+                    continue  # la lettura dell'XML l'ha gia' segnalato
                 diff("importo_riga", f"Importo di riga sbagliato: {r['codice']}",
-                     f"{quantita(r['quantita'])} × {prezzo_euro(r['prezzo'])} fa {euro(giusto)}, "
+                     f"{quantita(r['quantita'])} × {prezzo_euro(r['prezzo'])}{' netti' if r['sconto'] else ''} fa {euro(giusto)}, "
                      f"in fattura c'è {euro(r['importo'])}.", r["importo"] - giusto,
-                     fonti=[fattura.dove(f"righe.{r['i']}.importo")])
+                     fonti=[fattura.dove(f"righe.{r['i']}.importo")], articolo=_piatto(r["codice"]))
     imp, aliq, iva, tot = (fattura.num(c) for c in ("imponibile", "aliquota_iva", "iva", "totale"))
     importi = [r["importo"] for r in righe]
     if "imponibile" not in fattura.salta and imp is not None and importi and None not in importi and abs(imp - sum(importi)) > TOLLERANZA:
         diff("imponibile", "L'imponibile non torna",
              f"La somma delle righe fa {euro(sum(importi))}, in fattura c'è {euro(imp)}.",
              imp - sum(importi), fonti=[fattura.dove("imponibile")])
-    ao = ordine.num("aliquota_iva") if ordine else None
-    if None not in (ao, aliq) and ao != aliq:
-        diff("iva", "Aliquota IVA diversa dall'ordine",
-             f"Nell'ordine è {quantita(ao)}%, in fattura {quantita(aliq)}%.",
-             imp * (aliq - ao) / 100 if imp is not None else None,
-             fonti=[ordine.dove("aliquota_iva"), fattura.dove("aliquota_iva")])
-    if None not in (imp, aliq, iva):
-        giusta = (imp * aliq / 100).quantize(Decimal("0.01"))
-        if abs(iva - giusta) > TOLLERANZA:
-            diff("iva", "IVA calcolata male",
-                 f"Il {quantita(aliq)}% di {euro(imp)} è {euro(giusta)}, in fattura c'è {euro(iva)}.",
-                 iva - giusta, fonti=[fattura.dove("imponibile"), fattura.dove("iva")])
+    per_riga = fattura.aliquote()
+    if not fattura.xml and len({a for a in per_riga if a is not None}) > 1:
+        # La fattura elettronica ha il suo riepilogo per aliquota, controllato in fatturapa.py.
+        _iva_mista(fattura, per_riga, importi, iva, diff)
+    else:
+        if aliq is None and not fattura.xml and len(set(per_riga)) == 1:
+            aliq = per_riga[0]  # scritta solo riga per riga, ma sempre la stessa
+        ao = ordine.num("aliquota_iva") if ordine else None
+        if None not in (ao, aliq) and ao != aliq:
+            diff("iva", "Aliquota IVA diversa dall'ordine",
+                 f"Nell'ordine è {quantita(ao)}%, in fattura {quantita(aliq)}%.",
+                 imp * (aliq - ao) / 100 if imp is not None else None,
+                 fonti=[ordine.dove("aliquota_iva"), fattura.dove("aliquota_iva")])
+        if None not in (imp, aliq, iva):
+            giusta = (imp * aliq / 100).quantize(Decimal("0.01"))
+            if abs(iva - giusta) > TOLLERANZA:
+                diff("iva", "IVA calcolata male",
+                     f"Il {quantita(aliq)}% di {euro(imp)} è {euro(giusta)}, in fattura c'è {euro(iva)}.",
+                     iva - giusta, fonti=[fattura.dove("imponibile"), fattura.dove("iva")])
     if "totale" not in fattura.salta and None not in (imp, iva, tot) and abs(tot - imp - iva) > TOLLERANZA:
         diff("totale", "Il totale non torna",
              f"{euro(imp)} più {euro(iva)} di IVA fa {euro(imp + iva)}, in fattura c'è {euro(tot)}.",
              tot - imp - iva, fonti=[fattura.dove("totale")])
+
+
+def _iva_mista(fattura, per_riga, importi, iva, diff):
+    """Più aliquote in un documento letto dal testo: l'imposta attesa si rifà dalle righe."""
+    if None in per_riga or None in importi:
+        diff("iva_non_controllabile", "IVA non controllata",
+             "Le righe hanno aliquote diverse e a qualcuna mancano l'aliquota o l'importo: rifare il conto a mano.",
+             livello="controllare")
+        return
+    basi = {}
+    for a, v in zip(per_riga, importi):
+        basi[a] = basi.get(a, Decimal(0)) + v
+    giusta = sum((v * a / 100).quantize(Decimal("0.01"), ROUND_HALF_UP) for a, v in basi.items())
+    if iva is not None and abs(iva - giusta) > TOLLERANZA:
+        diff("iva", "IVA calcolata male",
+             " più ".join(f"{quantita(a)}% di {euro(v)}" for a, v in sorted(basi.items())) +
+             f" fa {euro(giusta)}, in fattura c'è {euro(iva)}.", iva - giusta, fonti=[fattura.dove("iva")])
+
+
+def _conti_nota(nota, diff):
+    """I conti della nota stessa. Il segno non conta: alcuni la scrivono con il meno, altri senza."""
+    def num(c):
+        v = nota.num(c)
+        return None if v is None else abs(v)
+
+    righe = nota.righe()
+    for r in righe:
+        if None in (r["quantita"], r["prezzo"], r["importo"]) or (nota.xml and r["sconto"]):
+            continue
+        giusto, scritto = abs(r["quantita"] * r["prezzo"]), abs(r["importo"])
+        if abs(scritto - giusto) > TOLLERANZA:
+            diff("importo_riga_nota", f"Importo di riga sbagliato nella nota: {r['codice']}",
+                 f"Quantità per prezzo fa {euro(giusto)}, nella nota c'è {euro(scritto)}.", scritto - giusto,
+                 fonti=[nota.dove(f"righe.{r['i']}.importo")])
+    imp, iva, tot, aliq = num("imponibile"), num("iva"), num("totale"), num("aliquota_iva")
+    importi = [abs(r["importo"]) if r["importo"] is not None else None for r in righe]
+    if "imponibile" not in nota.salta and imp is not None and importi and None not in importi \
+            and abs(imp - sum(importi)) > TOLLERANZA:
+        diff("imponibile_nota", "L'imponibile della nota non torna",
+             f"La somma delle righe fa {euro(sum(importi))}, nella nota c'è {euro(imp)}.", imp - sum(importi),
+             fonti=[nota.dove("imponibile")])
+    if None not in (imp, aliq, iva) and len(set(nota.aliquote())) <= 1:
+        giusta = (imp * aliq / 100).quantize(Decimal("0.01"), ROUND_HALF_UP)
+        if abs(iva - giusta) > TOLLERANZA:
+            diff("iva_nota", "IVA calcolata male nella nota",
+                 f"Il {quantita(aliq)}% di {euro(imp)} è {euro(giusta)}, nella nota c'è {euro(iva)}.", iva - giusta,
+                 fonti=[nota.dove("iva")])
+    if "totale" not in nota.salta and None not in (imp, iva, tot) and abs(tot - imp - iva) > TOLLERANZA:
+        diff("totale_nota", "Il totale della nota non torna",
+             f"{euro(imp)} più {euro(iva)} di IVA fa {euro(imp + iva)}, nella nota c'è {euro(tot)}.",
+             tot - imp - iva, fonti=[nota.dove("totale")])
+
+
+def _accrediti(nota, fattura, diff) -> dict:
+    """{codice: imponibile accreditato}. Quello che non si abbina con certezza va a una persona."""
+    in_fattura = {_piatto(r["codice"]) for r in fattura.righe() if r["codice"]}
+    out = {}
+    for r in nota.righe():
+        importo = r["importo"]
+        stato = nota.fonte.get(f"righe.{r['i']}.importo", {}).get("stato")
+        if importo is None and stato == "assente" and None not in (r["quantita"], r["prezzo"]):
+            importo = r["quantita"] * r["prezzo"]
+        if importo is None:
+            continue  # c'e' gia' il "da controllare"
+        k = _piatto(r["codice"])
+        if k not in in_fattura:
+            diff("nota_articolo_estraneo", f"La nota accredita un articolo da abbinare a mano: "
+                 f"{r['codice'] or r['descrizione'] or r['i'] + 1}",
+                 f"{euro(abs(importo))} non tolti dalle differenze: il codice non è fra quelli della fattura.",
+                 livello="controllare", fonti=[nota.dove(f"righe.{r['i']}.importo")])
+            continue
+        out[k] = out.get(k, Decimal(0)) + abs(importo)
+    return out
+
+
+def _nota(nota, fattura, out, diff):
+    """Toglie dalle differenze di ogni articolo quello che la nota di credito accredita."""
+    _conti_nota(nota, diff)
+    numero_nota = nota.val("numero") or "(senza numero)"
+    cita = nota.val("riferimento_fattura")
+    qui = fattura and fattura.val("numero")
+    fonti = [nota.dove("riferimento_fattura") if cita else None, fattura.dove("numero") if qui else None]
+    x, y = _piatto(cita).lstrip("0"), _piatto(qui).lstrip("0")
+    if not x or not y or (x != y and (x in y or y in x)):
+        diff("nota_non_collegata", "Nota di credito da collegare a mano",
+             ("Nella pratica non c'è la fattura." if not fattura else
+              f"La nota cita \"{cita or 'nessuna fattura'}\", la fattura è la {qui or '(senza numero)'}.")
+             + " Il suo importo non è stato tolto dalle differenze.", livello="controllare", fonti=fonti)
+        return
+    if x != y:
+        diff("nota_altra_fattura", "La nota di credito cita un'altra fattura",
+             f"La nota {numero_nota} cita la fattura {cita}, quella della pratica è la {qui}.", fonti=fonti)
+        return
+    nomi = nota.val("fornitore"), fattura.val("fornitore")
+    if all(nomi) and _simili(*nomi) < 0.8:
+        return  # fornitore diverso: gia' segnalato, non si compensa niente
+    for k, accredito in _accrediti(nota, fattura, diff).items():
+        sue = [d for d in out if d.get("articolo") == k and d["euro"] is not None]
+        if any(d["tipo"] == "riga_in_piu" for d in sue):  # l'importo intero comprende gia' gli errori di conto
+            sue = [d for d in sue if d["tipo"] != "importo_riga"]
+        troppo = sum((Decimal(d["euro"]) for d in sue), Decimal(0))
+        resto = max(troppo, Decimal(0)) - accredito
+        if troppo > 0:
+            prima = max(sue, key=lambda d: Decimal(d["euro"]))
+            for d in sue:
+                if resto <= TOLLERANZA:
+                    d["livello"] = "nota"
+                elif d is not prima:
+                    d["euro"] = None  # resta aperto, ma quello che manca e' contato una volta sola
+            prima["spiegazione"] += (
+                f" Coperto dalla nota di credito {numero_nota}." if resto <= TOLLERANZA else
+                f" La nota di credito {numero_nota} ne copre {euro(accredito)}, restano {euro(resto)}.")
+            if resto > TOLLERANZA:
+                prima["euro"] = str(resto.quantize(Decimal("0.01")))
+        if -resto > TOLLERANZA:
+            diff("nota_oltre", "La nota accredita più della differenza trovata",
+                 f"Sull'articolo {k.upper()} la nota {numero_nota} accredita {euro(accredito)}, "
+                 f"{euro(-resto)} oltre quello che risulta di troppo.", -resto, "controllare",
+                 fonti=[nota.dove("numero")])
 
 
 def esito(differenze: list[dict]) -> str:

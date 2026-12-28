@@ -21,11 +21,11 @@ def componi(letti: dict, testi: dict) -> dict:
     # Di una foto si mostra la trascrizione: le righe citate sono quelle.
     testi = {t: l.get("trascrizione") or (testi[t].testo if isinstance(testi[t], FatturaXml) else testi[t])
              for t, l in letti.items()}
-    xml = letti["fattura"] if letti.get("fattura", {}).get("xml") else None
-    if xml:
-        scegli_codici(letti)
+    elettronici = [t for t in ("fattura", "nota") if letti.get(t, {}).get("xml")]
+    for t in elettronici:
+        scegli_codici(letti, t)
     letture = {t: Lettura(l, testi[t]) for t, l in letti.items()}
-    differenze = confronta(letture) + (controlli(letture, xml) if xml else [])
+    differenze = confronta(letture) + [d for t in elettronici for d in controlli(letture, letti[t], t)]
     return {"documenti": {t: {"testo": testi[t], "dati": l["dati"], "fonte": l["fonte"],
                                "foto": l.get("pagine", 0),
                                **({"xml": {k: v for k, v in l["xml"].items() if k != "avvisi"}} if l.get("xml") else {})}

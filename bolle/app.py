@@ -30,6 +30,7 @@ class Testi(BaseModel):
     ordine: str = Field("", max_length=100_000)
     ddt: str = Field("", max_length=100_000)
     fattura: str = Field("", max_length=100_000)
+    nota: str = Field("", max_length=100_000)
 
 
 class Decisione(BaseModel):
@@ -108,7 +109,7 @@ def crea_app(archivio=None, motore=None, esempi=True):
             testo = getattr(t, k)
             try:
                 # L'XML incollato e' gia' testo: la codifica scritta nel file non vale piu'.
-                testi[k] = leggi_fattura(testo.encode(), codifica="utf-8") if sembra_fattura("", testo.encode()) else testo
+                testi[k] = leggi_fattura(testo.encode(), codifica="utf-8", nota=k == "nota") if sembra_fattura("", testo.encode()) else testo
             except ValueError as e:
                 raise HTTPException(422, f"{k}: {e}") from e
         return salva(t.nome, testi)
@@ -116,16 +117,16 @@ def crea_app(archivio=None, motore=None, esempi=True):
     @app.post("/api/pratiche/file", status_code=201)
     def nuova_da_file(nome: str = Form(min_length=1, max_length=120),
                       ordine: Optional[UploadFile] = File(None), ddt: Optional[UploadFile] = File(None),
-                      fattura: Optional[UploadFile] = File(None)):
+                      fattura: Optional[UploadFile] = File(None), nota: Optional[UploadFile] = File(None)):
         testi = {}
-        for tipo, f in (("ordine", ordine), ("ddt", ddt), ("fattura", fattura)):
+        for tipo, f in (("ordine", ordine), ("ddt", ddt), ("fattura", fattura), ("nota", nota)):
             if f is None or not f.filename:
                 continue
             contenuto = f.file.read(MASSIMO + 1)
             if len(contenuto) > MASSIMO:
                 raise HTTPException(413, f"{f.filename}: file troppo grande (massimo 10 MB).")
             try:
-                testi[tipo] = leggi_file(f.filename, contenuto)
+                testi[tipo] = leggi_file(f.filename, contenuto, tipo)
             except ValueError as e:
                 raise HTTPException(422, f"{f.filename}: {e}") from e
         return salva(nome, testi)

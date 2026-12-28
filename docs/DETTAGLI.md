@@ -1,6 +1,6 @@
 # Bolle e fatture: dettagli tecnici, prove e limiti
 
-[Torna al README](../README.md). I percorsi scritti qui partono dalla cartella del progetto.
+[Torna al README](../README.it.md). I percorsi scritti qui partono dalla cartella del progetto.
 
 ## Collegare un modello
 
@@ -45,10 +45,22 @@ Per i modelli che ragionano: `--max-token` (8000) comprende il ragionamento; con
    controllato; se la risposta non lo rispetta si riprova una volta, poi errore.
 2. **Non si fida** (`bolle/fonte.py`). Ogni valore viene cercato nel testo originale. Se non c'è, o se non sta
    accanto al suo articolo, diventa "da controllare" e resta fuori dai conti.
-3. **Confronta** (`bolle/confronta.py`). Quantità, prezzi, IVA e totali: solo codice, nessun modello.
+3. **Confronta** (`bolle/confronta.py`). Quantità, prezzi netti, IVA, totali e nota di credito: solo codice, nessun modello.
    Ogni differenza indica la riga del documento.
 4. **Prepara la mail** (`bolle/posta.py`). Testo composto dal codice, con le cifre del confronto.
 5. **Una persona decide**. Nome obbligatorio; il registro non si può modificare, e se ne va solo insieme alla sua pratica.
+
+## Sconti, aliquote e note di credito (28/12/2026)
+
+- **Sconti in riga**: percentuali, anche a cascata (`10+5`). Si confronta il prezzo netto. Uno sconto in euro o non chiaro
+  lascia quel prezzo fuori dal confronto. Se l'ordine non parla di sconti e il netto è più basso, lo conferma una persona.
+- **Più aliquote**: l'imposta si rifà dalle righe e ogni riga si confronta con l'aliquota dell'ordine. Se l'ordine ne scrive
+  una sola per tutto, la differenza va a una persona, senza dirla errore.
+- **Nota di credito**: quarto documento, facoltativo. L'importo accreditato su un articolo si toglie dalle differenze di
+  quell'articolo solo se la nota cita quella fattura e il fornitore è lo stesso. Si abbina per codice. Un codice che non si
+  trova, un accredito più grande della differenza o una fattura non citata vanno a una persona. Legge anche la TD04 elettronica.
+- **Limiti**: la nota si carica insieme alla fattura, non si aggiunge dopo. Il flusso n8n non la passa al programma.
+  Nessuna di queste funzioni è stata provata con un modello vero: i test usano un modello finto.
 
 ## Cancellare una pratica
 
@@ -74,9 +86,9 @@ dall'[elenco controlli SdI 2.0](https://www.fatturapa.gov.it/export/documenti/fa
 - **Legge**: fornitore, partita IVA, numero, data, righe (codici, descrizione, quantità, unità, prezzo, sconti, totale, IVA),
   riepilogo IVA, totale, ordini e DDT citati. Con più codici per riga usa quello che si ritrova nell'ordine o nel DDT.
 - **Controlla in più**: il numero del DDT citato, i conti degli sconti, i conti di ogni aliquota IVA.
-- **Passa a una persona**: sconti in riga (il prezzo scontato **non** viene confrontato con l'ordine), righe senza codice o
-  senza quantità, più ordini o più DDT, più aliquote, operazioni senza IVA, bollo, ritenute, cassa, spese accessorie.
-- **Rifiuta con un errore**: più fatture nello stesso file, note di credito e altri tipi (accetta TD01, TD24, TD25), fattura
+- **Passa a una persona**: sconti che l'ordine non riporta, righe senza codice o
+  senza quantità, più ordini o più DDT, aliquote che l'ordine non permette di confrontare, operazioni senza IVA, bollo, ritenute, cassa, spese accessorie.
+- **Rifiuta con un errore**: più fatture nello stesso file, altri tipi di documento (come fattura accetta TD01, TD24, TD25; come nota di credito TD04), fattura
   semplificata, valute diverse dall'euro.
 - **La firma del `.p7m` non viene controllata**: la fattura viene solo estratta, e la pagina lo dice.
 - **Sicurezza**: ogni XML con un DOCTYPE viene rifiutato (quindi niente entità, interne o esterne); massimo 5 MB e 1000 righe.
@@ -84,7 +96,8 @@ dall'[elenco controlli SdI 2.0](https://www.fatturapa.gov.it/export/documenti/fa
 
 **Prova del 23/12/2026**: 8 fatture inventate, valide per lo schema ufficiale, soluzioni in git prima del programma. 232 campi
 giusti su 232, 7 segnalazioni attese su 7, nessuna di troppo. Vale meno di quanto sembra: le ha scritte la stessa mano che ha
-scritto il programma. **Nessuna fattura vera è stata provata.** Si rifà con `python prove/prova_xml.py`.
+scritto il programma. Il 28/12 sono cambiate le segnalazioni attese di due casi (sconto e due aliquote), perché ora il
+programma li confronta. **Nessuna fattura vera è stata provata.** Si rifà con `python prove/prova_xml.py`.
 
 ## Excel delle righe approvate
 
@@ -182,7 +195,7 @@ Ogni colonna è la prima e unica lettura di pratiche mai viste prima dal program
 - Un documento conteneva istruzioni per ingannare il programma: il modello le ha ignorate. È un caso solo.
 - Risposte grezze, misure e campi sbagliati sono in `prove/risultati/`.
 
-**Test automatici**: `python -m pytest`, 212 superati su 212 (23 richiedono `requirements-langgraph.txt`, senza si saltano). Usano un modello finto e un server API finto.
+**Test automatici**: `python -m pytest`, 247 superati su 247 (23 richiedono `requirements-langgraph.txt`, senza si saltano). Usano un modello finto e un server API finto.
 
 **A mano, nel browser**: approvazione, correzione, registro, errore senza nome, vista da telefono, una pratica
 nuova caricata da file e letta dal modello.
@@ -202,8 +215,8 @@ nuova caricata da file e letta dal modello.
 - Non controlla la firma digitale e non divide i lotti di fatture elettroniche. Non legge le foto HEIC dell'iPhone: vanno salvate in JPG.
 - Non interpreta le scritte a mano: le segnala, quando le vede.
 - Non si accorge da solo se in una foto salta un'intera riga: di solito lo mostrano i totali o il confronto fra i documenti.
-- Non gestisce sconti in riga, più aliquote IVA, spese di trasporto, note di credito, unità di misura diverse. Nelle fatture
-  elettroniche sconti, aliquote e spese vengono segnalati, le note di credito rifiutate; le unità di misura non sono confrontate.
+- Non gestisce spese di trasporto, sconti in euro, unità di misura diverse. Nelle fatture elettroniche le spese vengono
+  segnalate; le unità di misura non sono confrontate.
 - Non controlla che la fattura sia intestata all'azienda giusta.
 - Non permette di correggere un campo letto male: si può correggere solo la mail.
 - Non converte quantità vaghe ("una decina") né prezzi dubbi ("tre euro e cinque"): li lascia a una persona.

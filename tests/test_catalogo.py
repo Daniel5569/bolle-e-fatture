@@ -1,6 +1,5 @@
 """Catalogo fotografato: il confronto fra le due letture e le uscite. Nessun modello."""
 import json
-from pathlib import Path
 
 from openpyxl import load_workbook
 

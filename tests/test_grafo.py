@@ -109,7 +109,8 @@ class M:
             fine = time.time() + 20          # aspetta che gli altri due documenti siano salvati
             while time.time() < fine:
                 with sqlite3.connect(g) as c:
-                    if c.execute("select count(*) from writes where channel='letti'").fetchone()[0] >= 2:
+                    # tre: anche l'ingresso scrive "letti" (vuoto), prima dei due documenti
+                    if c.execute("select count(*) from writes where channel='letti'").fetchone()[0] >= 3:
                         os._exit(9)
                 time.sleep(0.05)
             os._exit(8)
