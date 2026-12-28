@@ -32,6 +32,9 @@ Campi:
 - riferimento_ordine: in DDT e fatture, il numero dell'ordine a cui si riferiscono. In un ordine metti null.
 - righe: una voce per ogni articolo, nell'ordine del documento. codice, descrizione, quantita (solo il numero, senza unita' di misura), prezzo_unitario e importo (solo il numero, senza simbolo dell'euro).
 - imponibile, iva, totale: solo il numero. aliquota_iva: solo il numero della percentuale.
+- sconto (di riga): lo sconto scritto su quella riga, come e' scritto ("10%", "10+5"). Se la riga non ne ha, null. Il prezzo_unitario resta quello prima dello sconto.
+- aliquota_iva di riga: solo se la riga scrive la sua aliquota, altrimenti null.
+- riferimento_fattura: solo in una nota di credito, il numero della fattura che corregge; negli altri documenti null.
 
 Schema JSON:
 {schema}"""

@@ -318,6 +318,7 @@ def leggi_fattura(b: bytes, busta=False, codifica=None) -> FatturaXml:
             netto = applica(netto)
         extra.append({"linea": numero_linea, "unita": um, "aliquota_iva": _ita(aliquota, 0),
                       "sconti": ", ".join(s for s, _ in sconti) or None, "codici": [v for _, v in codici],
+                      "netto": str(netto) if sconti else None,
                       "natura": natura})
         if not codici:
             avviso("senza_codice", f"Riga senza codice articolo: {nome}",
@@ -330,11 +331,10 @@ def leggi_fattura(b: bytes, busta=False, codifica=None) -> FatturaXml:
             avviso("riga_speciale", f"Riga di tipo {SPECIALI.get(speciale, speciale)}: {nome}",
                    f"La riga {numero_linea} vale {euro(totale)} e non è una vendita normale: va guardata.", [n])
         if sconti:
-            # L'ordine non dice se il suo prezzo e' gia' scontato: lo decide una persona, non il confronto.
-            fonte[f"righe.{i}.prezzo_unitario"]["stato"] = "scontato"
             avviso("sconto_in_riga", f"Sconto in riga: {nome}",
                    f"Prezzo {_ita(prezzo)}, {', '.join(s for s, _ in sconti)}: netto {_ita(netto.quantize(Decimal('0.00000001')))}. "
-                   "Il programma non confronta i prezzi scontati con l'ordine: va fatto a mano.", [n])
+                   "Il confronto con l'ordine usa il prezzo netto.", [n])
+            avvisi[-1]["riga_articolo"] = i
         giusto = netto * (qta if qta is not None else 1)
         if (sconti or qta is None) and abs(giusto - totale) > TOLLERANZA:
             avviso("importo_riga", f"Importo di riga sbagliato: {nome}",
@@ -371,7 +371,7 @@ def leggi_fattura(b: bytes, busta=False, codifica=None) -> FatturaXml:
         campo(c, dati[c], n)
     if not una:
         avviso("piu_aliquote", "Più aliquote IVA nella stessa fattura",
-               "Il programma controlla i conti di ogni aliquota, ma non confronta le aliquote con l'ordine.", righe_riep)
+               "Il programma controlla i conti di ogni aliquota e le confronta con quelle dell'ordine.", righe_riep)
         for (a, nat, imp, iva), n in zip(visti, righe_riep):
             giusta = (imp * a / 100).quantize(CENT, ROUND_HALF_UP)
             if abs(iva - giusta) > TOLLERANZA:
@@ -475,14 +475,40 @@ def scegli_codici(letti: dict):
             f["dati"]["righe"][i]["codice"] = f["fonte"][f"righe.{i}.codice"]["valore"] = codice
 
 
+def _risolti(letture: dict, f: dict) -> set:
+    """Le righe scontate per cui l'ordine basta: stesso netto, oppure l'ordine scrive il suo sconto."""
+    if "ordine" not in letture:
+        return set()
+    ordine = {_piatto(r["codice"]): r for r in letture["ordine"].righe() if r["codice"]}
+    out = set()
+    for r in letture["fattura"].righe():
+        o = ordine.get(_piatto(r["codice"]))
+        if o and None not in (o["prezzo"], r["prezzo"]) and (o["sconto"] or abs(o["prezzo"] - r["prezzo"]) < Decimal("0.005")):
+            out.add(r["i"])
+    return out
+
+
+def _aliquote_confrontate(letture: dict) -> bool:
+    if "ordine" not in letture:
+        return False
+    codici = {_piatto(r["codice"]) for r, a in zip(letture["ordine"].righe(), letture["ordine"].aliquote()) if a is not None}
+    return all(_piatto(r["codice"]) in codici for r in letture["fattura"].righe())
+
+
 def controlli(letture: dict, f: dict) -> list[dict]:
     """Gli avvisi della lettura e il DDT citato, nella stessa forma delle differenze di `confronta`."""
     fattura, ddt = letture["fattura"], letture.get("ddt")
 
     def punto(n):
         return {"documento": "fattura", "riga": n, "testo": fattura.linee[n - 1].strip()}
-    out = [{"euro": None, **{k: v for k, v in a.items() if k != "righe"}, "fonti": [punto(n) for n in a["righe"]]}
-           for a in f["xml"]["avvisi"]]
+    risolti, aliquote = _risolti(letture, f), _aliquote_confrontate(letture)
+    out = []
+    for a in f["xml"]["avvisi"]:
+        d = {"euro": None, **{k: v for k, v in a.items() if k not in ("righe", "riga_articolo")},
+             "fonti": [punto(n) for n in a["righe"]]}
+        if a.get("riga_articolo") in risolti or (a["tipo"] == "piu_aliquote" and aliquote):
+            d["livello"] = "nota"
+        out.append(d)
     citati, qui = f["xml"]["ddt"], ddt and ddt.val("numero")
     if citati and qui:
         def pulito(t):
