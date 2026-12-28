@@ -13,7 +13,7 @@ from openpyxl.utils import get_column_letter
 from .confronta import ETICHETTE
 from .numeri import data, in_parole, numero
 
-FOGLI = (("fattura", "Fatture"), ("ordine", "Ordini"), ("ddt", "DDT"))
+FOGLI = (("fattura", "Fatture"), ("ordine", "Ordini"), ("ddt", "DDT"), ("nota", "Note di credito"))
 COLONNE = (("Pratica", 34), ("Fornitore", 30), ("Partita IVA", 17), ("Numero documento", 18), ("Data documento", 16),
            ("Ordine citato", 18), ("DDT citato", 14), ("Riga", 7), ("Codice articolo", 18), ("Descrizione", 38),
            ("Unità di misura", 16), ("Quantità", 11), ("Prezzo unitario", 15), ("Sconti", 18), ("Importo riga", 14),

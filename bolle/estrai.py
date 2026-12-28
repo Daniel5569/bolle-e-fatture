@@ -14,7 +14,7 @@ from .motori import ErroreMotore
 from .schema import Documento
 
 NOMI = {"ordine": "un ordine di acquisto", "ddt": "un documento di trasporto (DDT, bolla)",
-        "fattura": "una fattura"}
+        "fattura": "una fattura", "nota": "una nota di credito"}
 
 ISTRUZIONI = """Leggi {tipo} di un fornitore italiano e restituisci SOLO un oggetto JSON, senza altro testo.
 
@@ -69,7 +69,7 @@ def leggi(motore, tipo: str, testo, mia_azienda=None) -> dict:
     mia_azienda: il nome di chi compra, cosi' non viene scambiato per il fornitore.
     """
     if isinstance(testo, FatturaXml):  # gia' letta dal codice: nessuna richiesta al modello
-        if tipo != "fattura":
+        if tipo != testo.letto["tipo"]:
             raise ValueError(f"Una fattura elettronica è stata messa al posto {'dell’ordine' if tipo == 'ordine' else 'del DDT'}.")
         return testo.letto
     mia = mia_azienda or os.environ.get("MIA_AZIENDA", "")
@@ -110,11 +110,11 @@ def _campi(motore, tipo, istruzioni, testo, schema, immagini=()):
     raise ErroreMotore("Il modello non ha restituito dati nel formato giusto, due volte di seguito.")
 
 
-def leggi_file(nome: str, contenuto: bytes):
+def leggi_file(nome: str, contenuto: bytes, tipo="fattura"):
     """Testo da .txt/.eml e da PDF che contengono testo; una Foto da JPG, PNG e PDF senza testo;
     una FatturaXml da .xml e .xml.p7m."""
     if sembra_fattura(nome, contenuto):
-        return da_file(nome, contenuto)
+        return da_file(nome, contenuto, nota=tipo == "nota")
     if nome.lower().endswith(ESTENSIONI) or contenuto[:3] == b"\xff\xd8\xff" or contenuto[:4] == b"\x89PNG":
         return da_immagine(contenuto)
     if nome.lower().endswith(".pdf") or contenuto[:5] == b"%PDF-":
@@ -138,4 +138,4 @@ def leggi_file(nome: str, contenuto: bytes):
 
 
 def leggi_percorso(p: Path):
-    return leggi_file(p.name, p.read_bytes())
+    return leggi_file(p.name, p.read_bytes(), p.name.split(".")[0])

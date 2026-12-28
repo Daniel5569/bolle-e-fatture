@@ -201,7 +201,7 @@ def _sconti(linea):
     return out
 
 
-def leggi_fattura(b: bytes, busta=False, codifica=None) -> FatturaXml:
+def leggi_fattura(b: bytes, busta=False, codifica=None, nota=False) -> FatturaXml:
     f = _albero(b, codifica)
     corpi = f.tutti("FatturaElettronicaBody")
     if not corpi:
@@ -216,9 +216,12 @@ def leggi_fattura(b: bytes, busta=False, codifica=None) -> FatturaXml:
     if len(linee) > RIGHE:
         raise ValueError(f"La fattura ha {len(linee)} righe: il massimo è {RIGHE}.")
     tipo = gen.val("TipoDocumento") or "senza tipo"
-    if tipo not in NORMALI:
+    if nota and tipo != "TD04":
+        raise ValueError(f"Il documento {tipo} non è una nota di credito (TD04).")
+    if not nota and tipo not in NORMALI:
         raise ValueError(f"È un documento {tipo}{f' ({ALTRI[tipo]})' if tipo in ALTRI else ''}: "
-                         "il programma confronta solo fatture normali (TD01, TD24, TD25).")
+                         "il programma confronta solo fatture normali (TD01, TD24, TD25)."
+                         + (" Caricala nel campo della nota di credito." if tipo == "TD04" else ""))
     if gen.val("Divisa") != "EUR":
         raise ValueError(f"La fattura è in {gen.val('Divisa')}: il programma tratta solo euro.")
 
@@ -257,8 +260,8 @@ def leggi_fattura(b: bytes, busta=False, codifica=None) -> FatturaXml:
     n = scrivi(f"Fornitore: {fornitore or 'non indicato'}   P.IVA {piva or 'non indicata'}")
     campo("fornitore", fornitore, n, None if fornitore else "assente")
     scrivi(f"Cliente: {cliente or 'non indicato'}   P.IVA {piva_cliente or 'non indicata'}")
-    n = scrivi(f"FATTURA {dati['numero'] or 'senza numero'} del {dati['data'] or '(senza data)'}   "
-               f"tipo {tipo}, {NORMALI[tipo]}")
+    n = scrivi(f"{'NOTA DI CREDITO' if nota else 'FATTURA'} {dati['numero'] or 'senza numero'} "
+               f"del {dati['data'] or '(senza data)'}   tipo {tipo}, {ALTRI[tipo] if nota else NORMALI[tipo]}")
     for c in ("numero", "data"):
         campo(c, dati[c], n, None if dati[c] else "assente")
 
@@ -283,6 +286,16 @@ def leggi_fattura(b: bytes, busta=False, codifica=None) -> FatturaXml:
             avviso(f"piu_{nome.lower()}", f"La fattura cita {len(trovati)} {nome}",
                    f"Sono: {', '.join(trovati)}. Il programma confronta un ordine e un DDT per volta: "
                    "le differenze qui sotto possono dipendere dagli altri documenti.", trovati.values())
+
+    if nota:
+        citate = {}
+        for r in corpo.tutti("DatiGenerali/DatiFattureCollegate"):
+            v = r.val("IdDocumento")
+            if v:
+                citate.setdefault(v, scrivi(f"Fattura collegata: {v}"))
+        dati["riferimento_fattura"] = "; ".join(citate) or None
+        campo("riferimento_fattura", dati["riferimento_fattura"], next(iter(citate.values()), None),
+              None if citate else "assente")
 
     # --- righe ---
     scrivi()
@@ -437,7 +450,7 @@ def leggi_fattura(b: bytes, busta=False, codifica=None) -> FatturaXml:
     for c in CAMPI_TESTATA:
         dati.setdefault(c, None)
     return FatturaXml("\n".join(foglio), {
-        "tipo": "fattura", "dati": dati, "fonte": fonte, "tentativi": 0, "grezzo": None,
+        "tipo": "nota" if nota else "fattura", "dati": dati, "fonte": fonte, "tentativi": 0, "grezzo": None,
         "xml": {"partita_iva": piva, "tipo_documento": tipo, "ddt": [{"numero": k, "riga": n} for k, n in ddt.items()],
                 "righe": extra, "avvisi": avvisi, "salta": sorted(salta), "firmata": busta,
                 "riferimenti_per_riga": solo_alcune}})
@@ -449,7 +462,7 @@ def sembra_fattura(nome: str, contenuto: bytes) -> bool:
     return n.endswith((".xml", ".p7m")) or (inizio[:1] == b"<" and b"FatturaElettronica" in inizio)
 
 
-def da_file(nome: str, contenuto: bytes) -> FatturaXml:
+def da_file(nome: str, contenuto: bytes, nota=False) -> FatturaXml:
     buste = 0
     while nome.lower().endswith(".p7m") and not contenuto.lstrip(b"\xef\xbb\xbf \t\r\n").startswith(b"<"):
         if buste == 3:
@@ -457,7 +470,7 @@ def da_file(nome: str, contenuto: bytes) -> FatturaXml:
         contenuto, buste = apri_busta(contenuto), buste + 1
         if contenuto[:4] == b"%PDF":
             raise ValueError("Dentro la busta .p7m c'è un PDF, non una fattura XML.")
-    return leggi_fattura(contenuto.lstrip(b" \t\r\n"), busta=buste > 0)
+    return leggi_fattura(contenuto.lstrip(b" \t\r\n"), busta=buste > 0, nota=nota)
 
 
 # ---------- quello che si puo' fare solo con gli altri documenti ----------
@@ -465,10 +478,10 @@ def _piatto(t):
     return re.sub(r"[^a-z0-9]", "", (t or "").lower())
 
 
-def scegli_codici(letti: dict):
+def scegli_codici(letti: dict, tipo="fattura"):
     """Una riga puo' avere piu' codici (EAN, fornitore, cliente): si usa quello che c'e' nell'ordine o nel DDT."""
-    noti = {_piatto(r["codice"]) for t in ("ordine", "ddt") if t in letti for r in letti[t]["dati"]["righe"] if r["codice"]}
-    f = letti["fattura"]
+    noti = {_piatto(r["codice"]) for t in ("ordine", "ddt", "fattura") if t != tipo and t in letti for r in letti[t]["dati"]["righe"] if r["codice"]}
+    f = letti[tipo]
     for i, r in enumerate(f["xml"]["righe"]):
         if len(r["codici"]) > 1:
             codice = next((c for c in r["codici"] if _piatto(c) in noti), r["codici"][0])
@@ -495,13 +508,13 @@ def _aliquote_confrontate(letture: dict) -> bool:
     return all(_piatto(r["codice"]) in codici for r in letture["fattura"].righe())
 
 
-def controlli(letture: dict, f: dict) -> list[dict]:
+def controlli(letture: dict, f: dict, tipo="fattura") -> list[dict]:
     """Gli avvisi della lettura e il DDT citato, nella stessa forma delle differenze di `confronta`."""
-    fattura, ddt = letture["fattura"], letture.get("ddt")
+    documento, ddt = letture[tipo], letture.get("ddt")
 
     def punto(n):
-        return {"documento": "fattura", "riga": n, "testo": fattura.linee[n - 1].strip()}
-    risolti, aliquote = _risolti(letture, f), _aliquote_confrontate(letture)
+        return {"documento": tipo, "riga": n, "testo": documento.linee[n - 1].strip()}
+    risolti, aliquote = (_risolti(letture, f), _aliquote_confrontate(letture)) if tipo == "fattura" else (set(), False)
     out = []
     for a in f["xml"]["avvisi"]:
         d = {"euro": None, **{k: v for k, v in a.items() if k not in ("righe", "riga_articolo")},
@@ -509,7 +522,7 @@ def controlli(letture: dict, f: dict) -> list[dict]:
         if a.get("riga_articolo") in risolti or (a["tipo"] == "piu_aliquote" and aliquote):
             d["livello"] = "nota"
         out.append(d)
-    citati, qui = f["xml"]["ddt"], ddt and ddt.val("numero")
+    citati, qui = f["xml"]["ddt"] if tipo == "fattura" else [], ddt and ddt.val("numero")
     if citati and qui:
         def pulito(t):
             return _piatto(t).lstrip("0")

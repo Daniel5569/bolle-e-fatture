@@ -99,7 +99,7 @@ dialog label{margin-top:12px}
 <details id="blocco-cancellate" hidden><summary>Pratiche cancellate</summary><ul class="registro" id="cancellate"></ul></details>
 </main>
 <dialog id="nuova" aria-labelledby="tn"><form id="modulo"><h2 id="tn">Nuova pratica</h2>
-  <p class="piccolo">Incolla il testo oppure scegli un file: PDF, foto (JPG, PNG), scansione, .txt o fattura elettronica (.xml, .xml.p7m). Un documento può mancare.</p>
+  <p class="piccolo">Incolla il testo oppure scegli un file: PDF, foto (JPG, PNG), scansione, .txt o fattura elettronica (.xml, .xml.p7m). Un documento può mancare; la nota di credito si carica insieme alla sua fattura.</p>
   <label>Nome della pratica<input name="nome" required maxlength="120"></label>
   <div id="ingressi"></div>
   <div class="azioni"><button class="pieno" id="controlla">Leggi e confronta</button><button type="button" id="chiudi">Annulla</button></div>
@@ -113,7 +113,7 @@ dialog label{margin-top:12px}
   <div class="azioni"><button class="no">Cancella per sempre</button><button type="button" id="chiudi-cancella">Annulla</button></div>
   <p class="avviso" id="avviso-cancella" role="alert" hidden></p></form></dialog>
 <script>
-const $=id=>document.getElementById(id), NOMI={ordine:"Ordine",ddt:"DDT",fattura:"Fattura"};
+const $=id=>document.getElementById(id), NOMI={ordine:"Ordine",ddt:"DDT",fattura:"Fattura",nota:"Nota di credito"};
 const STATI={in_attesa:"in attesa",approvata:"approvata",corretta:"corretta, da approvare",rifiutata:"rifiutata"};
 const TIPI={errore:"Non torna",controllare:"Da controllare",nota:"Per informazione"};
 let P=null, aperta=null;
@@ -151,7 +151,7 @@ async function mostra(id){P=await chiama("/api/pratiche/"+id);errore("avviso");$
     `${new Date(r.quando).toLocaleString("it-IT")}: ${r.chi}, ${STATI[r.prima]} → ${STATI[r.dopo]}${r.nota?" · "+r.nota:""}`))
     :[el("li",{},"Ancora nessuna decisione.")]))}
 function foglio(riga,vai){const doc=P.documenti;
-  $("schede").replaceChildren(...Object.keys(NOMI).map(t=>el("button",{role:"tab",ariaSelected:String(t===aperta),disabled:!doc[t],
+  $("schede").replaceChildren(...Object.keys(NOMI).filter(t=>t!=="nota"||doc[t]).map(t=>el("button",{role:"tab",ariaSelected:String(t===aperta),disabled:!doc[t],
     onclick:()=>{aperta=t;foglio()}},NOMI[t]+(doc[t]?"":" (manca)"))));
   const n=doc[aperta].foto||0;
   $("foto").replaceChildren(...Array.from({length:n},(_,i)=>{const u=`/api/pratiche/${P.id}/foto/${aperta}/${i}`;
@@ -179,7 +179,7 @@ $("modulo-cancella").onsubmit=async e=>{e.preventDefault();
     body:JSON.stringify({chi:$("chi-cancella").value,conferma:$("conferma-cancella").checked})});
     $("cancella").close();await elenco();await cancellate();if(+$("elenco").value)await mostra($("elenco").value)}catch(x){errore("avviso-cancella",x.message)}};
 $("ingressi").append(...Object.entries(NOMI).map(([t,n])=>el("label",{},n,
-  el("textarea",{name:t+"-testo",rows:3,placeholder:"Incolla qui il testo"}),el("input",{type:"file",name:t,accept:".pdf,.txt,.jpg,.jpeg,.png"+(t==="fattura"?",.xml,.p7m":"")}))));
+  el("textarea",{name:t+"-testo",rows:3,placeholder:"Incolla qui il testo"}),el("input",{type:"file",name:t,accept:".pdf,.txt,.jpg,.jpeg,.png"+(t==="fattura"||t==="nota"?",.xml,.p7m":"")}))));
 $("scarica").onclick=async()=>{try{const r=await fetch("/api/approvate.xlsx");
   if(!r.ok)throw Error((await r.json()).detail);
   const a=el("a",{href:URL.createObjectURL(await r.blob()),download:"righe-approvate.xlsx"});a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}catch(e){alert(e.message)}};

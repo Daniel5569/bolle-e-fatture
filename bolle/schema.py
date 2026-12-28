@@ -3,7 +3,7 @@
 Il modello COPIA i valori come sono scritti nel documento (stringhe).
 La conversione in numeri e date la fa il codice, in `numeri.py`.
 """
-from typing import Literal, Optional
+from typing import Optional
 
 from pydantic import BaseModel, ConfigDict, field_validator, model_validator
 
@@ -50,8 +50,7 @@ class Documento(Base):
 
 
 AGGIUNTI_DOPO = ("sconto", "aliquota_iva", "riferimento_fattura")
-TIPI = ("ordine", "ddt", "fattura")
-Tipo = Literal["ordine", "ddt", "fattura"]
+TIPI = ("ordine", "ddt", "fattura", "nota")  # nota: nota di credito
 CAMPI_TESTATA = ("fornitore", "numero", "data", "riferimento_ordine",
                  "imponibile", "aliquota_iva", "iva", "totale")
 CAMPI_RIGA = ("codice", "descrizione", "quantita", "prezzo_unitario", "importo")
@@ -63,9 +62,11 @@ OBBLIGATORI = {
     "ordine": ("fornitore", "numero", "data"),
     "ddt": ("fornitore", "numero", "data"),
     "fattura": ("fornitore", "numero", "data", "imponibile", "aliquota_iva", "iva", "totale"),
+    "nota": ("fornitore", "numero", "data", "imponibile", "iva", "totale"),
 }
 OBBLIGATORI_RIGA = {
     "ordine": ("codice", "quantita", "prezzo_unitario"),
     "ddt": ("codice", "quantita"),
     "fattura": ("codice", "quantita", "prezzo_unitario", "importo"),
+    "nota": ("codice", "importo"),
 }

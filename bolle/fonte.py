@@ -32,7 +32,8 @@ def controlla(doc: Documento, testo: str) -> dict:
     non e' nel testo) | fuori_riga (il valore c'e', ma lontano dal suo articolo).
     """
     esito = {}
-    for campo in CAMPI_TESTATA:
+    # Il riferimento alla fattura c'e' solo nelle note di credito.
+    for campo in CAMPI_TESTATA + (("riferimento_fattura",) if doc.riferimento_fattura else ()):
         v = getattr(doc, campo)
         pos = posizioni(v, testo) if v else []
         esito[campo] = {"valore": v, "riga": pos[0] if pos else None,
